@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내포픽</title>
+<meta name="description" content="내포 맛집과 내포 갈곳, 내포 아이랑 가볼만한곳부터 지금 문 연 식당·카페·술집·병원·약국·마트까지 한눈에. 오피넷 내포 최저가 주유소, 내포 수소충전소·전기차 충전소, 내포 버스 첫차·막차, 내포 할인·이벤트, 전국 축제, 청약·분양 일정, 쿠팡 최저가까지 모은 내포 생활정보 사이트 내포픽입니다.">
+<meta name="keywords" content="내포픽, 내포 픽, 내포맛집, 내포 맛집, 내포갈곳, 내포 갈곳, 내포아이랑, 내포 아이랑, 내포가볼만한곳, 내포 가볼만한곳, 내포카페, 내포 카페, 내포주유소, 내포 주유소, 내포수소충전소, 내포 수소충전소, 내포수소충전, 내포 수소, 수소충전소, 내포전기차충전소, 내포 전기차 충전소, 내포충전소, 내포 급속충전소, 내포병원, 내포 병원, 내포버스, 내포 버스, 내포할인, 내포 할인, 내포청약, 내포 청약">
+<meta name="application-name" content="내포픽">
+<meta name="apple-mobile-web-app-title" content="내포픽">
+<meta name="theme-color" content="#163A5F">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="내포픽">
+<meta property="og:title" content="내포픽 · 내포 생활정보 한눈에">
+<meta property="og:description" content="지금 문 연 가게·병원·최저가 주유소·수소·전기차·버스·할인까지!">
+<meta property="og:image" content="https://naepo-pick.github.io/assets/og.jpg?v=20261205-exact">
+<meta property="og:url" content="https://naepo-pick.github.io/">
+<link rel="canonical" href="https://naepo-pick.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json?v=20261205-ev3">
+<link rel="icon" href="assets/icon-192.png?v=20261205-exact" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/icon-180.png?v=20261205-exact">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="css/style.css?v=20261205-h2">
+</head>
+<body>
+<a class="skip-link" href="#view">본문으로 바로가기</a>
+
+<div class="app">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/home" aria-label="내포픽 홈으로">
+      <span class="brand-mark" aria-hidden="true">픽</span>
+      <span class="brand-text">
+        <strong>내포픽</strong>
+        <small>통키의 내포 생활정보</small>
+      </span>
+    </a>
+    <nav class="head-tabs" aria-label="상단 메뉴">
+      <a href="#/home" data-tab="home" class="htab">홈</a>
+      <a href="#/deals" data-tab="deals" class="htab">오늘의 특가</a>
+      <a href="#/life" data-tab="life" class="htab">생활정보</a>
+      <a href="#/bus" data-tab="bus" class="htab">버스정보</a>
+      <a href="#/gas" data-tab="gas" class="htab">⛽ 주유소·충전소</a>
+      <a href="#/news" data-tab="news" class="htab">소식·혜택</a>
+      <a href="#/festivals" data-tab="festivals" class="htab">축제</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="favJump" type="button" aria-label="즐겨찾기한 곳 보기">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.8l5.9-.9z"/></svg>
+        <span class="fav-count" id="favCount" hidden>0</span>
+      </button>
+      <button class="ghost-btn" id="installBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0l-3.6-3.6M12 14l3.6-3.6M5 17v2.4A1.6 1.6 0 006.6 21h10.8a1.6 1.6 0 001.6-1.6V17"/></svg>
+        홈 화면에 추가
+      </button>
+    </div>
+  </header>
+
+  <div id="ribbon" class="ribbon-slot" aria-live="polite"></div>
+
+  <main id="view" tabindex="-1"></main>
+
+  <section class="report-box" id="reportBox" aria-labelledby="reportTitle">
+    <div class="report-copy">
+      <span class="report-tag">동네 제보</span>
+      <h2 id="reportTitle">💬 내포 이야기, 함께 채워 주세요</h2>
+      <p>새로 연 동네 맛집이나 바뀐 영업시간, 빠진 정보가 보이면 편하게 알려주세요. 확인하는 대로 내포픽에 바로 반영할게요. 로그인 없이 10초면 보낼 수 있어요!</p>
+    </div>
+    <a class="cta report-cta" href="#/life">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.6l15.6-7-6.3 15.5-2.6-5.6z"/></svg>
+      내포 생활정보 둘러보기
+    </a>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">픽</span>
+        <div>
+          <strong>통키의 내포픽</strong>
+          <p>내포에서 살아보며 알게 된 것들을 모아 둡니다.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        
+        <a href="https://tongki-daily.tistory.com" target="_blank" rel="noopener">통키의 데일리 브리핑 (티스토리) ↗</a>
+        <a href="https://x.com/tongki_deal" target="_blank" rel="noopener">통키 핫딜·최저가 (X) ↗</a>
+        <a href="#/deals">오늘의 쿠팡 특가</a>
+        <a href="#/gas">내포 최저가 주유소</a>
+        <a href="#/gas?prod=ev">⚡ 내포 전기차 충전소</a>
+        <a href="#/gas?prod=h2">💧 내포 수소충전소</a>
+        <a href="#/bus">내포 버스정보</a>
+        <a href="#/benefits">🏷️ 이번 달 할인·이벤트</a>
+        <a href="#/news">내포 소식·혜택</a>
+        <a href="#/festivals">전국 축제·행사</a>
+        <a href="#/news?filter=cheongyak">청약·분양 일정</a>
+      </div>
+      <p class="footer-note" id="footerNote">
+        카카오맵·네이버지도·구글 지도에서 확인한 정보를 바탕으로 2026년 12월 2일 기준으로 정리했습니다. 식당·카페·술집 영업시간은 자정을 넘기는 심야 영업까지 반영했습니다.
+        별점과 후기 수는 카카오맵 기준(2026년 12월 3일 조회)이고, 개발 소식은 내포시·충북도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 담았습니다. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 2026년 12월 3일에 확인한 값이며, 공고 정정으로 바뀔 수 있습니다. 버스 첫차·막차는 국토교통부 공개 데이터(2026-12-02 확인) 기준이며 기점 출발 시각입니다. 할인·이벤트는 내포시 보도자료와 각 브랜드 공식 공지·보도자료를 2026년 12월 5일에 확인한 값이고, 기간·대상·재고는 바뀔 수 있으니 결제 전에 공식 안내를 확인해 주세요. 전국 축제·행사는 주최 측 공지와 공공데이터를 2026년 12월 3일에 확인한 값이고, 얼음·눈 축제는 결빙과 날씨에 따라 일정이 바뀔 수 있습니다. 영업시간·가격·시각은 바뀔 수 있으니 방문 전에 한 번 더 확인해 주세요.
+      </p>
+      <p class="footer-aff">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </div>
+  </footer>
+
+  <nav class="tabbar" aria-label="주요 메뉴">
+    <a href="#/home" data-tab="home" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 01-1 1h-4.8v-6.2H9.8V21H5a1 1 0 01-1-1z"/></svg>
+      <span>홈</span>
+    </a>
+    <a href="#/deals" data-tab="deals" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.6 3H20a1 1 0 011 1v6.4a1 1 0 01-.3.7l-8.7 8.7a1 1 0 01-1.4 0l-6.4-6.4a1 1 0 010-1.4l8.7-8.7a1 1 0 01.7-.3zM16.5 6.5a1.6 1.6 0 100 3.2 1.6 1.6 0 000-3.2z"/></svg>
+      <span>특가</span>
+      <i class="dot" aria-hidden="true"></i>
+    </a>
+    <a href="#/life" data-tab="life" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 10-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+      <span>생활정보</span>
+    </a>
+    <a href="#/bus" data-tab="bus" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16.5V7a2 2 0 012-2h10a2 2 0 012 2v9.5M5 16.5A1.5 1.5 0 006.5 18h11a1.5 1.5 0 001.5-1.5M5 16.5h14M8 11h8"/><circle cx="8" cy="19" r="1.3"/><circle cx="16" cy="19" r="1.3"/></svg>
+      <span>버스</span>
+    </a>
+    <a href="#/gas" data-tab="gas" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V5.5A1.5 1.5 0 016.5 4h6A1.5 1.5 0 0114 5.5V21M4 21h11M8 8h3M14 9h2.5a2 2 0 012 2v6a1.5 1.5 0 003 0V9l-2-2"/></svg>
+      <span>주유·충전</span>
+    </a>
+    <a href="#/news" data-tab="news" class="tab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13a1 1 0 011 1v13H6a2 2 0 01-2-2zM18 8h2v9a2 2 0 01-2 2M7.5 8.5h6M7.5 12h6M7.5 15.5h4"/></svg>
+      <span>소식</span>
+    </a>
+  </nav>
+</div>
+
+<div class="sheet-wrap" id="sheetWrap" hidden>
+  <div class="sheet-backdrop" data-action="close-sheet"></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"></section>
+</div>
+
+<div class="modal-wrap" id="modalWrap" hidden>
+  <div class="modal-backdrop" data-action="close-modal"></div>
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" type="button" data-action="close-modal" aria-label="닫기">✕</button>
+    <h2 id="modalTitle">홈 화면에 추가</h2>
+    <p class="modal-lead">매일 아침 내포 소식과 특가를 한 번에 열어 보세요. 앱처럼 전체 화면으로 열립니다.</p>
+    <p class="install-inapp">
+      <span class="ii-mark" aria-hidden="true">!</span>
+      <span><b>카카오톡·앱 안에서 열렸다면</b> 먼저 브라우저(크롬·네이버·사파리)로 열어 주세요.</span>
+    </p>
+    <div class="install-copy">
+      <span class="ic-url">https://naepo-pick.github.io/?v=2</span>
+      <button class="ic-btn" type="button" data-action="copy-url">📋 주소 복사</button>
+    </div>
+    <div class="install-steps">
+      <div class="install-step">
+        <span class="os">Android · 네이버 앱</span>
+        <p>오른쪽 아래 <b>=</b> 메뉴 → <b>홈 화면에 추가</b>를 누르세요.</p>
+      </div>
+      <div class="install-step">
+        <span class="os">Android · 삼성 인터넷</span>
+        <p>오른쪽 아래 <b>≡</b> 메뉴 → <b>현재 페이지 추가</b> → <b>홈 화면</b>을 누르세요.</p>
+      </div>
+      <div class="install-step">
+        <span class="os">Android · Chrome</span>
+        <p>오른쪽 위 <b>⋮</b> 메뉴 → <b>홈 화면에 추가</b> (또는 '앱 설치')를 누르세요.</p>
+      </div>
+      <div class="install-step">
+        <span class="os">iPhone · Safari</span>
+        <p>아래 <b>공유</b> 버튼 → <b>홈 화면에 추가</b>를 누르세요.</p>
+      </div>
+      <div class="install-step">
+        <span class="os">PC · Chrome / Edge</span>
+        <p>주소창 오른쪽의 <b>설치</b> 아이콘을 누르면 앱 창으로 열립니다.</p>
+      </div>
+    </div>
+    <button class="cta wide" type="button" data-action="close-modal">알겠어요</button>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js?v=20261205-h2"></script>
+</body>
+</html>
