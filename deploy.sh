@@ -1,23 +1,23 @@
 #!/usr/bin/env bash
-# 청주 톡톡을 GitHub 조직 저장소(cheongju-pick/cheongju-pick.github.io)에 올린다.
+# 내포픽을 GitHub 조직 저장소(naepo-pick/naepo-pick.github.io)에 올린다.
 # 사용법: ./deploy.sh
 set -euo pipefail
 
 cd "$(dirname "$0")"
-REMOTE="${REMOTE:-https://github.com/cheongju-pick/cheongju-pick.github.io.git}"
+REMOTE="${REMOTE:-https://github.com/naepo-pick/naepo-pick.github.io.git}"
 
 echo "▸ 데이터 검사"
 python3 scripts/check_site.py
 
 echo "▸ git 준비"
 [ -d .git ] || git init -b main
-git config user.name "cheongju-pick"
-git config user.email "cheongju-pick@users.noreply.github.com"
+git config user.name "naepo-pick"
+git config user.email "noreply@naepo-pick.github.io"
 git add -A
-git commit -m "청주 톡톡: 청주 전역 생활정보·나들이·버스·특가 사이트" || true
+git commit -m "내포픽: 내포신도시 생활정보·주유소·버스·소식 사이트" || true
 git remote remove origin 2>/dev/null || true
 git remote add origin "$REMOTE"
 
 echo "▸ 푸시"
 git push -u origin main
-echo "▸ 끝. https://cheongju-pick.github.io/ (Pages 반영까지 1~2분)"
+echo "▸ 끝. https://naepo-pick.github.io/ (Pages 반영까지 1~2분)"

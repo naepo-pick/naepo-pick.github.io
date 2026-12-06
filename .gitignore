@@ -1,3 +1,4 @@
 scripts/__pycache__/
 data/naepo-cache/
+data/panel-cache/
 *.tmp

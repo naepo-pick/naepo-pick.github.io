@@ -74,12 +74,8 @@
   ];
   const BUS_GROUPS = [
     { key: 'all', label: '전체', emoji: '🚌' },
-    { key: 'express', label: '급행·공항', emoji: '✈️' },
-    { key: 'metro', label: '광역', emoji: '🚄' },
-    { key: 'trunk', label: '간선', emoji: '🚌' },
-    { key: 'branch', label: '지선·읍면', emoji: '🌾' },
-    { key: 'circle', label: '순환', emoji: '🔄' },
-    { key: 'call', label: '콜버스', emoji: '📞' }
+    { key: 'trunk', label: '홍성·예산', emoji: '🚌' },
+    { key: 'circle', label: '내포 순환', emoji: '🔄' }
   ];
   const FEST_REGIONS = [
     { key: 'all', label: '전체', emoji: '✨' },
@@ -560,7 +556,7 @@
         ${medBadges(p, true)}
         ${p.ddocdocUrl ? `<a class="cta ddoc-cta" href="${esc(p.ddocdocUrl)}" target="_blank" rel="noopener">똑닥에서 접수·예약하기</a>` : ''}
         ${p.fluTags && p.fluTags.length ? `<p class="hours-note">독감 국가예방접종 대상: ${p.fluTags.map(esc).join(' · ')}</p>` : ''}
-        <p class="hours-note">접수·예약 가능 여부는 2026-12-05 똑닥 병원 정보에서, 영유아검진·독감접종 지정 여부는 내포시·국민건강보험공단 공개 자료에서 확인했습니다. 실제 접수는 똑닥 앱에서 진행되고, 방문 전 병원에 한 번 더 확인하시면 좋습니다.</p>
+        <p class="hours-note">접수·예약 가능 여부는 2026-12-05 똑닥 병원 정보에서, 영유아검진·독감접종 지정 여부는 내포신도시·국민건강보험공단 공개 자료에서 확인했습니다. 실제 접수는 똑닥 앱에서 진행되고, 방문 전 병원에 한 번 더 확인하시면 좋습니다.</p>
       </div>` : ''}
       <div class="sheet-block">
         <h3>${p.cat === 'outing' ? '운영 시간' : '영업시간'}</h3>
@@ -833,7 +829,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청북도\s*/, '').replace(/^충북\s*/, '').replace(/^내포시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     return `<article class="gas-card ${medal}">
@@ -893,7 +889,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청북도\s*/, '').replace(/^충북\s*/, '').replace(/^내포시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     const chips = Object.keys(x.types || {}).sort()
@@ -995,7 +991,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청북도\s*/, '').replace(/^충북\s*/, '').replace(/^내포시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     const statusOff = x.status && x.status !== '영업중';
@@ -1086,7 +1082,7 @@
         <h3>💧 수소 충전 전에 확인하세요</h3>
         <ul>
           <li>가격은 <b>원/kg</b>이고, <b>승용(넥쏘 등) 기준</b>입니다. 버스·트럭 요금이 따로인 곳은 가격 옆에 함께 적었습니다.</li>
-          <li>현재 내포시에 등록된 수소충전소는 <b>${(c.total || 0)}곳</b>이고, 가격이 확인된 곳을 낮은 순으로 보여드립니다.</li>
+          <li>현재 내포신도시에 등록된 수소충전소는 <b>${(c.total || 0)}곳</b>이고, 가격이 확인된 곳을 낮은 순으로 보여드립니다.</li>
           <li>운영시간·운영 상태는 각 충전소가 수소유통정보시스템에 등록한 값입니다. <b>T/T교체</b>는 충전기(디스펜서) 교체 작업으로 일시 이용이 제한될 수 있다는 표시입니다.</li>
           <li>고속도로 휴게소 충전소(내포휴게소 서울방향)는 고속도로를 이용할 때만 들어갈 수 있습니다.</li>
           <li>거리 필터(2·5·10km)는 휴대폰 위치를 한 번 허용하면 내 주변 충전소만 골라 보여줍니다.</li>
@@ -1219,7 +1215,7 @@
         <picture>
           <source media="(max-width: 640px)" srcset="assets/hero-mobile.jpg?v=20261205-med" type="image/jpeg">
           <source srcset="assets/hero.jpg?v=20261205-exact" type="image/jpeg">
-          <img src="assets/hero.jpg?v=20261205-exact" alt="내포 무심천 벚꽃길 산책로를 걷는 네 가족 수채화 일러스트" fetchpriority="high" width="1600" height="697">
+          <img src="assets/hero.jpg?v=20261205-exact" alt="내포픽 홈 배너 — 저녁 하늘과 도시 실루엣" fetchpriority="high" width="1600" height="697">
         </picture>
       </div>
       <div class="hero-inner">
@@ -1683,7 +1679,7 @@
       </div>
       ${cyMode ? '<p class="cy-note">🏢 청약홈(아파트·오피스텔)과 LH 청약플러스(공공임대) 공고를 확인해 정리했어요. 발표·계약일이 가까운 순서입니다.</p>' : ''}
       <div class="news-grid" style="margin-top:14px">${list.map(newsCard).join('')}</div>
-      <p class="disclosure" style="margin-top:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>개발 소식은 내포시·충북도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 실었어요. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 기준으로 2026년 12월 3일에 확인한 값이며, 공고 정정이나 사업 진행 상황에 따라 발표·계약일과 세대수가 바뀔 수 있습니다. 신청 전에 공고문 원문을 꼭 확인해 주세요. 사업 일정은 인허가·보상 절차에 따라 바뀔 수 있습니다. 공연·행사 일정도 주최 측 사정으로 바뀔 수 있으니 예매 전 공식 공지를 확인해 주세요.</p>
+      <p class="disclosure" style="margin-top:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>개발 소식은 내포신도시·충남도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 실었어요. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 기준으로 2026년 12월 3일에 확인한 값이며, 공고 정정이나 사업 진행 상황에 따라 발표·계약일과 세대수가 바뀔 수 있습니다. 신청 전에 공고문 원문을 꼭 확인해 주세요. 사업 일정은 인허가·보상 절차에 따라 바뀔 수 있습니다. 공연·행사 일정도 주최 측 사정으로 바뀔 수 있으니 예매 전 공식 공지를 확인해 주세요.</p>
     </section>`;
   }
 
@@ -1763,7 +1759,7 @@
     const list = ((bus.items || []).filter((b) => busMatch(b, tokens)))
       .filter((b) => state.busGroup === 'all' || b.group === state.busGroup);
     if (!list.length) {
-      return `<div class="bus-empty"><strong>‘${esc(state.busQ.trim())}’에 맞는 노선이 없어요</strong><small>번호(예: 747)나 동네 이름(예: 오창, 문의)으로 다시 찾아보세요.</small></div>`;
+      return `<div class="bus-empty"><strong>‘${esc(state.busQ.trim())}’에 맞는 노선이 없어요</strong><small>번호(예: 1001)나 동네 이름(예: 내포, 삽교)으로 다시 찾아보세요.</small></div>`;
     }
     const groups = (bus.groups || []).filter((g) => state.busGroup === 'all' || g.key === state.busGroup);
     return groups.map((g) => {
@@ -1800,7 +1796,7 @@
       <div class="toolbar" style="margin-top:16px">
         <div class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-          <input id="busQ" type="search" inputmode="search" placeholder="노선 번호·출발지·경유지 검색 (예: 747, 오창, 문의)" value="${esc(state.busQ)}" aria-label="버스 노선 검색" autocomplete="off">
+          <input id="busQ" type="search" inputmode="search" placeholder="노선 번호·출발지·경유지 검색 (예: 1001, 내포, 삽교)" value="${esc(state.busQ)}" aria-label="버스 노선 검색" autocomplete="off">
           ${state.busQ ? '<button class="clear-btn" type="button" data-action="bus-clear" aria-label="검색어 지우기">✕</button>' : ''}
         </div>
         <div class="chips bus-groups" role="group" aria-label="노선 구분" style="margin-top:12px">
