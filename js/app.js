@@ -946,7 +946,7 @@
       <div class="gas-head">
         <span class="eyebrow">EV · 카카오맵·환경공단</span>
         <h1 id="gasTitle">⚡ 내포 전기차 충전소</h1>
-        <p class="gas-sub">${esc(e.updatedLabel || '')} 기준 · 충전소 <b>${(c.total || 0).toLocaleString('ko-KR')}</b>곳 · 충전기 <b>${(c.chargers || 0).toLocaleString('ko-KR')}</b>기(급속 ${(c.fast || 0).toLocaleString('ko-KR')} · 완속 ${(c.slow || 0).toLocaleString('ko-KR')}) · 급속 많은 순</p>
+        <p class="gas-sub">${esc(e.updatedLabel || '')} 기준 · 충전소 <b>${(c.total || 0).toLocaleString('ko-KR')}</b>곳${c.chargers ? ` · 충전기 <b>${c.chargers.toLocaleString('ko-KR')}</b>기(급속 ${(c.fast || 0)} · 완속 ${(c.slow || 0)})` : ''}</p>
       </div>
 
       <div class="gas-seg" role="group" aria-label="충전 종류 선택">${gasSegHtml()}</div>
@@ -1307,7 +1307,7 @@
           return `<a class="gas-home-tile ev" href="#/gas?prod=ev">
             <span class="ght-label">⚡ 전기차 충전소</span>
             <span class="ght-price">${(evc.total || 0).toLocaleString('ko-KR')}<small>곳</small></span>
-            <span class="ght-name">급속 ${(evc.fast || 0).toLocaleString('ko-KR')}기 · 완속 ${(evc.slow || 0).toLocaleString('ko-KR')}기</span>
+            <span class="ght-name">${(evc.fast || evc.slow) ? `급속 ${(evc.fast || 0).toLocaleString('ko-KR')}기 · 완속 ${(evc.slow || 0).toLocaleString('ko-KR')}기` : '카카오맵 등록 충전소'}</span>
           </a>`;
         })()}
         ${(() => {
