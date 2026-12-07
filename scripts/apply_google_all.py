@@ -8,10 +8,36 @@
 """
 import json
 import os
+import re
 import time
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTDIR = os.path.join(BASE, "data", "rating3")
+
+# 구글에 업종만 적힌 일반명·전혀 다른 상호가 같은 위치에 있는 경우는 오매칭으로 본다.
+GENERIC = {"restaurant", "koreanrestaurant", "chineserestaurant", "japaneserestaurant",
+           "cafe", "coffeeshop", "bar", "bakery", "food", "meal", "store", "shop",
+           "식당", "음식점", "카페", "주점", "분식", "술집"}
+
+
+def norm(s):
+    return re.sub(r"[\s\.\-_()\[\]·&,+/'\"~]", "", str(s or "")).lower()
+
+
+def name_ok(pname, gname):
+    """위치만 같은 다른 가게를 걸러낸다.
+
+    - 구글 이름이 일반 업종명이면 제외
+    - 구글 이름이 한글이면 한글 상호 앞 3자가 서로 겹쳐야 함(영문·번역 이름은 통과)
+    """
+    gn = norm(gname)
+    if not gn or gn in GENERIC:
+        return False
+    if not re.search(r"[가-힣]", gname or ""):
+        return True
+    a, b = norm(pname), gn
+    head = a[:3] if len(a) >= 3 else a
+    return head in b or (len(b) >= 3 and b[:3] in a)
 
 
 def main():
@@ -33,6 +59,11 @@ def main():
             if (m in ("contain", "near") and dist > 120) or (m == "loc" and dist > 12):
                 dropped += 1
                 arts["google"][p["id"]] = f"구글 후보 '{v.get('googleName')}' 는 {dist}m 거리로 오매칭 위험, 제외"
+                continue
+            if m == "loc" and not name_ok(p["name"], v.get("googleName")):
+                dropped += 1
+                arts["google"][p["id"]] = (f"위치만 같은 다른 가게로 보임('{v.get('googleName')}' "
+                                            f"{dist}m), 별점 제외")
                 continue
             if p.get("googleRating"):
                 overwrite_skipped += 1

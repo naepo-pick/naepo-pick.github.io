@@ -1,0 +1,4587 @@
+{
+"지코바 내포1호점": {
+"status": "ok",
+"match": "loc",
+"dist": 15,
+"rating": 4,
+"ratingCount": 5,
+"googleName": "지코바치킨",
+"googlePlaceId": "ChIJyd0skKuLejUR-q6KDx8-BeM",
+"address": "260-7 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "지코바 내포1호점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"파리바게뜨 내포아이프라자점": {
+"status": "ok",
+"match": "loc",
+"dist": 8,
+"rating": 3.9,
+"ratingCount": 101,
+"googleName": "Paris Baguette",
+"googlePlaceId": "ChIJwXev3kCLejUR772ruL1Ju1A",
+"address": "95 Honghak-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "파리바게뜨 내포아이프라자점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"대동집 예산내포신도시점": {
+"dist": 53,
+"rating": 4,
+"ratingCount": 61,
+"googleName": "킹콩부대찌개내포신도시점",
+"googlePlaceId": "ChIJQ_az6-31ejURgtBd3DMbOCI",
+"cid": "2465750705539764354",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 192번길 20",
+"match": "near",
+"checked": "2026-12-08",
+"q": "대동집 예산내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"초록대문": {
+"status": "no_match",
+"q": "초록대문 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"뮌헨호프": {
+"status": "no_match",
+"q": "뮌헨호프 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"삼성": {
+"status": "ok",
+"match": "loc",
+"dist": 7,
+"rating": 4.7,
+"ratingCount": 3,
+"googleName": "Samseong",
+"googlePlaceId": "ChIJYTbYj2-LejURfJXgbLxaCFg",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 21 W타워 1층 107호, 108호",
+"q": "삼성 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"파리바게뜨 내포신도시점": {
+"dist": 20,
+"rating": null,
+"ratingCount": null,
+"googleName": "파리바게뜨 내포신도시점",
+"googlePlaceId": "ChIJjULJjA2LejURZyubnFMu2x0",
+"cid": "2151364183644121959",
+"address": "152 Cheongsa-ro, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "파리바게뜨 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"생마차 내포신도시점": {
+"status": "no_match",
+"q": "생마차 내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"세븐데이즈파티": {
+"dist": 29,
+"rating": null,
+"ratingCount": null,
+"googleName": "내포세븐데이즈파티디제이펍",
+"googlePlaceId": "ChIJaXDiIuKLejURo1DgWBtd8BM",
+"cid": "1436750653167784099",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Uihyang-ro, 273 2층 208호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "세븐데이즈파티 홍북읍 홍성군",
+"status": "norating"
+},
+"육회바른연어 충남도청점": {
+"status": "no_match",
+"q": "육회바른연어 충남도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"자갈치브라더스 홍성내포점": {
+"status": "no_match",
+"q": "자갈치브라더스 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"하늘호프": {
+"status": "no_match",
+"q": "하늘호프 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"꼬치앤꼬치 내포신도시점": {
+"status": "no_match",
+"q": "꼬치앤꼬치 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"리얼펍 홍성내포신도시점": {
+"status": "no_match",
+"q": "리얼펍 홍성내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"투다리 내포신도시점": {
+"dist": 22,
+"rating": 2.5,
+"ratingCount": 4,
+"googleName": "투다리",
+"googlePlaceId": "ChIJS7x8yUyLejURM9vNlvBurN4",
+"cid": "16045321552015514419",
+"address": "Hongseong-gun, South Korea",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "투다리 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"포치": {
+"status": "no_match",
+"q": "포치 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"홍정원포차": {
+"status": "no_match",
+"q": "홍정원포차 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"사과당 예산점": {
+"status": "ok",
+"match": "loc",
+"dist": 5,
+"rating": 4.3,
+"ratingCount": 75,
+"googleName": "Sagwadang",
+"googlePlaceId": "ChIJ584RHKTvejURbLFANs7gm4A",
+"address": "972 Hyeongjegogae-ro, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "사과당 예산점 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"케이카페": {
+"dist": 14,
+"rating": 3.7,
+"ratingCount": 6,
+"googleName": "케이카페",
+"googlePlaceId": "ChIJHxzLdxuLejURpr17Dj_lVNk",
+"cid": "15660393863262748070",
+"address": "104-15번지 Sangha-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "케이카페 홍북읍 홍성군",
+"status": "ok"
+},
+"더호봉": {
+"status": "no_match",
+"q": "더호봉 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"간양길카페": {
+"status": "ok",
+"match": "loc",
+"dist": 7,
+"rating": 4.2,
+"ratingCount": 171,
+"googleName": "Ganyang-gil Cafe",
+"googlePlaceId": "ChIJ-WqLY3jpejURoQlIl8LUJvM",
+"address": "71-1 Ganyang-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "간양길카페 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"여기서행복할것": {
+"dist": 14,
+"rating": 4.5,
+"ratingCount": 122,
+"googleName": "여기서행복할것",
+"googlePlaceId": "ChIJJ0cYRn30ejURYugXjdoJ5AA",
+"cid": "64187128964704354",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Sangha-ri, 372-29 삽교읍 상하리 372-29번지 예산군 충청남도 KR 32411",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "여기서행복할것 삽교읍 예산군",
+"status": "ok"
+},
+"스타벅스 충남홍성DT점": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 4.4,
+"ratingCount": 101,
+"googleName": "Starbucks",
+"googlePlaceId": "ChIJIdEp37-LejURZFVs_Q7-Jb0",
+"address": "58 Docheong-daero, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"q": "스타벅스 충남홍성DT점 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"삽교커피클래식": {
+"status": "ok",
+"match": "loc",
+"dist": 4,
+"rating": 4.6,
+"ratingCount": 171,
+"googleName": "Sapgyo Coffee Classic",
+"googlePlaceId": "ChIJWXXqx9zzejUR_6m38PepBRA",
+"address": "48-10 Duri 3-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"q": "삽교커피클래식 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"카페이리정미소": {
+"status": "ok",
+"match": "loc",
+"dist": 11,
+"rating": 4.3,
+"ratingCount": 100,
+"googleName": "Irijeongmiso Cafe",
+"googlePlaceId": "ChIJZaRzlqP0ejURjSmbNnJ2CN8",
+"address": "456 I-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"q": "카페이리정미소 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"스타벅스 충남도청점": {
+"status": "ok",
+"match": "loc",
+"dist": 4,
+"rating": 4.2,
+"ratingCount": 170,
+"googleName": "Starbucks",
+"googlePlaceId": "ChIJNVAsRmWLejURhUgu7PScxO8",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 청사로150번길 24",
+"q": "스타벅스 충남도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"투데이무드": {
+"status": "ok",
+"match": "loc",
+"dist": 5,
+"rating": 4.4,
+"ratingCount": 21,
+"googleName": "Today's mood",
+"googlePlaceId": "ChIJXU_QCh31ejURYTOGlZciULs",
+"address": "987 Mok-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"q": "투데이무드 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"벚꽃언덕": {
+"status": "ok",
+"match": "loc",
+"dist": 12,
+"rating": 4.3,
+"ratingCount": 124,
+"googleName": "Cherry Blossom Hill",
+"googlePlaceId": "ChIJjQ5X7DzvejURjThuifXhtqE",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sillyewon-ri, 228-5 KR",
+"q": "벚꽃언덕 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"조윤희커피하우스 내포점": {
+"dist": 2,
+"rating": 4.4,
+"ratingCount": 139,
+"googleName": "조윤희커피하우스",
+"googlePlaceId": "ChIJB6Z7DT6LejUR-ROEnlwfLgQ",
+"cid": "301212707737310201",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Aehyang 3-gil, 8 1층",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "조윤희커피하우스 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"커피인타운": {
+"dist": 8,
+"rating": 4.8,
+"ratingCount": 5,
+"googleName": "커피인타운",
+"googlePlaceId": "ChIJmaUU4ruLejURiglEb-gbgHM",
+"cid": "8322682796493769098",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 10 센트럴뉴스퀘어 107호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "커피인타운 홍북읍 홍성군",
+"status": "ok"
+},
+"사유지": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 4.9,
+"ratingCount": 7,
+"googleName": "sayuzi",
+"googlePlaceId": "ChIJWQhKeGvvejURe60CC1-MsCQ",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseong-ri, 83 KR, 130-1번지 KR",
+"q": "사유지 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"카페목리": {
+"status": "no_match",
+"q": "카페목리 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"그리고 삽교": {
+"status": "ok",
+"match": "loc",
+"dist": 6,
+"rating": 4.2,
+"ratingCount": 101,
+"googleName": "And Sapgyo Brunch Cafe",
+"googlePlaceId": "ChIJkXV3JiDzejUR9FSjNG2itv0",
+"address": "Sin-ga-ri, Sapgyo-eup, Yesan-gun, Chungcheongnam-do",
+"q": "그리고 삽교 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"편집샵카페 핑크정원": {
+"dist": 8,
+"rating": 4,
+"ratingCount": 14,
+"googleName": "편집샵카페 핑크정원",
+"googlePlaceId": "ChIJ64QoZgaVejURR1wk4NfVop8",
+"cid": "11502991521412832327",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Ogam-ri, 496-3 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "편집샵카페 핑크정원 홍성읍 홍성군",
+"status": "ok"
+},
+"메가MGC커피 내포중앙점": {
+"dist": 3,
+"rating": 3.9,
+"ratingCount": 41,
+"googleName": "메가MGC커피 내포중앙점",
+"googlePlaceId": "ChIJ77xPBA-LejURrqk9t6ahT6Y",
+"cid": "11983974870867093934",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 12 강남프라자 105호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "메가MGC커피 내포중앙점 홍북읍 홍성군",
+"status": "ok"
+},
+"빽다방 홍성로데오점": {
+"dist": 5,
+"rating": 3.9,
+"ratingCount": 33,
+"googleName": "빽다방홍성로데오점",
+"googlePlaceId": "ChIJSwHzRcWLejUR_aqGr8XCHn8",
+"cid": "9159972846427351805",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "빽다방 홍성로데오점 홍성읍 홍성군",
+"status": "ok"
+},
+"이디야커피 예산삽교점": {
+"status": "no_match",
+"q": "이디야커피 예산삽교점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"정성희커피": {
+"status": "ok",
+"match": "loc",
+"dist": 9,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "Jeong Seong-hee Coffee",
+"googlePlaceId": "ChIJ8V5ur4PuejURZS5CZrjIapA",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseong-ri, 375",
+"q": "정성희커피 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"투썸플레이스 충남내포청사점": {
+"dist": 34,
+"rating": 3.9,
+"ratingCount": 14,
+"googleName": "투썸플레이스 내포청사점",
+"googlePlaceId": "ChIJVzTrMsyLejURL6w04d4LrkY",
+"cid": "5093021280491580463",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 190 2차 1층 내포에드가오피스텔",
+"match": "near",
+"checked": "2026-12-08",
+"q": "투썸플레이스 충남내포청사점 삽교읍 예산군",
+"status": "ok"
+},
+"3CATS COFFEE LAB": {
+"dist": 6,
+"rating": 4.9,
+"ratingCount": 9,
+"googleName": "3CATS COFFEE LAB",
+"googlePlaceId": "ChIJ_fdcRtGLejURBgUX9rFIHBo",
+"cid": "1881458673509139718",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 의향로 263 세마리 고양이의 커피연구소 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "3CATS COFFEE LAB 홍북읍 홍성군",
+"status": "ok"
+},
+"공차 홍성내포신도시점": {
+"status": "no_match",
+"q": "공차 홍성내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"모망포포": {
+"dist": 26,
+"rating": 4.4,
+"ratingCount": 19,
+"googleName": "모망포포",
+"googlePlaceId": "ChIJL_dSvYKLejUREXd8BjBTR4A",
+"cid": "9243448225933588241",
+"address": "97 Namjang-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "모망포포 홍성읍 홍성군",
+"status": "ok"
+},
+"설빙 충남내포신도시점": {
+"status": "ok",
+"match": "loc",
+"dist": 17,
+"rating": 4.2,
+"ratingCount": 134,
+"googleName": "Sulbing",
+"googlePlaceId": "ChIJbegNYkyLejURXGBnx6F5UU0",
+"address": "19-11 Cheongsa-ro 150beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "설빙 충남내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"투썸플레이스 홍성소향점": {
+"dist": 4,
+"rating": 4.1,
+"ratingCount": 156,
+"googleName": "투썸플레이스 홍성소향",
+"googlePlaceId": "ChIJ4yciNs-LejUR1SSde6YhbHQ",
+"cid": "8389117204806575317",
+"address": "7 Docheong-daero, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "투썸플레이스 홍성소향점 홍성읍 홍성군",
+"status": "ok"
+},
+"리틀포레스트": {
+"dist": 6,
+"rating": 4.6,
+"ratingCount": 18,
+"googleName": "리틀포레스트",
+"googlePlaceId": "ChIJ1Q_f_1GLejURVdo-PIY-OxE",
+"cid": "1241654868527995477",
+"address": "23 Aehyang 1-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "리틀포레스트 홍북읍 홍성군",
+"status": "ok"
+},
+"이디야커피 내포아르페온점": {
+"dist": 36,
+"rating": 3.8,
+"ratingCount": 25,
+"googleName": "이디야 내포아르페온점",
+"googlePlaceId": "ChIJSUSpnUmLejURjFf33Lw3qOo",
+"cid": "16908826085263103884",
+"address": "10-4 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "이디야커피 내포아르페온점 홍북읍 홍성군",
+"status": "ok"
+},
+"투썸플레이스 예산터미널점": {
+"status": "ok",
+"match": "loc",
+"dist": 11,
+"rating": 4,
+"ratingCount": 129,
+"googleName": "A Twosome Place",
+"googlePlaceId": "ChIJ2wmSYo7uejURBudEIoDLeOw",
+"address": "648-4 Sanseong-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "투썸플레이스 예산터미널점 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"니니브": {
+"dist": 9,
+"rating": 4.2,
+"ratingCount": 16,
+"googleName": "니니브",
+"googlePlaceId": "ChIJZW851j-KejURNAQmF5IUufQ",
+"cid": "17634148433632035892",
+"address": "25 Ieungno-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "니니브 홍북읍 홍성군",
+"status": "ok"
+},
+"더리터 내포신도시점": {
+"status": "no_match",
+"q": "더리터 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"바오밥나무카페": {
+"dist": 7,
+"rating": 4.2,
+"ratingCount": 6,
+"googleName": "바오밥나무",
+"googlePlaceId": "ChIJ_yYB7gbzejURNNkWSTrTz8Q",
+"cid": "14181785998900779316",
+"address": "272 Sangseong-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "바오밥나무카페 삽교읍 예산군",
+"status": "ok"
+},
+"이디야커피 예산산성점": {
+"status": "ok",
+"match": "loc",
+"dist": 5,
+"rating": 4.2,
+"ratingCount": 123,
+"googleName": "Ediya Coffee Yesansanseong Branch",
+"googlePlaceId": "ChIJg1scSo7uejURBYBcXVnGqx0",
+"address": "16 Beotkkot-ro 127beon-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "이디야커피 예산산성점 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"컴포즈커피 충남도청점": {
+"status": "no_match",
+"q": "컴포즈커피 충남도청점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"할리스 충남도청점": {
+"dist": 3,
+"rating": 3.9,
+"ratingCount": 135,
+"googleName": "할리스 충남도청점",
+"googlePlaceId": "ChIJrUSItUmLejUReCDUyZS7rI8",
+"cid": "10352855891133603960",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 청사로174번길 25 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "할리스 충남도청점 홍북읍 홍성군",
+"status": "ok"
+},
+"블랙데스크 홍성점": {
+"dist": 2,
+"rating": 4.6,
+"ratingCount": 5,
+"googleName": "블랙데스크",
+"googlePlaceId": "ChIJqfZKELGLejURsxd0V1n4HA0",
+"cid": "944903084443965363",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sanghacheon-ro, 24-1 유앤아이 빌딩 101호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "블랙데스크 홍성점 홍북읍 홍성군",
+"status": "ok"
+},
+"빽다방 홍성내포중앙점": {
+"status": "no_match",
+"q": "빽다방 홍성내포중앙점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"이모지오네카페": {
+"dist": 5,
+"rating": 4.7,
+"ratingCount": 6,
+"googleName": "이모지오네 카페",
+"googlePlaceId": "ChIJd9gfokGJejURRcLVKf7cDFk",
+"cid": "6416746553277792837",
+"address": "9-28 Chungseo-ro 1301beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "이모지오네카페 홍성읍 홍성군",
+"status": "ok"
+},
+"카페175": {
+"dist": 7,
+"rating": 4.9,
+"ratingCount": 8,
+"googleName": "카페175",
+"googlePlaceId": "ChIJR-n6v5mLejURHmGS28-pSq8",
+"cid": "12631094815121105182",
+"address": "175 Hongdeokseo-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페175 홍성읍 홍성군",
+"status": "ok"
+},
+"카페동네 내포점": {
+"dist": 8,
+"rating": 4.6,
+"ratingCount": 8,
+"googleName": "카페동네 내포점",
+"googlePlaceId": "ChIJA5vs-z31ejURYBUBPiIXiCM",
+"cid": "2560321823996712288",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 225 엔젤스타워 2차 111호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페동네 내포점 삽교읍 예산군",
+"status": "ok"
+},
+"카페림": {
+"dist": 2,
+"rating": 3.7,
+"ratingCount": 13,
+"googleName": "카페림CAFELIM",
+"googlePlaceId": "ChIJ67kW-RmLejURWhfjuN7u3s4",
+"cid": "14906614456994961242",
+"address": "Hongseong-gun, South Korea",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "카페림 홍북읍 홍성군",
+"status": "ok"
+},
+"카페스테이어스": {
+"dist": 1,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "카페 스테이어스",
+"googlePlaceId": "ChIJS789sTKLejURUJGc2NAo6VA",
+"cid": "5830236070060265808",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 152 2층 201호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페스테이어스 홍북읍 홍성군",
+"status": "ok"
+},
+"커피베이 충남홍성점": {
+"status": "no_match",
+"q": "커피베이 충남홍성점 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"플레이트랩 브런치": {
+"dist": 2,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "Plate Lab Brunch(플레이트 랩 브런치)",
+"googlePlaceId": "ChIJZwT4eACLejURltegKElmGhs",
+"cid": "1952985852818806678",
+"address": "Chungcheongnam-do, Hongseong, Uihyang-ro, 273 206호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "플레이트랩 브런치 홍북읍 홍성군",
+"status": "ok"
+},
+"구윤카페": {
+"dist": 14,
+"rating": 4,
+"ratingCount": 1,
+"googleName": "구윤카페",
+"googlePlaceId": "ChIJMTcffwCLejURkZfg1fCmQHY",
+"cid": "8520994048295606161",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sanghacheon-ro, 31 국제아르페온 1차 116호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "구윤카페 홍북읍 홍성군",
+"status": "ok"
+},
+"메가MGC커피 내포신도시점": {
+"dist": 4,
+"rating": 4,
+"ratingCount": 58,
+"googleName": "메가커피 내포신도시점",
+"googlePlaceId": "ChIJHySL_yWLejURFlplfxANyaA",
+"cid": "11585805880895298070",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 36 승우빌딩 106호",
+"match": "near",
+"checked": "2026-12-08",
+"q": "메가MGC커피 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"요거트아이스크림의정석 내포신도시점": {
+"dist": 7,
+"rating": 1,
+"ratingCount": 1,
+"googleName": "카페요아정 내포신도시점",
+"googlePlaceId": "ChIJYRI7UQCLejURi2n5Lda9_Uk",
+"cid": "5331626261468506507",
+"address": "83 Honghak-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "요거트아이스크림의정석 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"카페두리2길": {
+"dist": 4,
+"rating": null,
+"ratingCount": null,
+"googleName": "카페두리2길",
+"googlePlaceId": "ChIJ_Y5ZeADzejURdsx4643xTY4",
+"cid": "10254117518435732598",
+"address": "570-66 Du-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페두리2길 삽교읍 예산군",
+"status": "norating"
+},
+"카페윤슬": {
+"dist": 1,
+"rating": null,
+"ratingCount": null,
+"googleName": "카페윤슬",
+"googlePlaceId": "ChIJo3ZHHrGLejURzJEDDnnZN3U",
+"cid": "8446458740106039756",
+"address": "Chungcheongnam-do, Hongseong, Joyang-ro 205beon-gil, 80-26 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페윤슬 홍성읍 홍성군",
+"status": "norating"
+},
+"더덕몽": {
+"dist": 12,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "더덕몽",
+"googlePlaceId": "ChIJi7KiTAD1ejURwgfUCDQo8h4",
+"cid": "2229888969453340610",
+"address": "830-3 Docheong-daero, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "더덕몽 삽교읍 예산군",
+"status": "ok"
+},
+"더벤티 홍성내포점": {
+"status": "no_match",
+"q": "더벤티 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"디저트39 충남내포혁신도시점": {
+"dist": 25,
+"rating": 4.2,
+"ratingCount": 5,
+"googleName": "디저트39충남내포혁신도시점",
+"googlePlaceId": "ChIJUdQgvyrZejUR5MAvwos-Dj4",
+"cid": "4471580250004766948",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Honghak-ro, 95 아이프라자2차 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "디저트39 충남내포혁신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"메가MGC커피 내포덕산고점": {
+"status": "no_match",
+"q": "메가MGC커피 내포덕산고점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"메가MGC커피 내포모아미래도점": {
+"status": "no_match",
+"q": "메가MGC커피 내포모아미래도점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"메가MGC커피 예산삽교산단점": {
+"status": "no_match",
+"q": "메가MGC커피 예산삽교산단점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"빽다방 홍성내포청사점": {
+"status": "no_match",
+"q": "빽다방 홍성내포청사점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"엄마집밥&카페진국": {
+"dist": 12,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "엄마집밥&카페진국",
+"googlePlaceId": "ChIJRa5vXwCLejURQIge-8t8-HM",
+"cid": "8356566324119242816",
+"address": "Hongseong-gun",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "엄마집밥&카페진국 홍성읍 홍성군",
+"status": "ok"
+},
+"카페비올렛": {
+"dist": 3,
+"rating": 5,
+"ratingCount": 4,
+"googleName": "카페 비올렛",
+"googlePlaceId": "ChIJCwImQVPvejURWSe37DmJyp0",
+"cid": "11370051091127805785",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseonggongwon 3-gil, 38 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페비올렛 예산읍 예산군",
+"status": "ok"
+},
+"카페프레이": {
+"dist": 1,
+"rating": null,
+"ratingCount": null,
+"googleName": "카페프레이",
+"googlePlaceId": "ChIJm0rYPAD1ejURQlIaEocS9qI",
+"cid": "11742593449748746818",
+"address": "1040 Mok-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페프레이 삽교읍 예산군",
+"status": "norating"
+},
+"컴포즈커피 홍성내포점": {
+"dist": 1,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "컴포즈커피 홍성내포점",
+"googlePlaceId": "ChIJ58lPLwCLejURaV7rxl7bq30",
+"cid": "9055572675869236841",
+"address": "36 Cheongsa-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "컴포즈커피 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"투썸플레이스 내포신도시점": {
+"status": "no_match",
+"q": "투썸플레이스 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"곳간": {
+"status": "no_match",
+"q": "곳간 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"오감": {
+"dist": 1,
+"rating": 4.7,
+"ratingCount": 3,
+"googleName": "커피오감",
+"googlePlaceId": "ChIJQ8gfP3CJejURYynmMyI3irU",
+"cid": "13081328687690164579",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Ogwan-ri, 361-7 나영대구막창앞",
+"match": "near",
+"checked": "2026-12-08",
+"q": "오감 홍성읍 홍성군",
+"status": "ok"
+},
+"우주라이크커피 예산삽교점": {
+"status": "no_match",
+"q": "우주라이크커피 예산삽교점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"우지커피 충남내포신도시점": {
+"status": "no_match",
+"q": "우지커피 충남내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"카페루치": {
+"dist": 2,
+"rating": 4.1,
+"ratingCount": 8,
+"googleName": "카페 루치",
+"googlePlaceId": "ChIJbWZWBs71ejURhWFoljByrdc",
+"cid": "15541203442132869509",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Suamsan-ro, 260 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페루치 삽교읍 예산군",
+"status": "ok"
+},
+"카페쉼표": {
+"dist": 128,
+"rating": null,
+"ratingCount": null,
+"googleName": "카페쉼표",
+"googlePlaceId": "ChIJ68PME8D0ejURoyLkylGMugc",
+"cid": "556911786857865891",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Sin-ri, 333-56번지 카페쉼표",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "카페쉼표 삽교읍 예산군",
+"status": "norating"
+},
+"카페앙": {
+"dist": 5,
+"rating": 4.5,
+"ratingCount": 30,
+"googleName": "카페앙루아롱",
+"googlePlaceId": "ChIJnXM0IUTyejUR8KF7k1GVOGo",
+"cid": "7654031744315400688",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Sin-ga-ri, 18-8 KR",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "카페앙 삽교읍 예산군",
+"status": "ok"
+},
+"텐퍼센트커피 충남도청점": {
+"dist": 27,
+"rating": null,
+"ratingCount": null,
+"googleName": "텐퍼센트커피 충남도청점",
+"googlePlaceId": "ChIJZwVGVQCLejURyZuZTIOhw3o",
+"cid": "8846091678383709129",
+"address": "10 Cheongsa-ro 150beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "텐퍼센트커피 충남도청점 홍북읍 홍성군",
+"status": "norating"
+},
+"LOT99": {
+"status": "no_match",
+"q": "LOT99 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"바나프레소 내포신도시점": {
+"status": "no_match",
+"q": "바나프레소 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"볼트빈 충남도청점": {
+"status": "no_match",
+"q": "볼트빈 충남도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"앙호두 예산내포신도시점": {
+"status": "no_match",
+"q": "앙호두 예산내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"에스갤러리": {
+"status": "no_match",
+"q": "에스갤러리 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"오슈": {
+"status": "norating",
+"q": "오슈 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"이디야커피 내포청사점": {
+"status": "no_match",
+"q": "이디야커피 내포청사점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"인스트로우커피": {
+"status": "no_match",
+"q": "인스트로우커피 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"자매스토리": {
+"dist": 2,
+"rating": null,
+"ratingCount": null,
+"googleName": "자매스토리",
+"googlePlaceId": "ChIJy98cP03yejURUQYlr7JkfkQ",
+"cid": "4935492960250037841",
+"address": "570-20 Du-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "자매스토리 삽교읍 예산군",
+"status": "norating"
+},
+"제이라이브": {
+"status": "no_match",
+"q": "제이라이브 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"카페삽교로278": {
+"status": "no_match",
+"q": "카페삽교로278 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"컴포즈커피 홍성내포중앙점": {
+"dist": 15,
+"rating": null,
+"ratingCount": null,
+"googleName": "컴포즈커피 홍성내포중앙점",
+"googlePlaceId": "ChIJwRHRSwCLejUR8FssubkkQVY",
+"cid": "6215289340842236912",
+"address": "152 Cheongsa-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "컴포즈커피 홍성내포중앙점 홍북읍 홍성군",
+"status": "norating"
+},
+"크림하우스": {
+"dist": 21,
+"rating": 4.7,
+"ratingCount": 3,
+"googleName": "크림하우스",
+"googlePlaceId": "ChIJXzSmNwOLejURPYDQ0wVsYvs",
+"cid": "18114159423521849405",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 21 크림하우스 크린토피아,곱이곱다 건물 뒤 상가 110호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "크림하우스 홍북읍 홍성군",
+"status": "ok"
+},
+"하프커피익스프레스 홍성내포중앙점": {
+"status": "no_match",
+"q": "하프커피익스프레스 홍성내포중앙점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"홈즈앤루팡 내포신도시점": {
+"dist": 1,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "보드게임카페 홈즈앤루팡 내포신도시점",
+"googlePlaceId": "ChIJwxfvIQCLejURYebDe7jOnz8",
+"cid": "4584610237432194657",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 2 2층 201호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "홈즈앤루팡 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"60년전통예산장터국밥": {
+"status": "ok",
+"match": "loc",
+"dist": 2,
+"rating": 3.9,
+"ratingCount": 548,
+"googleName": "60 Years Traditional Yesan Rice Soup",
+"googlePlaceId": "ChIJ12P9a6DuejURZXVplarBb9o",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Daehoe-ri, 12-1 KR 270-12",
+"q": "60년전통예산장터국밥 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"한일식당": {
+"dist": 10,
+"rating": 4.1,
+"ratingCount": 1333,
+"googleName": "한일식당",
+"googlePlaceId": "ChIJ9_DYA03yejURsw4g6iXV2C4",
+"cid": "3375682279532662451",
+"address": "20-14 Sin-ga-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "한일식당 삽교읍 예산군",
+"status": "ok"
+},
+"큰마루곱창": {
+"dist": 21,
+"rating": 4.6,
+"ratingCount": 8,
+"googleName": "큰마루곱창",
+"googlePlaceId": "ChIJP3NHtB_zejURRq0b8Odhu0k",
+"cid": "5312947834207317318",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Duri 2-gil, 56 A동 103호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "큰마루곱창 삽교읍 예산군",
+"status": "ok"
+},
+"손의손 홍성내포신도시점": {
+"status": "no_match",
+"q": "손의손 홍성내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"소복갈비": {
+"dist": 5,
+"rating": 3.8,
+"ratingCount": 1534,
+"googleName": "소복갈비",
+"googlePlaceId": "ChIJrTDrwqPuejURpWwHJ3hLacQ",
+"cid": "14152926283411451045",
+"address": "9 Cheonbyeon-ro 195beon-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "소복갈비 예산읍 예산군",
+"status": "ok"
+},
+"할머니장터국밥": {
+"dist": 4,
+"rating": 4.3,
+"ratingCount": 628,
+"googleName": "할머니장터국밥",
+"googlePlaceId": "ChIJV8taFqDuejUR5WNeTQGQKzQ",
+"cid": "3759256649238209509",
+"address": "155 Cheonbyeon-ro, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "할머니장터국밥 예산읍 예산군",
+"status": "ok"
+},
+"만섬": {
+"status": "ok",
+"match": "loc",
+"dist": 6,
+"rating": 3.6,
+"ratingCount": 106,
+"googleName": "만섬 홍성본점",
+"googlePlaceId": "ChIJBys8uJqJejURGLH-8-cqjIc",
+"address": "26 Naepo-ro 251beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"q": "만섬 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"내당한우": {
+"dist": 8,
+"rating": 4.5,
+"ratingCount": 242,
+"googleName": "내당한우",
+"googlePlaceId": "ChIJj5ufoE-LejURL2HqoxyaF-s",
+"cid": "16940177971177218351",
+"address": "6 Amun-gil 52beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내당한우 홍성읍 홍성군",
+"status": "ok"
+},
+"홍흥집": {
+"dist": 24,
+"rating": 4.1,
+"ratingCount": 137,
+"googleName": "홍흥집",
+"googlePlaceId": "ChIJm6NOYMSLejUReY9woghEzQ8",
+"cid": "1138641084670316409",
+"address": "400-1 Daegyo-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍흥집 홍성읍 홍성군",
+"status": "ok"
+},
+"70년소머리국밥": {
+"dist": 13,
+"rating": 3.9,
+"ratingCount": 479,
+"googleName": "70년소머리국밥",
+"googlePlaceId": "ChIJ_1tAj8SLejURRPFqWj1W5Jw",
+"cid": "11305255786116739396",
+"address": "27-9 Uisa-ro 43beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "70년소머리국밥 홍성읍 홍성군",
+"status": "ok"
+},
+"삽다리곱창": {
+"dist": 21,
+"rating": 4.4,
+"ratingCount": 166,
+"googleName": "삽다리곱창",
+"googlePlaceId": "ChIJvUL2W8PzejUROKbwOVUtfx4",
+"cid": "2197524987247633976",
+"address": "7 Sapgyo-ro 4-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "삽다리곱창 삽교읍 예산군",
+"status": "ok"
+},
+"내포기사식당 한식뷔페": {
+"dist": 15,
+"rating": 4.3,
+"ratingCount": 257,
+"googleName": "내포기사식당",
+"googlePlaceId": "ChIJT5pQCsaLejURJGZa98QHNZY",
+"cid": "10823565821999736356",
+"address": "1547 Chungseo-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "내포기사식당 한식뷔페 홍성읍 홍성군",
+"status": "ok"
+},
+"삼우갈비": {
+"dist": 10,
+"rating": 3.9,
+"ratingCount": 572,
+"googleName": "삼우갈비",
+"googlePlaceId": "ChIJI_HZNqLuejURus1ap3WJsKQ",
+"cid": "11867136156533181882",
+"address": "549-1 Yesan-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "삼우갈비 예산읍 예산군",
+"status": "ok"
+},
+"사과나무": {
+"dist": 19,
+"rating": 4.2,
+"ratingCount": 136,
+"googleName": "사과나무",
+"googlePlaceId": "ChIJQ3ui0GL0ejURDbuB-paxDfY",
+"cid": "17730022570033527565",
+"address": "141 Chungui-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "사과나무 삽교읍 예산군",
+"status": "ok"
+},
+"쿠우쿠우 홍성내포점": {
+"dist": 16,
+"rating": 4.1,
+"ratingCount": 537,
+"googleName": "쿠우쿠우 홍성내포점",
+"googlePlaceId": "ChIJf-7kD22LejUR7dSgRDiXsTc",
+"cid": "4013155010889176301",
+"address": "Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "쿠우쿠우 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"삽다리칼국수": {
+"dist": 30,
+"rating": 4.2,
+"ratingCount": 715,
+"googleName": "삽다리칼국수",
+"googlePlaceId": "ChIJNfqEuLTzejURk1sAK8qW_p4",
+"cid": "11456760297126124435",
+"address": "672 Chungui-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "삽다리칼국수 삽교읍 예산군",
+"status": "ok"
+},
+"이원신짬뽕1번지": {
+"dist": 0,
+"rating": 4.2,
+"ratingCount": 167,
+"googleName": "이원신짬뽕1번지",
+"googlePlaceId": "ChIJVcFmtDmLejUR_-zA_QfVXso",
+"cid": "14582326873771011327",
+"address": "8-1 Aehyang 5-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "이원신짬뽕1번지 홍북읍 홍성군",
+"status": "ok"
+},
+"꽃피는화덕피자D485 홍성내포점": {
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 193,
+"googleName": "꽃피는화덕피자 D485 홍성내포점",
+"googlePlaceId": "ChIJKb0ixWWLejURdUJypHG6ztk",
+"cid": "15694686748685779573",
+"address": "19 Aehyang 2-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "꽃피는화덕피자D485 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"홍남만두": {
+"dist": 5,
+"rating": 4,
+"ratingCount": 56,
+"googleName": "홍남만두",
+"googlePlaceId": "ChIJcZMMsdqLejURA3WXStwvZpo",
+"cid": "11125632552656139523",
+"address": "3 Amun-gil 52beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍남만두 홍성읍 홍성군",
+"status": "ok"
+},
+"훼미리레스토랑": {
+"dist": 5,
+"rating": 4.2,
+"ratingCount": 121,
+"googleName": "훼미리레스토랑",
+"googlePlaceId": "ChIJvdqxy9qLejURk0yT10qu16s",
+"cid": "12382557336946035859",
+"address": "385-9 Ogwan-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "훼미리레스토랑 홍성읍 홍성군",
+"status": "ok"
+},
+"진한국밥": {
+"dist": 5,
+"rating": 4.4,
+"ratingCount": 355,
+"googleName": "진한국밥",
+"googlePlaceId": "ChIJv1-AJOv0ejURiBwjXgKlx00",
+"cid": "5604629690873748616",
+"address": "232 Suamsan-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "진한국밥 삽교읍 예산군",
+"status": "ok"
+},
+"예산돈까스": {
+"dist": 4,
+"rating": 4.2,
+"ratingCount": 275,
+"googleName": "예산돈까스",
+"googlePlaceId": "ChIJ01RGgiDsejUReD4TiCIF15w",
+"cid": "11301507435779538552",
+"address": "19 Yesan-ro 164beon-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예산돈까스 예산읍 예산군",
+"status": "ok"
+},
+"할머니곱창": {
+"dist": 7,
+"rating": 4.1,
+"ratingCount": 613,
+"googleName": "할머니곱창",
+"googlePlaceId": "ChIJnXH1SUHyejUR1GgSnzy6Alk",
+"cid": "6413893588858595540",
+"address": "150-16 Bang-a-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "할머니곱창 삽교읍 예산군",
+"status": "ok"
+},
+"백소정 홍성내포점": {
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 162,
+"googleName": "백소정 홍성내포점",
+"googlePlaceId": "ChIJe64uHk71ejURKxZgTygbVmU",
+"cid": "7302053705772176939",
+"address": "19 Aehyang 6-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "백소정 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"젤라부 홍성내포": {
+"dist": 8,
+"rating": 4.7,
+"ratingCount": 21,
+"googleName": "GELABOO(젤라부) 홍성내포점",
+"googlePlaceId": "ChIJg-bjYpOLejURN-vJK7sATl4",
+"cid": "6795369691642194743",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 10 젤라부 1층 123호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "젤라부 홍성내포 홍북읍 홍성군",
+"status": "ok"
+},
+"고려짬뽕": {
+"dist": 15,
+"rating": 4.5,
+"ratingCount": 8,
+"googleName": "고려짬뽕",
+"googlePlaceId": "ChIJEcOFdACLejUR_qHwQbfmB3M",
+"cid": "8288847313958380030",
+"address": "580 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "고려짬뽕 홍북읍 홍성군",
+"status": "ok"
+},
+"신삽교곱창": {
+"dist": 8,
+"rating": 4.5,
+"ratingCount": 108,
+"googleName": "신삽교곱창",
+"googlePlaceId": "ChIJLawiE03yejURkOOYZzaiGoA",
+"cid": "9230868740799259536",
+"address": "52-6 Duri 2-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "신삽교곱창 삽교읍 예산군",
+"status": "ok"
+},
+"홍성한우프라자": {
+"dist": 7,
+"rating": 3.9,
+"ratingCount": 310,
+"googleName": "홍성한우프라자",
+"googlePlaceId": "ChIJ-5-LDxqLejUR2TX1R9WrltM",
+"cid": "15246562521033029081",
+"address": "88-1 Sangha-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍성한우프라자 홍북읍 홍성군",
+"status": "ok"
+},
+"겐로쿠우동 충남내포신도시점": {
+"status": "ok",
+"match": "loc",
+"dist": 12,
+"rating": 4.4,
+"ratingCount": 70,
+"googleName": "내포 겐로쿠우동",
+"googlePlaceId": "ChIJb6bCQEmLejURN6f09bDWtjk",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 12 강남프라자 2층 206호 겐로쿠우동",
+"q": "겐로쿠우동 충남내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포해물촌": {
+"dist": 4,
+"rating": 4.1,
+"ratingCount": 440,
+"googleName": "내포해물촌",
+"googlePlaceId": "ChIJXWywjOaLejURo8YX_UJ7UtM",
+"cid": "15227368817737320099",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Goam-ri, 347-2 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포해물촌 홍성읍 홍성군",
+"status": "ok"
+},
+"마시타라멘 내포본점": {
+"dist": 112,
+"rating": 3.7,
+"ratingCount": 7,
+"googleName": "마시타라멘 내포본점",
+"googlePlaceId": "ChIJQXl2O6z1ejURG-wqS5Rz2iE",
+"cid": "2439389228928003099",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 25 106호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "마시타라멘 내포본점 홍북읍 홍성군",
+"status": "ok"
+},
+"일미옥불고기": {
+"dist": 18,
+"rating": 3.9,
+"ratingCount": 14,
+"googleName": "일미옥불고기",
+"googlePlaceId": "ChIJGyteV-OLejURrRJA_5GwaAA",
+"cid": "29467538677043885",
+"address": "66 Sohyang-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "일미옥불고기 홍성읍 홍성군",
+"status": "ok"
+},
+"지산흑돌": {
+"dist": 6,
+"rating": 4.6,
+"ratingCount": 27,
+"googleName": "지산흑돌",
+"googlePlaceId": "ChIJLX_hd6WLejUR73yKXDQMaX0",
+"cid": "9036767546326023407",
+"address": "47-7 Hongbuk-ro 453beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "지산흑돌 홍북읍 홍성군",
+"status": "ok"
+},
+"충무집": {
+"status": "ok",
+"match": "loc",
+"dist": 12,
+"rating": 4.4,
+"ratingCount": 106,
+"googleName": "Chungmujib",
+"googlePlaceId": "ChIJjWn9lcOLejUR4XPAXcpL2Xk",
+"address": "242 Hongseongcheon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"q": "충무집 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"따봉시래기 내포점": {
+"dist": 2,
+"rating": null,
+"ratingCount": null,
+"googleName": "따봉시래기 내포점",
+"googlePlaceId": "ChIJQSQiXgCLejURf8CNybMGajs",
+"cid": "4281241765019500671",
+"address": "289 Uihyang-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "따봉시래기 내포점 홍북읍 홍성군",
+"status": "norating"
+},
+"버거킹 충남도청점": {
+"dist": 4,
+"rating": 4,
+"ratingCount": 427,
+"googleName": "버거킹 충남도청점",
+"googlePlaceId": "ChIJLUVVbkuLejURr43tMT1LJd4",
+"cid": "16007283176761036207",
+"address": "Chungcheongnam-do, Hongseong, 청사로174번길 2",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "버거킹 충남도청점 홍북읍 홍성군",
+"status": "ok"
+},
+"예산백년밥상": {
+"dist": 21,
+"rating": 4.6,
+"ratingCount": 44,
+"googleName": "예산백년밥상",
+"googlePlaceId": "ChIJdcFbSXvvejUROhHlbubhPOE",
+"cid": "16230095536955658554",
+"address": "80 Beotkkot-ro, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예산백년밥상 예산읍 예산군",
+"status": "ok"
+},
+"오누이식당": {
+"dist": 3,
+"rating": 4.6,
+"ratingCount": 82,
+"googleName": "오누이식당",
+"googlePlaceId": "ChIJAwZRWdWLejURphJmt7WM2bM",
+"cid": "12959544114829202086",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "오누이식당 홍성읍 홍성군",
+"status": "ok"
+},
+"롯데리아 충남도청점": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 3.7,
+"ratingCount": 134,
+"googleName": "Lotteria",
+"googlePlaceId": "ChIJcQolJd6LejURiRzuus3wbWA",
+"address": "263 Uihyang-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "롯데리아 충남도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"예당한우국밥": {
+"dist": 25,
+"rating": 4.1,
+"ratingCount": 24,
+"googleName": "예당한우국밥",
+"googlePlaceId": "ChIJFRpfaKDuejURKrOJBd5I0Bc",
+"cid": "1715951576441008938",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Yesan-ri, 336-1 예산읍 예산리 336-1번지 1동 예산군 충청남도 KR 32438",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예당한우국밥 예산읍 예산군",
+"status": "ok"
+},
+"용봉산호랭이": {
+"dist": 1,
+"rating": 4.2,
+"ratingCount": 33,
+"googleName": "용봉산호랭이",
+"googlePlaceId": "ChIJIaxHSj6LejURrd0IpU43Nh4",
+"cid": "2176988280796011949",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 의향로 283",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "용봉산호랭이 홍북읍 홍성군",
+"status": "ok"
+},
+"황금시대": {
+"dist": 1,
+"rating": 4.3,
+"ratingCount": 214,
+"googleName": "황금시대식당",
+"googlePlaceId": "ChIJE1XULaLuejUREHioajFENB0",
+"cid": "2104381904922376208",
+"address": "520-5 Yesan-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "황금시대 예산읍 예산군",
+"status": "ok"
+},
+"옛날돈까스": {
+"dist": 2,
+"rating": 3.9,
+"ratingCount": 526,
+"googleName": "옛날돈까스",
+"googlePlaceId": "ChIJTYyNgyDsejURLLxLTE4SUTc",
+"cid": "3985987272696380460",
+"address": "21 Yesan-ro 164beon-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "옛날돈까스 예산읍 예산군",
+"status": "ok"
+},
+"홍주냉면갈비": {
+"dist": 2,
+"rating": 4.1,
+"ratingCount": 302,
+"googleName": "홍주냉면숯불갈비",
+"googlePlaceId": "ChIJYZybKn6JejURmWGuUX1eYWg",
+"cid": "7521396745019744665",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Munhwa-ro 33beon-gil, 26-12 홍주냉면갈비",
+"match": "near",
+"checked": "2026-12-08",
+"q": "홍주냉면갈비 홍성읍 홍성군",
+"status": "ok"
+},
+"곱창인가": {
+"dist": 23,
+"rating": 4.6,
+"ratingCount": 166,
+"googleName": "삽교 곱창거리 곱창인가",
+"googlePlaceId": "ChIJIRJ0vrLzejURGR-VJGtG1eE",
+"cid": "16272990254562352921",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Duri 2-gil, 56 가운데 집 A동 102호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "곱창인가 삽교읍 예산군",
+"status": "ok"
+},
+"깜씨네": {
+"dist": 4,
+"rating": 4.1,
+"ratingCount": 140,
+"googleName": "깜씨네",
+"googlePlaceId": "ChIJRaPN4dqLejURsNgpDPM337s",
+"cid": "13537600521919649968",
+"address": "464-7 Ogwan-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "깜씨네 홍성읍 홍성군",
+"status": "ok"
+},
+"내포한방삼계탕": {
+"dist": 4,
+"rating": 4.4,
+"ratingCount": 110,
+"googleName": "내포한방삼계탕",
+"googlePlaceId": "ChIJOafnXpL1ejURCh3N-Ng-40k",
+"cid": "5324168286090108170",
+"address": "25 Aehyang 11-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포한방삼계탕 삽교읍 예산군",
+"status": "ok"
+},
+"미당한우": {
+"dist": 6,
+"rating": 3.9,
+"ratingCount": 117,
+"googleName": "홍성미당한우",
+"googlePlaceId": "ChIJPw4JNCOKejURZg5_vbDIo9U",
+"cid": "15394368612701507174",
+"address": "193 Hongdeokseo-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "미당한우 홍성읍 홍성군",
+"status": "ok"
+},
+"솔밭식당": {
+"dist": 5,
+"rating": 4.4,
+"ratingCount": 60,
+"googleName": "솔밭식당",
+"googlePlaceId": "ChIJ5drudsWLejURd60l2zFK1zc",
+"cid": "4023766370069359991",
+"address": "235-4 Hongdeokseo-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "솔밭식당 홍북읍 홍성군",
+"status": "ok"
+},
+"옛날순대국밥 내포점": {
+"dist": 1,
+"rating": 4.2,
+"ratingCount": 93,
+"googleName": "옛날순대국밥 내포점",
+"googlePlaceId": "ChIJiRGX_RyLejURELhAdry-9zI",
+"cid": "3672613737791010832",
+"address": "14 Aehyang 4-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "옛날순대국밥 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"사노라멘 홍성내포점": {
+"dist": 6,
+"rating": 4,
+"ratingCount": 4,
+"googleName": "사노라멘 홍성내포 본점",
+"googlePlaceId": "ChIJzYaFdCSLejUR5gWUbkVnjcA",
+"cid": "13874859574903965158",
+"address": "Chungcheongnam-do, Hongseong, Aehyang 5-gil, 2-1 1층",
+"match": "near",
+"checked": "2026-12-08",
+"q": "사노라멘 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"포아이니 내포신도시점": {
+"dist": 34,
+"rating": 4.5,
+"ratingCount": 11,
+"googleName": "포아이니",
+"googlePlaceId": "ChIJd9GcenCLejURiRFb7ZIij38",
+"cid": "9191603378929209737",
+"address": "Hongseong, Hongbuk-eup, 청사로150번길 20",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "포아이니 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"한우농장정육식당": {
+"dist": 2,
+"rating": 4.2,
+"ratingCount": 92,
+"googleName": "한우농장정육식당",
+"googlePlaceId": "ChIJT4FmvMOLejUR3foMv03QZKk",
+"cid": "12206109922417244893",
+"address": "391-13 Daegyo-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "한우농장정육식당 홍성읍 홍성군",
+"status": "ok"
+},
+"맨밥": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 4.5,
+"ratingCount": 77,
+"googleName": "Maenbab",
+"googlePlaceId": "ChIJT1qDBufuejUR4WEBt5-Z7MI",
+"address": "239-6 Gwanjak-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "맨밥 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"교촌치킨 내포1호점": {
+"status": "no_match",
+"q": "교촌치킨 내포1호점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"규카츠정 내포신도시점": {
+"status": "no_match",
+"q": "규카츠정 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"도톰카츠 내포신도시점": {
+"dist": 9,
+"rating": 5,
+"ratingCount": 3,
+"googleName": "도톰카츠 내포신도시점",
+"googlePlaceId": "ChIJ8eijdEWLejURtG7Edk2BDok",
+"cid": "9875973202575126196",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 146 1층 126호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "도톰카츠 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"동흥대반점": {
+"dist": 3,
+"rating": 4.1,
+"ratingCount": 188,
+"googleName": "동흥대반점",
+"googlePlaceId": "ChIJ1bFo0qPuejURtVj4ntTPN18",
+"cid": "6861181069429332149",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "동흥대반점 예산읍 예산군",
+"status": "ok"
+},
+"명륜진사갈비 예산점": {
+"dist": 6,
+"rating": 3.8,
+"ratingCount": 110,
+"googleName": "명륜진사갈비예산점",
+"googlePlaceId": "ChIJnbjOhJHuejURTaSNtadRhps",
+"cid": "11206734503505405005",
+"address": "91 Geumo-daero, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "명륜진사갈비 예산점 예산읍 예산군",
+"status": "ok"
+},
+"보리수": {
+"status": "ok",
+"match": "loc",
+"dist": 5,
+"rating": 4.2,
+"ratingCount": 13,
+"googleName": "Bolisu",
+"googlePlaceId": "ChIJGzB5Q5P1ejUREhYPwWBNWmM",
+"address": "산55 Sin-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"q": "보리수 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"영화루": {
+"dist": 12,
+"rating": 4,
+"ratingCount": 141,
+"googleName": "영화루",
+"googlePlaceId": "ChIJS3lU-OmLejURPuTqLD0qJOg",
+"cid": "16727541358195827774",
+"address": "38-4 Uisa-ro 36beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "영화루 홍성읍 홍성군",
+"status": "ok"
+},
+"예가석갈비": {
+"dist": 4,
+"rating": 3.8,
+"ratingCount": 73,
+"googleName": "예가갈비",
+"googlePlaceId": "ChIJF4lVx6PuejURZBB8Rbj8JM4",
+"cid": "14854275339344679012",
+"address": "229 Yesan-ro, Yesan-gun, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "예가석갈비 예산읍 예산군",
+"status": "ok"
+},
+"포텐베트남": {
+"dist": 5,
+"rating": 4.5,
+"ratingCount": 151,
+"googleName": "포텐베트남쌀국수",
+"googlePlaceId": "ChIJrWOmmkyLejURELvFJa-BpIs",
+"cid": "10062310056705506064",
+"address": "3 Aehyang 3-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "포텐베트남 홍북읍 홍성군",
+"status": "ok"
+},
+"24시전주명가콩나물국밥 홍성내포점": {
+"dist": 6,
+"rating": 4.1,
+"ratingCount": 76,
+"googleName": "24시전주명가콩나물국밥",
+"googlePlaceId": "ChIJJ_dHCt2LejURsCdjBWtAX0E",
+"cid": "4710554563648890800",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 청사로174번길 12",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "24시전주명가콩나물국밥 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"금오갈매기": {
+"dist": 3,
+"rating": 4.5,
+"ratingCount": 25,
+"googleName": "금오갈매기",
+"googlePlaceId": "ChIJZdH0wTH1ejURFg1g3XxmBTE",
+"cid": "3532342169218059542",
+"address": "24 Aehyang 9-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "금오갈매기 삽교읍 예산군",
+"status": "ok"
+},
+"내포해장국": {
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 39,
+"googleName": "내포해장국",
+"googlePlaceId": "ChIJ20hl_V_1ejURFioK-GPTxJE",
+"cid": "10503752657251478038",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Suamsan-ro, 251 내포해장국",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포해장국 삽교읍 예산군",
+"status": "ok"
+},
+"홍성집소머리국밥": {
+"dist": 31,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "홍성집 소머리국밥",
+"googlePlaceId": "ChIJy8J0KgCLejUR7Oi2640Tg98",
+"cid": "16105738192672975084",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Uisa-ro 43beon-gil, 27-3 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍성집소머리국밥 홍성읍 홍성군",
+"status": "ok"
+},
+"건하은칼국수": {
+"dist": 1,
+"rating": 4.3,
+"ratingCount": 105,
+"googleName": "건하은 칼국수",
+"googlePlaceId": "ChIJQw-I3J2LejUR9EqwVWHHHag",
+"cid": "12114057793559874292",
+"address": "12 Aehyang 2-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "건하은칼국수 홍북읍 홍성군",
+"status": "ok"
+},
+"내포신교동짬뽕": {
+"status": "ok",
+"match": "loc",
+"dist": 2,
+"rating": 4,
+"ratingCount": 62,
+"googleName": "신교동짬뽕 내포신도시점",
+"googlePlaceId": "ChIJZ5sPuOyLejURAgohN_rn2ms",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Aehyang 3-gil, 9 1 층",
+"q": "내포신교동짬뽕 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"별난버섯집": {
+"dist": 8,
+"rating": 4,
+"ratingCount": 291,
+"googleName": "별난버섯집",
+"googlePlaceId": "ChIJaVUnARqLejURBwAP4fn8QNo",
+"cid": "15726848048930684935",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "별난버섯집 홍북읍 홍성군",
+"status": "ok"
+},
+"산마루식당": {
+"dist": 4,
+"rating": 2,
+"ratingCount": 1,
+"googleName": "산마루식당",
+"googlePlaceId": "ChIJ7X1LIAD1ejURTn5bb64d3t0",
+"cid": "15987248362241621582",
+"address": "4 Aehyang 14-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "산마루식당 삽교읍 예산군",
+"status": "ok"
+},
+"옛날순대국밥": {
+"dist": 2,
+"rating": 4.3,
+"ratingCount": 213,
+"googleName": "옛날순대국밥",
+"googlePlaceId": "ChIJNW6LpdeLejURZVLqo6nIaZ8",
+"cid": "11486932955510231653",
+"address": "75 Munhwa-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "옛날순대국밥 홍성읍 홍성군",
+"status": "ok"
+},
+"조리고 내포점": {
+"dist": 25,
+"rating": 3.8,
+"ratingCount": 167,
+"googleName": "조리고 내포점",
+"googlePlaceId": "ChIJu7Hmp2qLejUR98Ezfmu40EY",
+"cid": "5102781149629104631",
+"address": "9 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "조리고 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"피자스쿨 홍성내포점": {
+"status": "no_match",
+"q": "피자스쿨 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"한우전문점 아토": {
+"dist": 11,
+"rating": 4.3,
+"ratingCount": 86,
+"googleName": "한우전문점 아토",
+"googlePlaceId": "ChIJd57wGQeLejUR8_NqHH90gaY",
+"cid": "11997998971578151923",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 19-13 3층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "한우전문점 아토 홍북읍 홍성군",
+"status": "ok"
+},
+"디지버솥삼겹": {
+"dist": 14,
+"rating": 4.1,
+"ratingCount": 14,
+"googleName": "디지버솥삼겹",
+"googlePlaceId": "ChIJ5yhsl_iLejURijBV_sHpGME",
+"cid": "13914128068166103178",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sin-gyeong-ri, 550 107호 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "디지버솥삼겹 홍북읍 홍성군",
+"status": "ok"
+},
+"스시인": {
+"status": "ok",
+"match": "loc",
+"dist": 1,
+"rating": 3.8,
+"ratingCount": 96,
+"googleName": "Seusiin",
+"googlePlaceId": "ChIJEX4aLxeLejUREBDSOaj3qvc",
+"address": "20 Cheongsa-ro 150beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "스시인 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"온정국밥": {
+"dist": 22,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "온정국밥",
+"googlePlaceId": "ChIJOw0uIgCLejURxSX0rHCt7ds",
+"cid": "15847513363236267461",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 152 115 호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "온정국밥 홍북읍 홍성군",
+"status": "ok"
+},
+"이화원": {
+"status": "no_match",
+"q": "이화원 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"정든보쌈": {
+"status": "ok",
+"match": "loc",
+"dist": 4,
+"rating": 4.3,
+"ratingCount": 95,
+"googleName": "Restaurant",
+"googlePlaceId": "ChIJ0ybosyyKejUR9yXdafpcuB0",
+"address": "Hongseong-gun, South Korea",
+"q": "정든보쌈 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"제주갈치조림": {
+"dist": 2,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "제주갈치",
+"googlePlaceId": "ChIJs3y6VQDvejURkp5sZoVkWKI",
+"cid": "11698210556206685842",
+"address": "169-1 Cheonbyeon-ro, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "제주갈치조림 예산읍 예산군",
+"status": "ok"
+},
+"강남동태찜탕 홍성1호점": {
+"dist": 3,
+"rating": 4,
+"ratingCount": 64,
+"googleName": "강남동태찜탕",
+"googlePlaceId": "ChIJHSYvZymKejURYr-y_ELE0gs",
+"cid": "851959071512903522",
+"address": "26 Wolsan 2-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "강남동태찜탕 홍성1호점 홍성읍 홍성군",
+"status": "ok"
+},
+"내포우렁쌈밥": {
+"dist": 4,
+"rating": 4.2,
+"ratingCount": 36,
+"googleName": "내포우렁쌈밥",
+"googlePlaceId": "ChIJl2AKNg_1ejURQ_ePApzbyjY",
+"cid": "3948209486448031555",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Aehyang 7-gil, 8 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포우렁쌈밥 홍북읍 홍성군",
+"status": "ok"
+},
+"돌산가든": {
+"dist": 8,
+"rating": 3.8,
+"ratingCount": 77,
+"googleName": "돌산가든",
+"googlePlaceId": "ChIJm5lRhBuLejURzSv54NIqIAQ",
+"cid": "297284660612377549",
+"address": "37 Yongbongsan 2-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "돌산가든 홍북읍 홍성군",
+"status": "ok"
+},
+"메밀꽃": {
+"status": "ok",
+"match": "loc",
+"dist": 12,
+"rating": 4.5,
+"ratingCount": 74,
+"googleName": "Memilkkoch",
+"googlePlaceId": "ChIJWwVi5rvuejURPTaTK-ynoYM",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Yesan-ri, 88 예산읍 예산리 88-1 번지 메밀꽃 예산군 충청남도 KR 32433",
+"q": "메밀꽃 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"보배반점 내포신도시점": {
+"dist": 46,
+"rating": 4,
+"ratingCount": 1,
+"googleName": "보배반점 내포신도시점",
+"googlePlaceId": "ChIJORKzvSWLejURzV8VJ2uqvHo",
+"cid": "8844131145442746317",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Yehak-ro, 10-23 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "보배반점 내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"순수원회종합어시장": {
+"status": "ok",
+"match": "loc",
+"dist": 20,
+"rating": 3.9,
+"ratingCount": 17,
+"googleName": "Sunsuwon",
+"googlePlaceId": "ChIJu18mINaLejUR5TXRKYXO3SQ",
+"address": "283 Uihyang-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"q": "순수원회종합어시장 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"예산냉면갈비": {
+"dist": 5,
+"rating": 4,
+"ratingCount": 269,
+"googleName": "예산냉면갈비",
+"googlePlaceId": "ChIJ-8rNRY7uejURT8WUNUAF6oY",
+"cid": "9721588518967625039",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseonggongwon 2-gil, 19 예산냉면갈비",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예산냉면갈비 예산읍 예산군",
+"status": "ok"
+},
+"오유미당 충남내포신도시점": {
+"dist": 11,
+"rating": 4.2,
+"ratingCount": 78,
+"googleName": "오유미당 내포신도시점",
+"googlePlaceId": "ChIJL2caGMSLejURgBVYPyOF3OM",
+"cid": "16419144727919072640",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Uihyang-ro, 283 골든타워 117호 KR",
+"match": "near",
+"checked": "2026-12-08",
+"q": "오유미당 충남내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"고봉민김밥인 충남홍성내포도청점": {
+"dist": 12,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "고봉민김밥",
+"googlePlaceId": "ChIJo47W21CLejURgmb5VRRj26g",
+"cid": "12167427757264430722",
+"address": "444-1 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "고봉민김밥인 충남홍성내포도청점 홍북읍 홍성군",
+"status": "ok"
+},
+"라파쏘나": {
+"dist": 2,
+"rating": 4.5,
+"ratingCount": 22,
+"googleName": "라파쏘나",
+"googlePlaceId": "ChIJh47wlU71ejURjwh6UXNjo2c",
+"cid": "7467921954049755279",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Aehyang 4-gil, 35 101호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "라파쏘나 홍북읍 홍성군",
+"status": "ok"
+},
+"롤링파스타 내포신도시점": {
+"dist": 27,
+"rating": 4,
+"ratingCount": 14,
+"googleName": "롤링파스타 내포신도시점",
+"googlePlaceId": "ChIJA7aG3-SLejUR-Tkd0e31Aik",
+"cid": "2955194707272874489",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 146 2층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "롤링파스타 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"만인식당": {
+"dist": 4,
+"rating": 3.8,
+"ratingCount": 13,
+"googleName": "만인식당",
+"googlePlaceId": "ChIJNS8DvumLejURk4giDcOg-FM",
+"cid": "6050762858971695251",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "만인식당 홍성읍 홍성군",
+"status": "ok"
+},
+"맛나감자탕 내포신도시1호점": {
+"status": "no_match",
+"q": "맛나감자탕 내포신도시1호점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"수림반점": {
+"dist": 5,
+"rating": 4.6,
+"ratingCount": 29,
+"googleName": "수림반점",
+"googlePlaceId": "ChIJ08oQV1WLejURkV3Ko968siw",
+"cid": "3220844347940035985",
+"address": "198-10 Chungnam-daero, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "수림반점 홍북읍 홍성군",
+"status": "ok"
+},
+"스시하로": {
+"dist": 13,
+"rating": 4.8,
+"ratingCount": 5,
+"googleName": "스시하로",
+"googlePlaceId": "ChIJAeM0b72LejURlZZ-oF0SbGg",
+"cid": "7524409270763165333",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 21 W타워 111호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "스시하로 홍북읍 홍성군",
+"status": "ok"
+},
+"신내포횟집": {
+"dist": 5,
+"rating": 4.2,
+"ratingCount": 5,
+"googleName": "신내포횟집",
+"googlePlaceId": "ChIJ04cta5OLejUR2jvzYT5ChY0",
+"cid": "10197629766949092314",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sanghacheon-ro, 31 125호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "신내포횟집 홍북읍 홍성군",
+"status": "ok"
+},
+"자금성": {
+"dist": 8,
+"rating": 3.7,
+"ratingCount": 186,
+"googleName": "자금성",
+"googlePlaceId": "ChIJZUW0BaDuejURbCUaWkDz_AM",
+"cid": "287371933959988588",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "자금성 예산읍 예산군",
+"status": "ok"
+},
+"한우본": {
+"status": "ok",
+"match": "loc",
+"dist": 13,
+"rating": 3.9,
+"ratingCount": 302,
+"googleName": "Hanu-bon",
+"googlePlaceId": "ChIJVbn14NeLejUR6b7phBxGHyU",
+"address": "Chungcheongnam-do, Hongseong, Munhwa-ro 72beon-gil, 29 KR",
+"q": "한우본 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"홍익돈까스 홍성내포점": {
+"dist": 30,
+"rating": 4.3,
+"ratingCount": 64,
+"googleName": "홍익돈까스 홍성내포점",
+"googlePlaceId": "ChIJXyWYqyyLejURt3kct4VIqN8",
+"cid": "16116211005685266871",
+"address": "296-30 Docheong-daero, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍익돈까스 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"고봉민김밥인 홍성내포첫마을점": {
+"dist": 8,
+"rating": 3.9,
+"ratingCount": 26,
+"googleName": "고봉민김밥인홍성내포점",
+"googlePlaceId": "ChIJVcFmtDmLejURUabQn7CkzUE",
+"cid": "4741627061193451089",
+"address": "Sin-gyeong-ri, Hongbuk-eup, Hongseong-gun, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "고봉민김밥인 홍성내포첫마을점 홍북읍 홍성군",
+"status": "ok"
+},
+"바다향기": {
+"dist": 7,
+"rating": 3.6,
+"ratingCount": 27,
+"googleName": "바다향기",
+"googlePlaceId": "ChIJj_0fBk2LejURMlDx0q3Fhk0",
+"cid": "5586369738158723122",
+"address": "4 Aehyang 2-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "바다향기 홍북읍 홍성군",
+"status": "ok"
+},
+"병천토종순대국밥": {
+"dist": 20,
+"rating": 3.8,
+"ratingCount": 22,
+"googleName": "병천토종순대국밥",
+"googlePlaceId": "ChIJYTuDZGz1ejURH7nSqdDiGT0",
+"cid": "4402799496561604895",
+"address": "316-7 Sin-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "병천토종순대국밥 삽교읍 예산군",
+"status": "ok"
+},
+"세심천가마솥국밥": {
+"dist": 30,
+"rating": null,
+"ratingCount": null,
+"googleName": "세심천가마솥국밥",
+"googlePlaceId": "ChIJ-4BmvHT1ejURXw4g-61sc5U",
+"cid": "10769070628471311967",
+"address": "358-50 Sin-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "세심천가마솥국밥 삽교읍 예산군",
+"status": "norating"
+},
+"엠브로돈까스 내포신도시점": {
+"status": "no_match",
+"q": "엠브로돈까스 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"왔쏘 홍성점": {
+"dist": 2,
+"rating": 4.5,
+"ratingCount": 75,
+"googleName": "왔쏘프라임홍성점",
+"googlePlaceId": "ChIJFf_5K-qLejUR4kXKSkowK40",
+"cid": "10172277278986880482",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Joyang-ro, 235 2층 KR",
+"match": "near",
+"checked": "2026-12-08",
+"q": "왔쏘 홍성점 홍성읍 홍성군",
+"status": "ok"
+},
+"인비또": {
+"status": "ok",
+"match": "loc",
+"dist": 2,
+"rating": 4.5,
+"ratingCount": 47,
+"googleName": "Inbitto",
+"googlePlaceId": "ChIJz5UvpG31ejURrodmms3-Igk",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Aehyang 15-gil, 15 인비또 1층",
+"q": "인비또 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"전설의삽교곱창 내포점": {
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 66,
+"googleName": "전설의삽교곱창 내포신도시점",
+"googlePlaceId": "ChIJE-6V8p6LejURPUoKwNQjLTg",
+"cid": "4047931036737882685",
+"address": "19 Aehyang 1-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "전설의삽교곱창 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"초원곱창": {
+"dist": 27,
+"rating": 4.4,
+"ratingCount": 87,
+"googleName": "초원곱창",
+"googlePlaceId": "ChIJ6x-nPt-LejUR0UtxelYtCEs",
+"cid": "5406621202102963153",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "초원곱창 홍성읍 홍성군",
+"status": "ok"
+},
+"킹콩부대찌개 내포신도시점": {
+"dist": 6,
+"rating": 4,
+"ratingCount": 61,
+"googleName": "킹콩부대찌개내포신도시점",
+"googlePlaceId": "ChIJQ_az6-31ejURgtBd3DMbOCI",
+"cid": "2465750705539764354",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 192번길 20",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "킹콩부대찌개 내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"탕화쿵푸마라탕 내포신도시점": {
+"status": "no_match",
+"q": "탕화쿵푸마라탕 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"태평소국밥 내포점": {
+"status": "no_match",
+"q": "태평소국밥 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"페리카나 내포1점": {
+"dist": 6,
+"rating": 3.7,
+"ratingCount": 18,
+"googleName": "페리카나치킨 내포신도시점",
+"googlePlaceId": "ChIJO3Xs6-eLejURJ0EBgJ8nNvg",
+"cid": "17885526536149352743",
+"address": "37-3 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "페리카나 내포1점 홍북읍 홍성군",
+"status": "ok"
+},
+"꺼먹돼지": {
+"dist": 12,
+"rating": 4,
+"ratingCount": 4,
+"googleName": "꺼먹돼지",
+"googlePlaceId": "ChIJ3z2YpmqLejURXGTX8yE5FY8",
+"cid": "10310209739922302044",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 충남대로 50",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "꺼먹돼지 홍북읍 홍성군",
+"status": "ok"
+},
+"뚜레쥬르 내포신도시점": {
+"dist": 1,
+"rating": 4.5,
+"ratingCount": 19,
+"googleName": "뚜레쥬르 내포",
+"googlePlaceId": "ChIJJWoZeGuLejUR5pJ0Kdvwx7g",
+"cid": "13314875647428170470",
+"address": "1 Aehyang 1-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "뚜레쥬르 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"미니족발매운맛순한맛 춘천닭갈비": {
+"dist": 5,
+"rating": 2.5,
+"ratingCount": 2,
+"googleName": "춘천닭갈비",
+"googlePlaceId": "ChIJtwU1BsSLejUR3pbJ00sPjHI",
+"cid": "8253989035413444318",
+"address": "467 Daegyo-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "미니족발매운맛순한맛 춘천닭갈비 홍성읍 홍성군",
+"status": "ok"
+},
+"상해 홍성점": {
+"status": "no_match",
+"q": "상해 홍성점 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"송담추어탕 내포신도시점": {
+"dist": 5,
+"rating": 3.5,
+"ratingCount": 2,
+"googleName": "송담추어탕 내포신도시점",
+"googlePlaceId": "ChIJ64CAcwD1ejURjp72YC-ubhk",
+"cid": "1832593616899841678",
+"address": "10 Aehyang 10-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "송담추어탕 내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"우마이야": {
+"dist": 4,
+"rating": 4.5,
+"ratingCount": 6,
+"googleName": "우마이야 본점",
+"googlePlaceId": "ChIJu3M3uL-LejURfiX8qyb8_7A",
+"cid": "12754189912760919422",
+"address": "30 Aehyang 4-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "우마이야 홍북읍 홍성군",
+"status": "ok"
+},
+"인삼추어탕": {
+"dist": 5,
+"rating": 4.4,
+"ratingCount": 71,
+"googleName": "인삼추어탕",
+"googlePlaceId": "ChIJG-5uetz1ejURepVK5-69Gkc",
+"cid": "5123616359867651450",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 애향15길 30",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "인삼추어탕 삽교읍 예산군",
+"status": "ok"
+},
+"장혁민의부대찌개 내포신도시점": {
+"dist": 9,
+"rating": 4.3,
+"ratingCount": 41,
+"googleName": "장혁민의부대찌개 내포점",
+"googlePlaceId": "ChIJa8SVCT2pejUR8-AAv8xBfZA",
+"cid": "10411550261184094451",
+"address": "81 Yehak-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "장혁민의부대찌개 내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"노이": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 8,
+"googleName": "NOI",
+"googlePlaceId": "ChIJ5eH0pNOLejURqQtEC8XNY78",
+"address": "Chungcheongnam-do, Hongseong, Uihyang-ro, 273 115호",
+"q": "노이 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"배스킨라빈스 충남내포점": {
+"status": "ok",
+"match": "loc",
+"dist": 13,
+"rating": 3.8,
+"ratingCount": 5,
+"googleName": "Baskin Robbins",
+"googlePlaceId": "ChIJ2xHZZ_-LejURmnCEya-HhCs",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 의향로 263",
+"q": "배스킨라빈스 충남내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"빠레뜨한남 내포신도시점": {
+"dist": 1,
+"rating": 4,
+"ratingCount": 6,
+"googleName": "빠레뜨한남 내포신도시점",
+"googlePlaceId": "ChIJ5eSqiE6LejURv70-AQmrIig",
+"cid": "2892061965889224127",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 20 119호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "빠레뜨한남 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"싱싱횟집": {
+"status": "no_match",
+"q": "싱싱횟집 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"한마음정육식당 홍성내포점": {
+"status": "no_match",
+"q": "한마음정육식당 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"한솥도시락 내포신도시점": {
+"dist": 26,
+"rating": 3,
+"ratingCount": 1,
+"googleName": "한솥도시락 내포신도시점",
+"googlePlaceId": "ChIJCWLRVQCLejURrYG5f3VVPao",
+"cid": "12267054923169497517",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sanghacheon-ro, 31 국제아르페온 1차 108호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "한솥도시락 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"한우1번지": {
+"dist": 3,
+"rating": 4.8,
+"ratingCount": 5,
+"googleName": "한우일번지",
+"googlePlaceId": "ChIJk-Kxh8-LejURX2QXyxhfxQw",
+"cid": "920246258958296159",
+"address": "172 Munhwa-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "한우1번지 홍성읍 홍성군",
+"status": "ok"
+},
+"햇살머믄꼬마김밥 내포1호점": {
+"dist": 19,
+"rating": 4.3,
+"ratingCount": 23,
+"googleName": "햇살머믄꼬마김밥",
+"googlePlaceId": "ChIJFUACLDaLejUR1a1LH5CH_0s",
+"cid": "5476244724975906261",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 충남대로 24 댕냥그룸스 1층",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "햇살머믄꼬마김밥 내포1호점 홍북읍 홍성군",
+"status": "ok"
+},
+"홍혜왕짬뽕": {
+"dist": 18,
+"rating": 3.3,
+"ratingCount": 6,
+"googleName": "홍혜왕짬뽕",
+"googlePlaceId": "ChIJh085yZj1ejURD84LByTrEis",
+"cid": "3103801633181257231",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Cheongsa-ro 192beon-gil, 20 에드가1차상가 110호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍혜왕짬뽕 삽교읍 예산군",
+"status": "ok"
+},
+"금호가든": {
+"dist": 23,
+"rating": 4.3,
+"ratingCount": 155,
+"googleName": "금호가든",
+"googlePlaceId": "ChIJGWThmbyLejURIAVspsSdcf8",
+"cid": "18406666619971175712",
+"address": "295-7 Naebeop-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "금호가든 홍성읍 홍성군",
+"status": "ok"
+},
+"김창범한우 정육점식당": {
+"dist": 14,
+"rating": 4,
+"ratingCount": 65,
+"googleName": "김창범정육점식당",
+"googlePlaceId": "ChIJ30R6d0DyejURrBF3aXB6dlo",
+"cid": "6518532133889708460",
+"address": "1 Banga-gil, Sapgyo, Yesan-gun",
+"match": "near",
+"checked": "2026-12-08",
+"q": "김창범한우 정육점식당 삽교읍 예산군",
+"status": "ok"
+},
+"꽃마름 내포신도시점": {
+"dist": 11,
+"rating": null,
+"ratingCount": null,
+"googleName": "꽃마름 내포신도시점",
+"googlePlaceId": "ChIJ8YXcUgCLejUR2vBZIZPnT28",
+"cid": "8020884080475893978",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sin-gyeong-ri, 550 청담프라자 2층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "꽃마름 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"내포김밥": {
+"dist": 48,
+"rating": null,
+"ratingCount": null,
+"googleName": "내포김밥",
+"googlePlaceId": "ChIJoW4iIJqLejURsHwqmkorA2I",
+"cid": "7062536240061119664",
+"address": "1181 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포김밥 홍북읍 홍성군",
+"status": "norating"
+},
+"대흥식당 내포점": {
+"dist": 220,
+"rating": 4.6,
+"ratingCount": 25,
+"googleName": "대흥식당 내포점",
+"googlePlaceId": "ChIJSasTQi71ejURAfrmK3Ppj60",
+"cid": "12506471371098225153",
+"address": "256 Suamsan-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "대흥식당 내포점 삽교읍 예산군",
+"status": "ok"
+},
+"돼지한근 내포점": {
+"dist": 2,
+"rating": 4.5,
+"ratingCount": 13,
+"googleName": "돼지한근 내포점",
+"googlePlaceId": "ChIJnVW-YFSLejURVpCytBx1Yr8",
+"cid": "13790713775113015382",
+"address": "Sin-gyeong-ri, Hongbuk-eup, Hongseong-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "돼지한근 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"두끼떡볶이 홍성내포점": {
+"status": "ok",
+"match": "loc",
+"dist": 18,
+"rating": 4.4,
+"ratingCount": 54,
+"googleName": "Dookki Topokki",
+"googlePlaceId": "ChIJ_XBcFQiLejURsEKhkng_-iI",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 21 2층",
+"q": "두끼떡볶이 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"목구멍 예산내포신도시점": {
+"dist": 17,
+"rating": 4.5,
+"ratingCount": 4,
+"googleName": "목구멍 예산내포신도시점",
+"googlePlaceId": "ChIJX4B4ub71ejURUGs7TTWSu-4",
+"cid": "17202503959298403152",
+"address": "964 Mok-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "목구멍 예산내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"무진장집": {
+"status": "ok",
+"match": "loc",
+"dist": 2,
+"rating": 4.2,
+"ratingCount": 60,
+"googleName": "Restaurant",
+"googlePlaceId": "ChIJO5qHN47uejURBs2gfu6KysQ",
+"address": "16 Sanseonggongwon 2-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"q": "무진장집 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"물고기카페분식 내포신도시점": {
+"status": "no_match",
+"q": "물고기카페분식 내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"미스터구마라탕": {
+"status": "no_match",
+"q": "미스터구마라탕 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"미쓰족발 홍성점": {
+"dist": 5,
+"rating": 3.2,
+"ratingCount": 6,
+"googleName": "미쓰족발",
+"googlePlaceId": "ChIJYcYRciuKejURBuBP1q0uwho",
+"cid": "1928154914627772422",
+"address": "864-3 Wolsan-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "미쓰족발 홍성점 홍성읍 홍성군",
+"status": "ok"
+},
+"바다곱창": {
+"dist": 4,
+"rating": 4,
+"ratingCount": 109,
+"googleName": "바다곱창",
+"googlePlaceId": "ChIJq2SiWo7uejURc38X9ebPt88",
+"cid": "14967660477450518387",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "바다곱창 예산읍 예산군",
+"status": "ok"
+},
+"북경반점": {
+"dist": 4,
+"rating": null,
+"ratingCount": null,
+"googleName": "북경반점",
+"googlePlaceId": "ChIJbXJYJsuLejURvJKYnMa_Gtc",
+"cid": "15499911927300657852",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 48beon-gil, 10-1 북경반점",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "북경반점 홍북읍 홍성군",
+"status": "norating"
+},
+"손만두대장분식": {
+"dist": 8,
+"rating": 4.7,
+"ratingCount": 7,
+"googleName": "손만두대장분식",
+"googlePlaceId": "ChIJ_w_9ZQKLejURRtL-CRHnn28",
+"cid": "8043401519875150406",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 146 1층 101호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "손만두대장분식 홍북읍 홍성군",
+"status": "ok"
+},
+"신공주칼국수": {
+"dist": 1,
+"rating": null,
+"ratingCount": null,
+"googleName": "신공주칼국수쭈꾸미",
+"googlePlaceId": "ChIJL5nVr-H1ejUR575ml5GT2-g",
+"cid": "16779167090218548967",
+"address": "217 Cheongsa-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "신공주칼국수 삽교읍 예산군",
+"status": "norating"
+},
+"영삼이네우정소갈비 내포신도시점": {
+"dist": 0,
+"rating": 4,
+"ratingCount": 1,
+"googleName": "영삼이네 우정소갈비 내포신도시점",
+"googlePlaceId": "ChIJqQQgTgD1ejURhd_-lGGVh1I",
+"cid": "5946886079310126981",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 25 1층 104호, 105호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "영삼이네우정소갈비 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"우마카": {
+"status": "no_match",
+"q": "우마카 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"퀴즈노스 충남내포신도시점": {
+"dist": 3,
+"rating": null,
+"ratingCount": null,
+"googleName": "퀴즈노스 충남내포신도시점",
+"googlePlaceId": "ChIJ4WbPiTOLejUR51Ep8zk2iys",
+"cid": "3137661187914289639",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 146 1층 120호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "퀴즈노스 충남내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"큰손뼈다귀감자탕 예산본점": {
+"dist": 3,
+"rating": 4.5,
+"ratingCount": 27,
+"googleName": "큰손뼈다귀감자탕 예산본점",
+"googlePlaceId": "ChIJn06IUo7uejURnDU7Qh4Yv9E",
+"cid": "15113825392717936028",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "큰손뼈다귀감자탕 예산본점 예산읍 예산군",
+"status": "ok"
+},
+"홍주소반": {
+"dist": 17,
+"rating": 4.7,
+"ratingCount": 18,
+"googleName": "홍주소반",
+"googlePlaceId": "ChIJu86BODqLejURjyCAZRTd_MU",
+"cid": "14266520799274868879",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 19 서림빌딩 11 102호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍주소반 홍북읍 홍성군",
+"status": "ok"
+},
+"BBQ 충남내포점": {
+"status": "no_match",
+"q": "BBQ 충남내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"갈매기횟집": {
+"dist": 51,
+"rating": 4,
+"ratingCount": 2,
+"googleName": "갈매기횟집",
+"googlePlaceId": "ChIJRwc3-WSLejURFooabKn4mOU",
+"cid": "16544246637692357142",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 애향9길 2-1",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "갈매기횟집 홍북읍 홍성군",
+"status": "ok"
+},
+"고반식당 내포신도시점": {
+"dist": 19,
+"rating": 3,
+"ratingCount": 1,
+"googleName": "고반식당 내포신도시점",
+"googlePlaceId": "ChIJy6TuZyWLejUR265wUjar2ro",
+"cid": "13464262285777219291",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Uihyang-ro, 263 1층 109호, 110호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "고반식당 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"고쿠텐 홍성내포점": {
+"status": "no_match",
+"q": "고쿠텐 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"나능이능이버섯백숙 내포점": {
+"dist": 2,
+"rating": null,
+"ratingCount": null,
+"googleName": "나능이능이버섯백숙",
+"googlePlaceId": "ChIJ82HFJwCLejURTLswJu0Pgqg",
+"cid": "12142285056566672204",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sin-gyeong-ri, 551 청담프라자 2) 203호",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "나능이능이버섯백숙 내포점 홍북읍 홍성군",
+"status": "norating"
+},
+"내포족발": {
+"status": "no_match",
+"q": "내포족발 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포참치": {
+"status": "no_match",
+"q": "내포참치 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"대박양꼬치": {
+"status": "no_match",
+"q": "대박양꼬치 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"대흥식당딸": {
+"dist": 3,
+"rating": 4.2,
+"ratingCount": 60,
+"googleName": "대흥식당딸",
+"googlePlaceId": "ChIJB21i-8nvejURZZez1ipnILs",
+"cid": "13483890718035646309",
+"address": "239-6 Gwanjak-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "대흥식당딸 예산읍 예산군",
+"status": "ok"
+},
+"돼지우리": {
+"dist": 24,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "돼지우리",
+"googlePlaceId": "ChIJVaG0jCv1ejURG1SF1NyfvoQ",
+"cid": "9565258429388641307",
+"address": "20 Cheongsa-ro 192beon-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "돼지우리 삽교읍 예산군",
+"status": "ok"
+},
+"뚜레쥬르 홍성내포극동점": {
+"status": "no_match",
+"q": "뚜레쥬르 홍성내포극동점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"만해일식": {
+"dist": 1,
+"rating": 3.8,
+"ratingCount": 63,
+"googleName": "만해일식",
+"googlePlaceId": "ChIJY7JJyI_uejURFJ_AA-61tTY",
+"cid": "3942257082702536468",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "만해일식 예산읍 예산군",
+"status": "ok"
+},
+"맛나감자탕 홍성1호점": {
+"status": "ok",
+"match": "loc",
+"dist": 3,
+"rating": 4.3,
+"ratingCount": 142,
+"googleName": "Mattna Gamjatang Hongseong 1",
+"googlePlaceId": "ChIJq6qqqtWLejUR3N_hThGk3Z4",
+"address": "18 Joyang-ro 33beon-gil, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"q": "맛나감자탕 홍성1호점 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"미니양꼬치쇼촬땐 내포점": {
+"status": "no_match",
+"q": "미니양꼬치쇼촬땐 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"민속촌가든": {
+"dist": 8,
+"rating": 4.2,
+"ratingCount": 161,
+"googleName": "민속촌가든",
+"googlePlaceId": "ChIJtehtQS3vejURXA5oWJGx9vA",
+"cid": "17363260651185114716",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sucheol-ri, 452-1 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "민속촌가든 예산읍 예산군",
+"status": "ok"
+},
+"본가왕뼈감자탕 내포점": {
+"status": "no_match",
+"q": "본가왕뼈감자탕 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"산울림": {
+"dist": 1,
+"rating": 4.1,
+"ratingCount": 55,
+"googleName": "산울림",
+"googlePlaceId": "ChIJiQMxMlSKejURjyRUGHotE2Y",
+"cid": "7355272618843579535",
+"address": "422-3 Sangha-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "산울림 홍북읍 홍성군",
+"status": "ok"
+},
+"샐러디 충남내포신도시점": {
+"dist": 26,
+"rating": 1,
+"ratingCount": 1,
+"googleName": "샐러디 내포신도시점",
+"googlePlaceId": "ChIJCwlNSQCLejURla0JJ1pmneA",
+"cid": "16185205173227466133",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro, 146 센텀시티 1층 121호",
+"match": "near",
+"checked": "2026-12-08",
+"q": "샐러디 충남내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"샤브르정원 내포신도시점": {
+"dist": 1,
+"rating": 4.7,
+"ratingCount": 3,
+"googleName": "샤브르정원 내포신도시점",
+"googlePlaceId": "ChIJUxJZKgCLejURh0UH_MMm7hU",
+"cid": "1580243142442435975",
+"address": "21 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "샤브르정원 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"소문난몽돌장어&한우": {
+"dist": 9,
+"rating": 4.2,
+"ratingCount": 55,
+"googleName": "장어&한우",
+"googlePlaceId": "ChIJ3aHpCsf0ejUR1oeHK3SucUE",
+"cid": "4715742098803361750",
+"address": "820 Docheong-daero, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "소문난몽돌장어&한우 삽교읍 예산군",
+"status": "ok"
+},
+"예담": {
+"status": "no_match",
+"q": "예담 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"예당뷔페": {
+"dist": 30,
+"rating": 3.7,
+"ratingCount": 29,
+"googleName": "예당뷔페",
+"googlePlaceId": "ChIJDzt3eUnvejUR0v0l4b_dMl0",
+"cid": "6715673810548686290",
+"address": "99 Geumo-daero, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예당뷔페 예산읍 예산군",
+"status": "ok"
+},
+"오복누룽지삼계탕 예산점": {
+"status": "no_match",
+"q": "오복누룽지삼계탕 예산점 예산읍 예산군",
+"checked": "2026-12-08"
+},
+"잭아저씨족발&보쌈 홍성내포점": {
+"dist": 8,
+"rating": 3.2,
+"ratingCount": 5,
+"googleName": "잭아저씨",
+"googlePlaceId": "ChIJB9woy0CLejURh5ZjzXq65zM",
+"cid": "3740163052149118599",
+"address": "Hongseong-gun, South Korea",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "잭아저씨족발&보쌈 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"지돈가": {
+"dist": 4,
+"rating": 4,
+"ratingCount": 118,
+"googleName": "지돈가",
+"googlePlaceId": "ChIJRWGF1ynsejURbrxFdUN45v8",
+"cid": "18439557955440721006",
+"address": "34 Juan-gil, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "지돈가 예산읍 예산군",
+"status": "ok"
+},
+"초원양꼬치&훠궈": {
+"status": "no_match",
+"q": "초원양꼬치&훠궈 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"토바우 내포점": {
+"dist": 6,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "토바우 농협안심한우마을 내포점",
+"googlePlaceId": "ChIJ94UPYwD1ejURwnQHplk-ScM",
+"cid": "14071847065454343362",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Cheongsa-ro 192beon-gil, 20 3층",
+"match": "near",
+"checked": "2026-12-08",
+"q": "토바우 내포점 삽교읍 예산군",
+"status": "ok"
+},
+"행복김밥": {
+"status": "no_match",
+"q": "행복김밥 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"153포인츠부대찌개 예산점": {
+"dist": 9,
+"rating": 4.1,
+"ratingCount": 21,
+"googleName": "153포인츠부대찌개예산점",
+"googlePlaceId": "ChIJWVAAKJfuejURjRkHbqb_8Ro",
+"cid": "1941614004649007501",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseong-ri, 94번지 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "153포인츠부대찌개 예산점 예산읍 예산군",
+"status": "ok"
+},
+"가장맛있는족발 내포신도시점": {
+"status": "no_match",
+"q": "가장맛있는족발 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"곱이곱다 내포점": {
+"status": "no_match",
+"q": "곱이곱다 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"광천식당": {
+"dist": 16,
+"rating": null,
+"ratingCount": null,
+"googleName": "광천식당",
+"googlePlaceId": "ChIJGTeULACJejURF0jmPzV-Aqc",
+"cid": "12034319921457809431",
+"address": "71-7 Namjang-ro, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "광천식당 홍성읍 홍성군",
+"status": "norating"
+},
+"국수나무 내포신도시점": {
+"dist": 2,
+"rating": null,
+"ratingCount": null,
+"googleName": "국수나무 내포신도시점",
+"googlePlaceId": "ChIJG_xPdgCLejURAIRl5UQ2vX8",
+"cid": "9204572882949473280",
+"address": "42 Cheongsa-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "국수나무 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"굽네치킨 내포신도시1호점": {
+"dist": 86,
+"rating": 4,
+"ratingCount": 4,
+"googleName": "굽네치킨",
+"googlePlaceId": "ChIJVcFmtDmLejUR0Xl4RpCVEJQ",
+"cid": "10669191964130834897",
+"address": "12-1 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "굽네치킨 내포신도시1호점 홍북읍 홍성군",
+"status": "ok"
+},
+"남원추어탕": {
+"dist": 3,
+"rating": 4.2,
+"ratingCount": 57,
+"googleName": "남원추어탕",
+"googlePlaceId": "ChIJaaZiT9eLejURUNiYC76W3Fc",
+"cid": "6331100919158593616",
+"address": "481-11 Ogwan-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "남원추어탕 홍성읍 홍성군",
+"status": "ok"
+},
+"노브랜드버거 충남도청점": {
+"dist": 6,
+"rating": 5,
+"ratingCount": 2,
+"googleName": "노브랜드버거 충남도청점",
+"googlePlaceId": "ChIJsyxGE4mLejURnS93u8cLhuY",
+"cid": "16610977228074200989",
+"address": "Cheongsa-ro 150beon-gil, Hongbuk-eup, Hongseong-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "노브랜드버거 충남도청점 홍북읍 홍성군",
+"status": "ok"
+},
+"로봇초밥마켓 내포신도시점": {
+"dist": 9,
+"rating": null,
+"ratingCount": null,
+"googleName": "로봇초밥마켓내포신도시점",
+"googlePlaceId": "ChIJi1GeaUyLejURAlhcbCrReTc",
+"cid": "3997456124404848642",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sin-gyeong-ri, 588번지 광명헤세드 107호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "로봇초밥마켓 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"배스킨라빈스 충남내포한울마을점": {
+"dist": 17,
+"rating": null,
+"ratingCount": null,
+"googleName": "배스킨라빈스 충남내포한울마을점",
+"googlePlaceId": "ChIJqUFaHuaLejUR5MEz5H0uzc4",
+"cid": "14901617860273226212",
+"address": "1118 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "배스킨라빈스 충남내포한울마을점 홍북읍 홍성군",
+"status": "norating"
+},
+"본죽&비빔밥cafe 충남도청점": {
+"dist": 23,
+"rating": 4,
+"ratingCount": 3,
+"googleName": "본죽&비빔밥 cafe 충남도청점",
+"googlePlaceId": "ChIJhzsaNcuLejURLsWcBwb1Tt4",
+"cid": "16019010330849756462",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 청사로174번길 2",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "본죽&비빔밥cafe 충남도청점 홍북읍 홍성군",
+"status": "ok"
+},
+"수수화로구이": {
+"dist": 30,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "수수화로구이",
+"googlePlaceId": "ChIJOYjaQACLejUREqPMjJpI12c",
+"cid": "7482529134523753234",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 10 수수화로구이 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "수수화로구이 홍북읍 홍성군",
+"status": "ok"
+},
+"신전떡볶이 내포신도시점": {
+"dist": 0,
+"rating": null,
+"ratingCount": null,
+"googleName": "신전떡볶이 내포신도시점",
+"googlePlaceId": "ChIJr3AqKpyLejUR5O2kw-ltZ3s",
+"cid": "8892196840043507172",
+"address": "95 Honghak-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "신전떡볶이 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"쑈진즈마라탕 내포점": {
+"status": "no_match",
+"q": "쑈진즈마라탕 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"애플꼬마김밥 홍성내포점": {
+"status": "no_match",
+"q": "애플꼬마김밥 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"연리홍": {
+"status": "ok",
+"match": "loc",
+"dist": 7,
+"rating": 3.8,
+"ratingCount": 21,
+"googleName": "Yeonlihong",
+"googlePlaceId": "ChIJa8MDTs_1ejURTIOmOc7LErE",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 190",
+"q": "연리홍 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"영애뽈찜밥상": {
+"status": "no_match",
+"q": "영애뽈찜밥상 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"장터국밥": {
+"dist": 4,
+"rating": 3.9,
+"ratingCount": 76,
+"googleName": "장터국밥",
+"googlePlaceId": "ChIJYwZdq4buejUR2YlVwR9oiPc",
+"cid": "17836620809797732825",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "장터국밥 예산읍 예산군",
+"status": "ok"
+},
+"정우손두부마을": {
+"dist": 18,
+"rating": 3.4,
+"ratingCount": 25,
+"googleName": "정우손두부마을",
+"googlePlaceId": "ChIJ3SukARqLejURH0VyKEdton0",
+"cid": "9052918353356801311",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "정우손두부마을 홍북읍 홍성군",
+"status": "ok"
+},
+"족발신선생 충남내포점": {
+"dist": 1,
+"rating": null,
+"ratingCount": null,
+"googleName": "족발신선생 충남내포점",
+"googlePlaceId": "ChIJMx8AUgCLejUR0GwFb_kJoe4",
+"cid": "17195035819191397584",
+"address": "11 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "족발신선생 충남내포점 홍북읍 홍성군",
+"status": "norating"
+},
+"진참치 내포점": {
+"dist": 1,
+"rating": 5,
+"ratingCount": 60,
+"googleName": "진참치 내포점",
+"googlePlaceId": "ChIJOVN1qv-LejURor7M-nG5uyc",
+"cid": "2863085887314247330",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 11 청담프라자 I 113호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "진참치 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"춘천닭갈비": {
+"dist": 13,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "춘천닭갈비",
+"googlePlaceId": "ChIJqzWaSI_uejURv1ehZq4QjbU",
+"cid": "13082130833813362623",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "춘천닭갈비 예산읍 예산군",
+"status": "ok"
+},
+"핑거스샐러드": {
+"dist": 6,
+"rating": null,
+"ratingCount": null,
+"googleName": "핑거스샐러드",
+"googlePlaceId": "ChIJ74OfVimLejURcJdoCTZNWoQ",
+"cid": "9537020055391868784",
+"address": "587-1 Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "핑거스샐러드 홍북읍 홍성군",
+"status": "norating"
+},
+"홍성옛날순대국밥": {
+"dist": 3,
+"rating": 4.2,
+"ratingCount": 5,
+"googleName": "홍성옛날순대국밥",
+"googlePlaceId": "ChIJu9_wIzL1ejURdPsl4M4HNx4",
+"cid": "2177217529962167156",
+"address": "3 Aehyang 7-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "홍성옛날순대국밥 홍북읍 홍성군",
+"status": "ok"
+},
+"가마치통닭 홍성내포한울마을점": {
+"status": "no_match",
+"q": "가마치통닭 홍성내포한울마을점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"경성한우국밥": {
+"dist": 2,
+"rating": 5,
+"ratingCount": 4,
+"googleName": "경성한우국밥 홍성내포점",
+"googlePlaceId": "ChIJie0NzL2LejURm2X0kQ-gnO8",
+"cid": "17265851060165305755",
+"address": "7 Aehyang 6-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "경성한우국밥 홍북읍 홍성군",
+"status": "ok"
+},
+"그집짬뽕": {
+"status": "no_match",
+"q": "그집짬뽕 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"남가네설악추어탕 내포점": {
+"dist": 24,
+"rating": null,
+"ratingCount": null,
+"googleName": "남가네 설악추어탕 내포점",
+"googlePlaceId": "ChIJxZ3hSQD1ejURWxl7DK-J4JI",
+"cid": "10583610509242341723",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Cheongsa-ro, 225 2차 1층 엔젤스타워",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "남가네설악추어탕 내포점 삽교읍 예산군",
+"status": "norating"
+},
+"내포냉삼집": {
+"dist": 10,
+"rating": 4.3,
+"ratingCount": 4,
+"googleName": "내포냉삼집",
+"googlePlaceId": "ChIJDYn3ZO6LejUR55yYhjTyMUg",
+"cid": "5202205352000003303",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 10 117 호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포냉삼집 홍북읍 홍성군",
+"status": "ok"
+},
+"내포솥뚜껑삼겹살": {
+"status": "no_match",
+"q": "내포솥뚜껑삼겹살 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포풍천장어": {
+"status": "no_match",
+"q": "내포풍천장어 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"다사랑치킨 홍성내포점": {
+"status": "no_match",
+"q": "다사랑치킨 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"달항아리보쌈": {
+"status": "no_match",
+"q": "달항아리보쌈 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"동대문엽기떡볶이 홍성내포점": {
+"status": "no_match",
+"q": "동대문엽기떡볶이 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"둥둥막창": {
+"dist": 6,
+"rating": null,
+"ratingCount": null,
+"googleName": "둥둥막창",
+"googlePlaceId": "ChIJsQUYVwD1ejUR8fzpuW2XFZ8",
+"cid": "11463234924067814641",
+"address": "610 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "둥둥막창 홍북읍 홍성군",
+"status": "norating"
+},
+"또또꼬마김밥 홍성내포점": {
+"status": "no_match",
+"q": "또또꼬마김밥 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"먼동": {
+"status": "no_match",
+"q": "먼동 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"멕시카나치킨 내포신도시점": {
+"status": "no_match",
+"q": "멕시카나치킨 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"무봉리토종순대국 홍성점": {
+"dist": 3,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "무봉리토종순대국 홍성점",
+"googlePlaceId": "ChIJlebUNuGLejURMhTBIWThjI4",
+"cid": "10271832670304539698",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Joyang-ro 246beon-gil, 74 1층",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "무봉리토종순대국 홍성점 홍성읍 홍성군",
+"status": "ok"
+},
+"밭두렁": {
+"status": "no_result",
+"q": "밭두렁 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"배부른집밥": {
+"status": "no_match",
+"q": "배부른집밥 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"백삼집": {
+"status": "no_match",
+"q": "백삼집 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"서울식당 내포점": {
+"dist": 9,
+"rating": 4.2,
+"ratingCount": 20,
+"googleName": "서울식당내포점",
+"googlePlaceId": "ChIJ3UwzdVmLejURkHjCx2KRFQc",
+"cid": "510473986220652688",
+"address": "261-21 Daedong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "서울식당 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"소라수산": {
+"status": "no_match",
+"q": "소라수산 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"아빠곰탕 홍성내포신도시점": {
+"dist": 4,
+"rating": 5,
+"ratingCount": 2,
+"googleName": "아빠곰탕 홍성내포신도시점",
+"googlePlaceId": "ChIJqX9AAMCLejURKi-xYmTgu5o",
+"cid": "11149752024242925354",
+"address": "11 Aehyang 2-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "아빠곰탕 홍성내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"양평해장국 홍성내포점": {
+"status": "no_match",
+"q": "양평해장국 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"여여": {
+"dist": 28,
+"rating": 5,
+"ratingCount": 9,
+"googleName": "내포 여여",
+"googlePlaceId": "ChIJmd9wGc2LejURNi8kRTT6QzA",
+"cid": "3477898439665397558",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sin-gyeong-ri, 583 여여 레스토랑 2층",
+"match": "near",
+"checked": "2026-12-08",
+"q": "여여 홍북읍 홍성군",
+"status": "ok"
+},
+"영미집밥": {
+"dist": 9,
+"rating": 4,
+"ratingCount": 7,
+"googleName": "영미집밥",
+"googlePlaceId": "ChIJrSTEzFD1ejURP_ljOAWT9tk",
+"cid": "15705902401131379007",
+"address": "20 Aehyang 9-gil, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "영미집밥 삽교읍 예산군",
+"status": "ok"
+},
+"예서담": {
+"status": "no_match",
+"q": "예서담 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"옛날아우내순대": {
+"dist": 4,
+"rating": 3.8,
+"ratingCount": 6,
+"googleName": "옛날아우내순대",
+"googlePlaceId": "ChIJC0ZMegD1ejUR0KUgPuLX55k",
+"cid": "11090069974128043472",
+"address": "1209 Mok-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "옛날아우내순대 삽교읍 예산군",
+"status": "ok"
+},
+"왕짜장 홍성점": {
+"status": "no_match",
+"q": "왕짜장 홍성점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"이훠궈": {
+"status": "no_match",
+"q": "이훠궈 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"정통집 내포신도시점": {
+"status": "norating",
+"q": "정통집 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"청년피자 내포신도시점": {
+"status": "no_match",
+"q": "청년피자 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"청담": {
+"status": "no_match",
+"q": "청담 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"페어링 다이닝": {
+"status": "no_match",
+"q": "페어링 다이닝 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"푸라닭치킨 충남내포신도시점": {
+"dist": 7,
+"rating": 4.3,
+"ratingCount": 4,
+"googleName": "푸라닭 충남내포신도시점",
+"googlePlaceId": "ChIJr5xka171ejURfFQccFkbKZM",
+"cid": "10604036868567487612",
+"address": "374-23 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "푸라닭치킨 충남내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"한성막횟집 내포신도시점": {
+"status": "no_match",
+"q": "한성막횟집 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"후라이드참잘하는집 내포신도시점": {
+"status": "no_match",
+"q": "후라이드참잘하는집 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"60계치킨 충남내포점": {
+"dist": 12,
+"rating": 3.5,
+"ratingCount": 4,
+"googleName": "60계치킨 충남내포점",
+"googlePlaceId": "ChIJeUE-ajmLejUR7BUXCHg_RsU",
+"cid": "14215119058605905388",
+"address": "10-1 Cheongsa-ro 48beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "60계치킨 충남내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"803별미칡냉면": {
+"status": "no_match",
+"q": "803별미칡냉면 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"BHC치킨 내포2호점": {
+"status": "no_match",
+"q": "BHC치킨 내포2호점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"BHC치킨 내포신도시점": {
+"dist": 12,
+"rating": 4.6,
+"ratingCount": 5,
+"googleName": "BHC치킨 내포신도시점",
+"googlePlaceId": "ChIJL4nqCTaLejURDyzumAuNhsg",
+"cid": "14449391535414717455",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 자경로 17",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "BHC치킨 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"감동까스 홍성내포점": {
+"status": "no_match",
+"q": "감동까스 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"고가연탄구이": {
+"dist": 16,
+"rating": 3.8,
+"ratingCount": 4,
+"googleName": "고가연탄구이",
+"googlePlaceId": "ChIJ7wH4Y1mLejURQiIho0MNg44",
+"cid": "10269066159485690434",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 애향1길 27",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "고가연탄구이 홍북읍 홍성군",
+"status": "ok"
+},
+"고기방앗간": {
+"dist": 25,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "고기방앗간",
+"googlePlaceId": "ChIJkVlcGQD1ejURLNE0kqmv5vs",
+"cid": "18151388491000631596",
+"address": "225 Cheongsa-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "고기방앗간 삽교읍 예산군",
+"status": "ok"
+},
+"국밥생각 내포신도시점": {
+"status": "no_match",
+"q": "국밥생각 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"기영이숯불두마리치킨 충남내포점": {
+"status": "no_match",
+"q": "기영이숯불두마리치킨 충남내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포하림치킨": {
+"status": "no_match",
+"q": "내포하림치킨 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"노랑통닭 예산내포점": {
+"status": "no_match",
+"q": "노랑통닭 예산내포점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"다해": {
+"status": "no_match",
+"q": "다해 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"대덕생고기": {
+"status": "no_match",
+"q": "대덕생고기 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"루리케이크": {
+"status": "no_match",
+"q": "루리케이크 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"바른칼국수": {
+"dist": 6,
+"rating": null,
+"ratingCount": null,
+"googleName": "바른칼국수",
+"googlePlaceId": "ChIJu4F3-riJejURoL_z2nABUzU",
+"cid": "3842416491298537376",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Chungseo-ro, 1290 바른칼국수",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "바른칼국수 홍성읍 홍성군",
+"status": "norating"
+},
+"부자갈비": {
+"status": "no_match",
+"q": "부자갈비 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"사계절복코다리": {
+"dist": 14,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "사계절복코다리",
+"googlePlaceId": "ChIJOx6zZn2JejURNExmKxzLDJU",
+"cid": "10740182533219437620",
+"address": "114-1번지 Namjang-ri, Hongseong-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "사계절복코다리 홍성읍 홍성군",
+"status": "ok"
+},
+"손정보쌈 내포신도시점": {
+"dist": 1,
+"rating": null,
+"ratingCount": null,
+"googleName": "손정보쌈 내포신도시점",
+"googlePlaceId": "ChIJvaTHEwCLejUR9V1yzvQrlmU",
+"cid": "7320086574772936181",
+"address": "2 Aehyang 7-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "손정보쌈 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"수미반점": {
+"dist": 16,
+"rating": null,
+"ratingCount": null,
+"googleName": "수미반점",
+"googlePlaceId": "ChIJD3bKZgDvejURTP_B9N-JqgM",
+"cid": "264175123131662156",
+"address": "1141 Chungseo-ro, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "수미반점 예산읍 예산군",
+"status": "norating"
+},
+"얌샘김밥 내포신도시점": {
+"dist": 75,
+"rating": 3.5,
+"ratingCount": 2,
+"googleName": "얌샘김밥 내포신도시점",
+"googlePlaceId": "ChIJx6aE3SuLejURRjO3_mfONGE",
+"cid": "7004450266518336326",
+"address": "11 Suamcheon-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "얌샘김밥 내포신도시점 삽교읍 예산군",
+"status": "ok"
+},
+"엔젤식당": {
+"dist": 10,
+"rating": null,
+"ratingCount": null,
+"googleName": "엔젤식당",
+"googlePlaceId": "ChIJbXyzlUCLejURxgP5B5WBVWI",
+"cid": "7085712065821213638",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 의향로 273 펠리피아 2층 205호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "엔젤식당 홍북읍 홍성군",
+"status": "norating"
+},
+"여왕의부엌중식": {
+"status": "no_match",
+"q": "여왕의부엌중식 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"연어이야기": {
+"status": "no_result",
+"q": "연어이야기 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"예산장터국수": {
+"dist": 7,
+"rating": 4.2,
+"ratingCount": 33,
+"googleName": "예산장터국수",
+"googlePlaceId": "ChIJN_hWFOzvejURGM_KDQAn9W4",
+"cid": "7995339594651062040",
+"address": "157 Cheonbyeon-ro, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "예산장터국수 예산읍 예산군",
+"status": "ok"
+},
+"오후": {
+"status": "no_match",
+"q": "오후 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"와플대학 충남도청캠퍼스": {
+"status": "no_match",
+"q": "와플대학 충남도청캠퍼스 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"족발야시장 내포신도시점": {
+"dist": 15,
+"rating": 4.2,
+"ratingCount": 5,
+"googleName": "족발야시장 내포신도시점",
+"googlePlaceId": "ChIJ1yVcEhL1ejUR4oiUL_ys-pQ",
+"cid": "10735082860920998114",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 청사로174번길 25 202호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "족발야시장 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"천년풍천장어 홍성점": {
+"status": "no_match",
+"q": "천년풍천장어 홍성점 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"천사김밥": {
+"status": "no_match",
+"q": "천사김밥 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"청년다방 홍성내포점": {
+"dist": 17,
+"rating": 3.9,
+"ratingCount": 65,
+"googleName": "청년다방 홍성내포점",
+"googlePlaceId": "ChIJR6A2bU6LejURv5bmFlQudys",
+"cid": "3132023004555810495",
+"address": "21 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "청년다방 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"쿠키즈": {
+"status": "no_match",
+"q": "쿠키즈 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"피자마루 내포신도시점": {
+"dist": 11,
+"rating": null,
+"ratingCount": null,
+"googleName": "피자마루&모던통닭 내포신도시점",
+"googlePlaceId": "ChIJa1EfEQD1ejURyYQ6AmXk-Wg",
+"cid": "7564328171625678025",
+"address": "225 Cheongsa-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "피자마루 내포신도시점 삽교읍 예산군",
+"status": "norating"
+},
+"하누한우": {
+"dist": 4,
+"rating": 4,
+"ratingCount": 13,
+"googleName": "하누한우",
+"googlePlaceId": "ChIJrSEneo_uejURe9qA1i4pIDY",
+"cid": "3900162558446852731",
+"address": "Chungcheongnam-do, Yesan-gun, Yesan-eup, Sanseong-ri, 859번지 1층 KR",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "하누한우 예산읍 예산군",
+"status": "ok"
+},
+"현서네벌집삼겹살": {
+"dist": 1,
+"rating": 4.3,
+"ratingCount": 31,
+"googleName": "현서네벌집삼겹살",
+"googlePlaceId": "ChIJ3yKRnjyJejURgJvJ_PSLIas",
+"cid": "12331291139046480768",
+"address": "3 Aehyang 6-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "현서네벌집삼겹살 홍북읍 홍성군",
+"status": "ok"
+},
+"강다짐 내포신도시": {
+"status": "no_match",
+"q": "강다짐 내포신도시 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포오리마루 민속촌": {
+"dist": 14,
+"rating": 4,
+"ratingCount": 57,
+"googleName": "내포오리마루 민속촌",
+"googlePlaceId": "ChIJty2OLyqKejURUWoA-jxdL9Q",
+"cid": "15289541776419875409",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 174beon-gil, 11 청담프라자 1차 206 호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포오리마루 민속촌 홍북읍 홍성군",
+"status": "ok"
+},
+"네네치킨 내포신도시점": {
+"dist": 48,
+"rating": 3.5,
+"ratingCount": 102,
+"googleName": "네네치킨 내포신도시점",
+"googlePlaceId": "ChIJS7x8yUyLejURiqS-EFa-XaY",
+"cid": "11987947059987522698",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, 충남대로 36 빌앤더스 오피스텔 117호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "네네치킨 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"닭장수후라이드 내포점": {
+"status": "no_match",
+"q": "닭장수후라이드 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"도성이네": {
+"status": "no_match",
+"q": "도성이네 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"돈카츠마켙 홍성내포점": {
+"dist": 33,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "돈카츠마켙 홍성내포점",
+"googlePlaceId": "ChIJM8PyfYSLejUR_xWegIyAMsM",
+"cid": "14065445927173101055",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Chungnam-daero, 50 국제아르페온 2차135호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "돈카츠마켙 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"또봉이통닭 충남내포신도시점": {
+"status": "no_match",
+"q": "또봉이통닭 충남내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"라따코타": {
+"dist": 5,
+"rating": null,
+"ratingCount": null,
+"googleName": "라따코타",
+"googlePlaceId": "ChIJTWTMKD_zejUR3sYvclOC3Qg",
+"cid": "638810017066108638",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, Sapgyo-ro, 86-1 라따코타",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "라따코타 삽교읍 예산군",
+"status": "norating"
+},
+"맘스케익": {
+"status": "no_match",
+"q": "맘스케익 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"무모한초밥 홍성내포점": {
+"status": "no_match",
+"q": "무모한초밥 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"반올림피자 충남홍성내포신도시점": {
+"status": "no_match",
+"q": "반올림피자 충남홍성내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"베트남노상식당 내포점": {
+"status": "no_match",
+"q": "베트남노상식당 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"복호두 홍성내포점": {
+"status": "no_match",
+"q": "복호두 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"본도시락 홍성내포신도시점": {
+"dist": 3,
+"rating": 4,
+"ratingCount": 1,
+"googleName": "본도시락 홍성내포신도시점",
+"googlePlaceId": "ChIJVcFmtDmLejURDnPh7Xt7FcY",
+"cid": "14273450366222824206",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Sanghacheon-ro, 31 국제아르페온 1차 122호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "본도시락 홍성내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"북촌손만두 충남내포신도시점": {
+"status": "no_match",
+"q": "북촌손만두 충남내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"불티나꼬막짬뽕 내포신도시점": {
+"status": "ok",
+"match": "loc",
+"dist": 1,
+"rating": 4,
+"ratingCount": 6,
+"googleName": "빠레뜨한남 내포신도시점",
+"googlePlaceId": "ChIJ5eSqiE6LejURv70-AQmrIig",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 20 119호",
+"q": "불티나꼬막짬뽕 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"빵이당 내포신도시점": {
+"status": "no_match",
+"q": "빵이당 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"살찐수네돈돈가 내포점": {
+"status": "ok",
+"match": "loc",
+"dist": 19,
+"rating": 4.5,
+"ratingCount": 4,
+"googleName": "목구멍 예산내포신도시점",
+"googlePlaceId": "ChIJX4B4ub71ejURUGs7TTWSu-4",
+"address": "964 Mok-ri, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"q": "살찐수네돈돈가 내포점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"삼군짬뽕 본점": {
+"dist": 0,
+"rating": 4.5,
+"ratingCount": 2,
+"googleName": "삼군짬뽕",
+"googlePlaceId": "ChIJj-VMQT6LejURXANwKRDYsb4",
+"cid": "13741001502010377052",
+"address": "2 Aehyang 3-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "삼군짬뽕 본점 홍북읍 홍성군",
+"status": "ok"
+},
+"서창식황해수육 내포점": {
+"status": "no_match",
+"q": "서창식황해수육 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"석태회수산": {
+"status": "no_match",
+"q": "석태회수산 홍성읍 홍성군",
+"checked": "2026-12-08"
+},
+"숯불집": {
+"status": "no_match",
+"q": "숯불집 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"스시윤슬": {
+"status": "no_match",
+"q": "스시윤슬 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"안나제빵소": {
+"status": "no_match",
+"q": "안나제빵소 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"양은이네 홍성내포점": {
+"status": "no_match",
+"q": "양은이네 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"오븐마루치킨 홍성내포점": {
+"dist": 15,
+"rating": null,
+"ratingCount": null,
+"googleName": "오븐마루",
+"googlePlaceId": "ChIJx5JmQ6GLejURiQVNeZipZ1A",
+"cid": "5793785917970646409",
+"address": "210 Sin-gyeong-ri, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "오븐마루치킨 홍성내포점 홍북읍 홍성군",
+"status": "norating"
+},
+"와플칸 내포신도시점": {
+"status": "no_match",
+"q": "와플칸 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"인생극장 예산내포신도시점": {
+"status": "no_match",
+"q": "인생극장 예산내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"직화계 내포점": {
+"dist": 34,
+"rating": null,
+"ratingCount": null,
+"googleName": "직화계 내포점",
+"googlePlaceId": "ChIJLS71dXyLejURXzw6w4sWEz4",
+"cid": "4472943644440673375",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Jagyeong-ro, 18 상가동 110호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "직화계 내포점 홍북읍 홍성군",
+"status": "norating"
+},
+"진식당": {
+"status": "no_match",
+"q": "진식당 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"태평양": {
+"status": "no_match",
+"q": "태평양 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"파파존스 내포신도시점": {
+"status": "norating",
+"q": "파파존스 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"프레씨엘 홍성내포점": {
+"status": "no_match",
+"q": "프레씨엘 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"피자마루 충남홍성점": {
+"dist": 14,
+"rating": 4.1,
+"ratingCount": 24,
+"googleName": "피자마루 홍성점",
+"googlePlaceId": "ChIJFZSit8-LejUR_LE3mhFTXf0",
+"cid": "18256839799496749564",
+"address": "Hongseong-gun, South Korea",
+"match": "near",
+"checked": "2026-12-08",
+"q": "피자마루 충남홍성점 홍성읍 홍성군",
+"status": "ok"
+},
+"한우명품관": {
+"dist": 54,
+"rating": 4.1,
+"ratingCount": 188,
+"googleName": "예산축산업협동조합한우명품관",
+"googlePlaceId": "ChIJfaZh2pnuejURFag27HHbqi4",
+"cid": "3362741354126288917",
+"address": "Yesan-gun, 예산읍 산성리 116-2번지 예산군 충청남도 KR",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "한우명품관 예산읍 예산군",
+"status": "ok"
+},
+"햇살머믄꼬마김밥 예산점": {
+"dist": 36,
+"rating": 3.7,
+"ratingCount": 3,
+"googleName": "햇살머믄꼬마김밥",
+"googlePlaceId": "ChIJyaHF8C7sejURBQfMTqi19Tw",
+"cid": "4392616746050914053",
+"address": "Yesan-gun, South Korea",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "햇살머믄꼬마김밥 예산점 예산읍 예산군",
+"status": "ok"
+},
+"호식이두마리치킨 예산점": {
+"dist": 4,
+"rating": 4.8,
+"ratingCount": 4,
+"googleName": "호식이두마리치킨예산점",
+"googlePlaceId": "ChIJZ26Ib4LuejURTJ5IxLy4efI",
+"cid": "17472199350247005772",
+"address": "133 Yeokjeon-ro, Yesan-eup, Yesan-gun",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "호식이두마리치킨 예산점 예산읍 예산군",
+"status": "ok"
+},
+"홍익궁중전통육개장 충남예산점": {
+"dist": 8,
+"rating": 4.2,
+"ratingCount": 68,
+"googleName": "홍익궁중전통육개장예산점",
+"googlePlaceId": "ChIJ1X39oo7uejURzReYO0ZjXek",
+"cid": "16815705736969983949",
+"address": "636 Sanseong-ri, Yesan-eup, Yesan-gun, Chungcheongnam-do",
+"match": "near",
+"checked": "2026-12-08",
+"q": "홍익궁중전통육개장 충남예산점 예산읍 예산군",
+"status": "ok"
+},
+"황제가 내포점": {
+"status": "no_match",
+"q": "황제가 내포점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"훌랄라참숯치킨 내포신도시점": {
+"status": "no_match",
+"q": "훌랄라참숯치킨 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"88모먼트 내포신도시점": {
+"status": "no_match",
+"q": "88모먼트 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"가마치통닭 예산내포점": {
+"status": "no_match",
+"q": "가마치통닭 예산내포점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"가마치통닭 홍성내포점": {
+"status": "no_match",
+"q": "가마치통닭 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"고씨네카레 내포신도시점": {
+"status": "no_match",
+"q": "고씨네카레 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"고촌": {
+"status": "no_match",
+"q": "고촌 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"김밥한입 내포신도시점": {
+"status": "no_match",
+"q": "김밥한입 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포복집": {
+"dist": 9,
+"rating": 4.3,
+"ratingCount": 27,
+"googleName": "내포복집",
+"googlePlaceId": "ChIJTSVcRk2LejURGt6rxmkiucU",
+"cid": "14247456733863337498",
+"address": "Hongseong-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "내포복집 홍북읍 홍성군",
+"status": "ok"
+},
+"내포상점": {
+"status": "no_match",
+"q": "내포상점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"내포회관": {
+"status": "no_match",
+"q": "내포회관 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"냉면선생유사부 내포신도시점": {
+"status": "no_match",
+"q": "냉면선생유사부 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"냉면장인임사부 숯불구이 도청점": {
+"status": "no_match",
+"q": "냉면장인임사부 숯불구이 도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"노상치킨 충남내포점": {
+"status": "no_match",
+"q": "노상치킨 충남내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"누구나홀딱반한닭 홍성내포점": {
+"status": "no_match",
+"q": "누구나홀딱반한닭 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"눅": {
+"status": "no_match",
+"q": "눅 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"대패집": {
+"status": "ok",
+"match": "loc",
+"dist": 16,
+"rating": 5,
+"ratingCount": 1,
+"googleName": "Daepaejib",
+"googlePlaceId": "ChIJoU23Pkf1ejUR-PVH4Ft0TEk",
+"address": "Chungcheongnam-do, Yesan-gun, Sapgyo, 청사로 192번길 20 에드가프라자 1차 122호",
+"q": "대패집 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"대표곱창": {
+"status": "no_match",
+"q": "대표곱창 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"도미노피자 홍성내포점": {
+"dist": 5,
+"rating": 4,
+"ratingCount": 2,
+"googleName": "도미노피자 홍성내포점",
+"googlePlaceId": "ChIJdZXLMDyLejURgWBIJ8Mux_k",
+"cid": "17998405851522031745",
+"address": "140 Chungnam-daero, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "도미노피자 홍성내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"땅스떡볶이 내포신도시점": {
+"status": "no_match",
+"q": "땅스떡볶이 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"뚜레쥬르 내포하나로마트점": {
+"status": "no_match",
+"q": "뚜레쥬르 내포하나로마트점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"뚱보아저씨수제돈가스 내포점": {
+"status": "no_match",
+"q": "뚱보아저씨수제돈가스 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"롯데리아 내포신도시점": {
+"dist": 2,
+"rating": null,
+"ratingCount": null,
+"googleName": "롯데리아 내포신도시점",
+"googlePlaceId": "ChIJ7R-4nhOLejURs3NqjqptO-E",
+"cid": "16229686261460923315",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Honghak-ro, 91 103호",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "롯데리아 내포신도시점 홍북읍 홍성군",
+"status": "norating"
+},
+"만타스시 홍성내포점": {
+"status": "no_match",
+"q": "만타스시 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"면천갈비 내포점": {
+"dist": 7,
+"rating": 3.9,
+"ratingCount": 310,
+"googleName": "면천갈비 내포점",
+"googlePlaceId": "ChIJ9cY2WU2LejURK4ojHmIV_hY",
+"cid": "1656785224075545131",
+"address": "21 Aehyang 3-gil, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "면천갈비 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"모던통닭 내포신도시점": {
+"dist": 25,
+"rating": null,
+"ratingCount": null,
+"googleName": "피자마루&모던통닭 내포신도시점",
+"googlePlaceId": "ChIJa1EfEQD1ejURyYQ6AmXk-Wg",
+"cid": "7564328171625678025",
+"address": "225 Cheongsa-ro, Sapgyo, Yesan-gun, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "모던통닭 내포신도시점 삽교읍 예산군",
+"status": "norating"
+},
+"미카도스시 내포신도시점": {
+"status": "no_match",
+"q": "미카도스시 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"백호냉면 내포신도시점": {
+"status": "no_match",
+"q": "백호냉면 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"베이커리": {
+"status": "no_match",
+"q": "베이커리 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"벽돌곱창 홍성내포점": {
+"status": "no_match",
+"q": "벽돌곱창 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"보드람치킨 예산내포신도시점": {
+"status": "no_match",
+"q": "보드람치킨 예산내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"봉주르샤": {
+"status": "no_match",
+"q": "봉주르샤 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"빵빵한슈퍼삼겹살 홍성내포점": {
+"status": "no_match",
+"q": "빵빵한슈퍼삼겹살 홍성내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"샐럽스프 내포신도시점": {
+"status": "no_match",
+"q": "샐럽스프 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"아빠애김밥 내포신도시점": {
+"dist": 13,
+"rating": 5,
+"ratingCount": 3,
+"googleName": "아빠애김밥",
+"googlePlaceId": "ChIJZWpXjT2LejURmyM_EDLhFUw",
+"cid": "5482535726530634651",
+"address": "152 Cheongsa-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "아빠애김밥 내포신도시점 홍북읍 홍성군",
+"status": "ok"
+},
+"온기분식": {
+"status": "no_match",
+"q": "온기분식 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"와플칸 내포점": {
+"status": "no_match",
+"q": "와플칸 내포점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"우리할매떡볶이 내포신도시점": {
+"status": "no_match",
+"q": "우리할매떡볶이 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"우아한주모국밥 내포신도시점": {
+"status": "ok",
+"match": "loc",
+"dist": 16,
+"rating": 4.7,
+"ratingCount": 18,
+"googleName": "홍주소반",
+"googlePlaceId": "ChIJu86BODqLejURjyCAZRTd_MU",
+"address": "Chungcheongnam-do, Hongseong, Hongbuk-eup, Cheongsa-ro 150beon-gil, 19 서림빌딩 11 102호",
+"q": "우아한주모국밥 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"자담치킨 내포신도시점": {
+"status": "no_match",
+"q": "자담치킨 내포신도시점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"정담집": {
+"status": "no_match",
+"q": "정담집 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"차이난짬뽕 내포신도시점": {
+"status": "no_match",
+"q": "차이난짬뽕 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"처갓집양념치킨 내포점": {
+"dist": 6,
+"rating": 4.7,
+"ratingCount": 10,
+"googleName": "처갓집양념치킨 내포점",
+"googlePlaceId": "ChIJCRdO-0iLejUROt0j7ssy5mU",
+"cid": "7342612093929250106",
+"address": "17 Jagyeong-ro, Hongbuk-eup, Hongseong, Chungcheongnam-do",
+"match": "exact",
+"checked": "2026-12-08",
+"q": "처갓집양념치킨 내포점 홍북읍 홍성군",
+"status": "ok"
+},
+"치마저고리": {
+"status": "no_match",
+"q": "치마저고리 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"탕앤탕": {
+"status": "no_match",
+"q": "탕앤탕 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"탕화쿵푸마라탕 내포반도유보라점": {
+"status": "no_match",
+"q": "탕화쿵푸마라탕 내포반도유보라점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"통크게한판멍석갈비": {
+"status": "no_match",
+"q": "통크게한판멍석갈비 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"포아이니쌀국수전문점": {
+"dist": 11,
+"rating": 4.5,
+"ratingCount": 11,
+"googleName": "포아이니",
+"googlePlaceId": "ChIJd9GcenCLejURiRFb7ZIij38",
+"cid": "9191603378929209737",
+"address": "Hongseong, Hongbuk-eup, 청사로150번길 20",
+"match": "contain",
+"checked": "2026-12-08",
+"q": "포아이니쌀국수전문점 홍북읍 홍성군",
+"status": "ok"
+},
+"폴": {
+"status": "no_match",
+"q": "폴 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"푸라닭치킨 충남내포목리점": {
+"status": "no_match",
+"q": "푸라닭치킨 충남내포목리점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"프레드피자 충남도청점": {
+"status": "no_match",
+"q": "프레드피자 충남도청점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"한앤둘치킨 내포신도시점": {
+"status": "no_match",
+"q": "한앤둘치킨 내포신도시점 홍북읍 홍성군",
+"checked": "2026-12-08"
+},
+"햇살머믄꼬마김밥 내포2호점": {
+"status": "no_match",
+"q": "햇살머믄꼬마김밥 내포2호점 삽교읍 예산군",
+"checked": "2026-12-08"
+},
+"호랑이족발 충남내포점": {
+"status": "no_match",
+"q": "호랑이족발 충남내포점 삽교읍 예산군",
+"checked": "2026-12-08"
+}
+}

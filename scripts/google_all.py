@@ -21,6 +21,7 @@ from difflib import SequenceMatcher
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTDIR = os.path.join(BASE, "data", "rating3")
+os.makedirs(OUTDIR, exist_ok=True)
 STATE = os.path.join(OUTDIR, "google-all.json")
 
 
@@ -75,9 +76,19 @@ def load_targets(retry_errors=False):
     return out
 
 
+def sigungu_of(addr):
+    """검색어 보강용 시군: 홍성군 / 예산군."""
+    a = addr or ""
+    for g in ("홍성군", "예산군"):
+        if g in a:
+            return g
+    return "내포"
+
+
 def query_of(p):
     h = hint_of(p.get("addr"))
-    q = f"{p['name']} {h} 청주" if h else f"{p['name']} 청주"
+    sg = sigungu_of(p.get("addr"))
+    q = f"{p['name']} {h} {sg}" if h else f"{p['name']} {sg}"
     return re.sub(r"\s+", " ", q).strip()
 
 
