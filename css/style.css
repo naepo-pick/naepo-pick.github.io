@@ -178,8 +178,8 @@ body.is-scrolled .topbar{background:rgba(255,253,249,.985);box-shadow:0 1px 0 rg
 .hero::before{
   content:"";position:absolute;inset:0;z-index:-1;
   background:
-    linear-gradient(180deg,rgba(15,34,58,.06) 0%,rgba(15,34,58,.12) 42%,rgba(11,26,44,.58) 100%),
-    linear-gradient(92deg,rgba(15,34,58,.48) 0%,rgba(15,34,58,.18) 52%,rgba(15,34,58,0) 78%);
+    linear-gradient(180deg,rgba(15,34,58,0) 0%,rgba(15,34,58,.05) 42%,rgba(11,26,44,.50) 100%),
+    linear-gradient(92deg,rgba(15,34,58,.40) 0%,rgba(15,34,58,.12) 48%,rgba(15,34,58,0) 76%);
 }
 .hero-inner{padding:30px 26px 28px;color:#FFFCF6;max-width:620px}
 .kicker{

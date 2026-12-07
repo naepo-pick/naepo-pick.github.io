@@ -1213,9 +1213,9 @@
     <section class="hero" aria-labelledby="heroTitle">
       <div class="hero-media">
         <picture>
-          <source media="(max-width: 640px)" srcset="assets/hero-mobile.jpg?v=20261205-med" type="image/jpeg">
-          <source srcset="assets/hero.jpg?v=20261205-exact" type="image/jpeg">
-          <img src="assets/hero.jpg?v=20261205-exact" alt="내포픽 홈 배너 — 저녁 하늘과 도시 실루엣" fetchpriority="high" width="1600" height="697">
+          <source media="(max-width: 640px)" srcset="assets/hero-mobile.jpg?v=20261207-lib" type="image/jpeg">
+          <source srcset="assets/hero.jpg?v=20261207-lib" type="image/jpeg">
+          <img src="assets/hero.jpg?v=20261207-lib" alt="내포픽 홈 배너 — 따뜻한 낮의 충남도서관 일러스트" fetchpriority="high" width="1600" height="900">
         </picture>
       </div>
       <div class="hero-inner">
