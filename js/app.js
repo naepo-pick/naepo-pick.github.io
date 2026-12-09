@@ -39,7 +39,7 @@
   const REGION = Object.fromEntries(REGIONS.map((r) => [r.key, r.label]));
   const PROVINCES = [
     { key: 'all', label: '전체' },
-    { key: 'chungnam', label: '충남·내포' },
+    { key: 'chungnam', label: '충남' },
     { key: 'seoul', label: '서울' },
     { key: 'gyeonggi', label: '경기' },
     { key: 'incheon', label: '인천' },
@@ -854,7 +854,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충남\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     return `<article class="gas-card ${medal}">
@@ -914,7 +914,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충남\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     const chips = Object.keys(x.types || {}).sort()
@@ -971,7 +971,7 @@
       <div class="gas-head">
         <span class="eyebrow">EV · 카카오맵·환경공단</span>
         <h1 id="gasTitle">⚡ 내포 전기차 충전소</h1>
-        <p class="gas-sub">${esc(e.updatedLabel || '')} 기준 · 충전소 <b>${(c.total || 0).toLocaleString('ko-KR')}</b>곳${c.chargers ? ` · 충전기 <b>${c.chargers.toLocaleString('ko-KR')}</b>기(급속 ${(c.fast || 0)} · 완속 ${(c.slow || 0)})` : ''}</p>
+        <p class="gas-sub">${esc(e.updatedLabel || '')} 기준 · 충전소 <b>${(c.total || 0).toLocaleString('ko-KR')}</b>곳${c.chargers ? ` · 충전기 <b>${c.chargers.toLocaleString('ko-KR')}</b>기(급속 ${(c.fast || 0).toLocaleString('ko-KR')} · 완속 ${(c.slow || 0).toLocaleString('ko-KR')})` : ''}</p>
       </div>
 
       <div class="gas-seg" role="group" aria-label="충전 종류 선택">${gasSegHtml()}</div>
@@ -1016,7 +1016,7 @@
     const map = gasMap(x);
     const medal = rank === 1 ? 'r1' : rank === 2 ? 'r2' : rank === 3 ? 'r3' : '';
     const cleanAddr = String(x.addr || '')
-      .replace(/^충청남도\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
+      .replace(/^충청남도\s*/, '').replace(/^충남\s*/, '').replace(/^충북\s*/, '').replace(/^내포신도시\s*/, '')
       .replace(new RegExp('^' + (x.gu || '\u0000') + '\\s*'), '');
     const dist = gasDistText(x.dist);
     const statusOff = x.status && x.status !== '영업중';
