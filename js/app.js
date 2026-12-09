@@ -474,6 +474,11 @@
   }
 
   // 카카오·네이버·구글 별점 (확인된 플랫폼만)
+  const RATING_EMBLEM = {
+    kakao: `<svg class="rt-ico" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="4" fill="#FEE500"/><path d="M8 3.6c-2.6 0-4.7 1.6-4.7 3.6 0 1.3.8 2.4 2.1 3l-.4 1.9c-.1.2.1.3.3.2l2.1-1.4h.6c2.6 0 4.7-1.6 4.7-3.6S10.6 3.6 8 3.6z" fill="#3C1E1E"/></svg>`,
+    naver: `<svg class="rt-ico" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="4" fill="#03C75A"/><path d="M9.6 8.3L6.3 3.6H4v8.8h2.4V7.7l3.3 4.7H12V3.6H9.6z" fill="#fff"/></svg>`,
+    google: `<svg class="rt-ico" viewBox="0 0 16 16" aria-hidden="true"><rect width="16" height="16" rx="4" fill="#fff" stroke="#E2E8F0" stroke-width="1"/><path d="M12.6 8.1c0-.3 0-.7-.1-1H8v1.9h2.6c-.1.6-.4 1.1-.9 1.4v1.2h1.5c.9-.8 1.4-2 1.4-3.5z" fill="#4285F4"/><path d="M8 12.8c1.3 0 2.4-.4 3.2-1.2l-1.5-1.2c-.4.3-1 .5-1.7.5-1.3 0-2.4-.9-2.8-2.1H3.6v1.2c.8 1.6 2.5 2.8 4.4 2.8z" fill="#34A853"/><path d="M5.2 8.8c-.1-.3-.2-.6-.2-.9s.1-.6.2-.9V5.8H3.6c-.3.6-.5 1.4-.5 2.1s.2 1.5.5 2.1l1.6-1.2z" fill="#FBBC05"/><path d="M8 5c.7 0 1.3.2 1.8.7l1.4-1.4C10.4 3.5 9.3 3.1 8 3.1 6.1 3.1 4.4 4.2 3.6 5.8l1.6 1.2C5.6 5.9 6.7 5 8 5z" fill="#EA4335"/></svg>`,
+  };
   function ratingItems(p) {
     const items = [];
     if (p.rating != null) items.push({ k: 'kakao', label: '카카오', v: p.rating, c: p.ratingCount });
@@ -487,13 +492,13 @@
   function ratingsInline(p) {
     const items = ratingItems(p);
     if (!items.length) return '';
-    const body = items.map((it, i) => `<span class="rt rt-${it.k}" title="${it.label} 별점${it.c ? ' · 후기 ' + cntText(it.c) + '건' : ''}">${i === 0 ? '★ ' : ''}${it.label} <b>${it.v}</b>${it.k === 'kakao' && it.c ? `<i>(${cntText(it.c)})</i>` : ''}</span>`).join('<span class="rt-sep" aria-hidden="true">·</span>');
+    const body = items.map((it) => `<span class="rt rt-${it.k}" title="${it.label} 별점 ${it.v}${it.c ? ' · 후기 ' + cntText(it.c) + '건' : ''}">${RATING_EMBLEM[it.k]}<b>${it.v}</b>${it.c ? `<i>(${cntText(it.c)})</i>` : ''}</span>`).join('<span class="rt-sep" aria-hidden="true">·</span>');
     return `<span class="ratings">${body}</span>`;
   }
   function ratingsSheet(p) {
     const items = ratingItems(p);
     if (!items.length) return '';
-    const body = items.map((it) => `<span class="srt srt-${it.k}">${it.label} <b>${it.v}</b>${it.c ? ` <span class="rating-src">후기 ${cntText(it.c)}</span>` : ''}</span>`).join('<span class="rt-sep" aria-hidden="true">·</span>');
+    const body = items.map((it) => `<span class="srt srt-${it.k}">${RATING_EMBLEM[it.k]}${it.label} <b>${it.v}</b>${it.c ? ` <span class="rating-src">후기 ${cntText(it.c)}</span>` : ''}</span>`).join('<span class="rt-sep" aria-hidden="true">·</span>');
     return `<span class="sheet-ratings">${body}</span>`;
   }
 
