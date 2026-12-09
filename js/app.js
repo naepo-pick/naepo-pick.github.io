@@ -44,7 +44,6 @@
     { key: 'gyeonggi', label: '경기' },
     { key: 'incheon', label: '인천' },
     { key: 'chungbuk', label: '충북' },
-    { key: 'chungnam', label: '충남' },
     { key: 'daejeon', label: '대전' },
     { key: 'sejong', label: '세종' },
     { key: 'gangwon', label: '강원' },
@@ -84,7 +83,7 @@
   ];
   const FEST_REGIONS = [
     { key: 'all', label: '전체', emoji: '✨' },
-    { key: 'chungbuk', label: '충북·내포', emoji: '🏞️' },
+    { key: 'chungnam', label: '충남·내포', emoji: '🏞️' },
     { key: 'sudogwon', label: '수도권', emoji: '🏙️' },
     { key: 'gangwon', label: '강원', emoji: '⛄' },
     { key: 'chungcheong', label: '충청', emoji: '🌰' },
@@ -92,10 +91,10 @@
     { key: 'gyeongsang', label: '경상·제주', emoji: '🌊' }
   ];
   const FEST_GROUP = {
-    chungbuk: 'chungbuk',
+    chungnam: 'chungnam', chungbuk: 'chungcheong',
     seoul: 'sudogwon', gyeonggi: 'sudogwon', incheon: 'sudogwon',
     gangwon: 'gangwon',
-    chungnam: 'chungcheong', daejeon: 'chungcheong', sejong: 'chungcheong',
+    daejeon: 'chungcheong', sejong: 'chungcheong',
     jeonbuk: 'jeolla', jeonnam: 'jeolla', gwangju: 'jeolla',
     gyeongbuk: 'gyeongsang', daegu: 'gyeongsang', gyeongnam: 'gyeongsang',
     busan: 'gyeongsang', ulsan: 'gyeongsang', jeju: 'gyeongsang'
@@ -1110,7 +1109,6 @@
           <li>가격은 <b>원/kg</b>이고, <b>승용(넥쏘 등) 기준</b>입니다. 버스·트럭 요금이 따로인 곳은 가격 옆에 함께 적었습니다.</li>
           <li>현재 내포신도시에 등록된 수소충전소는 <b>${(c.total || 0)}곳</b>이고, 가격이 확인된 곳을 낮은 순으로 보여드립니다.</li>
           <li>운영시간·운영 상태는 각 충전소가 수소유통정보시스템에 등록한 값입니다. <b>T/T교체</b>는 충전기(디스펜서) 교체 작업으로 일시 이용이 제한될 수 있다는 표시입니다.</li>
-          <li>고속도로 휴게소 충전소(내포휴게소 서울방향)는 고속도로를 이용할 때만 들어갈 수 있습니다.</li>
           <li>거리 필터(2·5·10km)는 휴대폰 위치를 한 번 허용하면 내 주변 충전소만 골라 보여줍니다.</li>
         </ul>
         <p class="gas-src">${esc(h.source || '')} · 수소유통정보시스템(h2nbiz.or.kr)</p>
@@ -1717,7 +1715,7 @@
         <h3 class="dev-group-head"><span class="dg-emoji" aria-hidden="true">${g.emoji}</span>${esc(g.label)}<small>${g.items.length}건</small></h3>
         <div class="news-grid">${g.items.map(newsCard).join('')}</div>
       </div>`).join('') : `<div class="news-grid" style="margin-top:14px">${list.map(newsCard).join('')}</div>`}
-      <p class="disclosure" style="margin-top:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>개발 소식은 내포신도시·충남도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 실었어요. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 기준으로 2026년 12월 3일에 확인한 값이며, 공고 정정이나 사업 진행 상황에 따라 발표·계약일과 세대수가 바뀔 수 있습니다. 신청 전에 공고문 원문을 꼭 확인해 주세요. 사업 일정은 인허가·보상 절차에 따라 바뀔 수 있습니다. 공연·행사 일정도 주최 측 사정으로 바뀔 수 있으니 예매 전 공식 공지를 확인해 주세요.</p>
+      <p class="disclosure" style="margin-top:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>개발 소식은 내포신도시·충남도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 실었어요. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 기준으로 2026년 12월 9일에 확인한 값이며, 공고 정정이나 사업 진행 상황에 따라 발표·계약일과 세대수가 바뀔 수 있습니다. 신청 전에 공고문 원문을 꼭 확인해 주세요. 사업 일정은 인허가·보상 절차에 따라 바뀔 수 있습니다. 공연·행사 일정도 주최 측 사정으로 바뀔 수 있으니 예매 전 공식 공지를 확인해 주세요.</p>
     </section>`;
   }
 
