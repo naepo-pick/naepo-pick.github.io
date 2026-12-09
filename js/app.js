@@ -74,8 +74,13 @@
   ];
   const BUS_GROUPS = [
     { key: 'all', label: '전체', emoji: '🚌' },
-    { key: 'trunk', label: '홍성·예산', emoji: '🚌' },
-    { key: 'circle', label: '내포 순환', emoji: '🔄' }
+    { key: 'circle', label: '내포 순환', emoji: '🔁' },
+    { key: 'hongseong', label: '홍성', emoji: '🚌' },
+    { key: 'station', label: '홍성역·산단', emoji: '🚏' },
+    { key: 'north', label: '홍북·덕산', emoji: '⛰️' },
+    { key: 'yesan', label: '예산', emoji: '🌾' },
+    { key: 'intercity', label: '시외', emoji: '🚍' },
+    { key: 'call', label: '문의', emoji: '☎️' }
   ];
   const FEST_REGIONS = [
     { key: 'all', label: '전체', emoji: '✨' },
@@ -1783,7 +1788,7 @@
     return `
     <section class="section" style="margin-top:14px" aria-labelledby="busTitle">
       <div class="section-head">
-        <div class="titles"><span class="eyebrow">NAEPO BUS</span><h2 id="busTitle">🚌 내포 버스정보</h2><span class="sub">내포신도시 시내·순환버스 ${total}개 노선의 첫차·막차와 실시간 조회 링크 · ☆ 누르면 맨 위에 고정돼요</span></div>
+        <div class="titles"><span class="eyebrow">NAEPO BUS</span><h2 id="busTitle">🚌 내포 버스정보</h2><span class="sub">내포신도시를 지나는 순환·시내·예산·시외버스 ${total}개 노선의 첫차·막차와 실시간 조회 링크 · ☆ 누르면 맨 위에 고정돼요</span></div>
       </div>
 
       <div class="bus-quick">
@@ -1813,10 +1818,9 @@
       <div class="bus-call">
         <div class="bc-copy">
           <span class="bc-emoji" aria-hidden="true">📞</span>
-          <div><strong>읍면 콜버스는 전화로 부르세요</strong><small>내포콜버스 콜센터 ${esc(bus.callPhone || '1533-5785')} · 성인 500원 · 청소년 400원 · 어린이 200원</small></div>
+          <div><strong>버스가 없는 마을은 마중버스로</strong><small>마중버스 041-641-6107 · 평일 09:00~18:00 운행 · 당일 전화 예약</small></div>
         </div>
-        <a class="bc-tel" href="tel:${esc(String(bus.callPhone || '1533-5785').replace(/[^0-9+]/g, ''))}" data-action="tel">📞 콜버스 전화 호출 (${esc(bus.callPhone || '1533-5785')})</a>
-        <p class="bc-note">${esc(bus.callPhoneNote || '')}</p>
+        <a class="bc-tel" href="tel:0416416107" data-action="tel">📞 마중버스 예약 (041-641-6107)</a>
       </div>` : ''}
 
       <div id="busResults">${busResultsHtml()}</div>
