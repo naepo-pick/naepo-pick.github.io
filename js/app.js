@@ -563,7 +563,7 @@
         <table class="hours-table"><tbody>${rows}</tbody></table>
         ${p.hoursNote ? `<p class="hours-note">${esc(p.hoursNote)}</p>` : ''}
         ${p.hours ? '<p class="hours-note">2026-12-03 확인 기준 · 방문 전 전화 확인을 권합니다.</p>' : '<p class="hours-note">영업시간이 확인되지 않았어요. 전화로 확인하시면 헛걸음이 없습니다.</p>'}
-        ${ratingItems(p).length ? '<p class="hours-note">별점·후기는 카카오맵·네이버 플레이스·구글맵에서 확인한 값입니다(2026-12-08 기준). 확인 시점에 따라 달라질 수 있어요.</p>' : ''}
+        ${ratingItems(p).length ? '<p class="hours-note">별점·후기는 카카오맵·네이버 플레이스·구글맵에서 확인한 값입니다(2026-12-09 기준). 확인 시점에 따라 달라질 수 있어요.</p>' : ''}
       </div>
       <div class="sheet-map">
         <div><b>${esc(p.addr)}</b>${p.phone ? esc(p.phone) : (p.cat === 'outing' ? '전화번호는 시설 홈페이지 확인' : '전화번호 확인 필요')}</div>

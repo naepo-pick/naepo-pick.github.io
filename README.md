@@ -7,7 +7,7 @@
 
 | 파일 | 내용 | 출처·기준 |
 | --- | --- | --- |
-| `data/places.json` | 식당 364 · 카페 85 · 술집 17 · 병의원 57 · 약국 61 · 마트 7 · 생활·행정 97 (688곳) | 카카오맵 공개 검색·장소 정보, 2026-12-07 조회. 영업시간 609곳, 카카오 별점 460곳 |
+| `data/places.json` | 식당 400 · 카페 90 · 술집 19 · 병의원 57 · 약국 61 · 마트 7 · 생활·행정 98 (732곳) | 카카오맵 공개 검색·장소 정보, 2026-12-09 조회. 영업시간 659곳, 카카오 별점 434곳 · 구글 별점 266곳 · 네이버 별점 95곳 |
 | `data/gas.json` | 주유소·LPG 충전소 126곳(홍성 60·예산 66) | 한국석유공사 오피넷 2026-12-07 새벽 조회 |
 | `data/ev.json` · `h2.json` | 전기차 충전소 83곳 · 수소충전소 1곳 | 카카오맵 공개 검색 |
 | `data/bus.json` | 내포 순환버스(홍주여객 1001·예산교통 2001), 홍성↔내포 H900 계열, 시외버스 | 충남도청 순환버스 시간표·홍주여객 공지·홍성군 시간표(2026-03-01 시행)·연합뉴스 |
@@ -24,6 +24,18 @@ python3 scripts/naepo_hours.py       # 영업시간·카카오 별점 보강
 python3 scripts/fetch_gas_naepo.py   # 오피넷 유가 (홍성군·예산군)
 python3 scripts/check_site.py        # 정적 검사
 ./deploy.sh                          # 검사 후 GitHub Pages 푸시
+```
+
+### 별점·가게 보강 (2026-12-09 추가)
+
+```bash
+python3 scripts/google_all.py run    # 구글 별점 수집(이어서) -> data/rating3/google-all.json
+python3 scripts/apply_google_all.py  # 수집값 병합(거리·이름 검증 통과분만)
+python3 scripts/naver_all.py run     # 네이버 플레이스 별점 수집(이어서)
+python3 scripts/naver_all.py apply   # 병합(기존 값 유지)
+python3 scripts/naepo_gap_fill.py --google-hours  # 비어 있는 영업시간·카카오 별점만 보강
+python3 scripts/naepo_discover.py    # places.json 에 없는 가게 후보 찾기 -> data/rating3/discover.json
+python3 scripts/naepo_append.py --google-phone     # 후보 중 확인된 가게 추가(폐업·전화 없음 제외)
 ```
 
 ## 구조

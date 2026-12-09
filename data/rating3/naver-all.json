@@ -937,5 +937,3816 @@
 "dist": 3,
 "status": "norating",
 "ratingCount": 634
+},
+"만섬": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 4
+},
+"케이카페": {
+"naverPlaceId": "1614998659",
+"naverName": "케이카페",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산2길 41 케이카페",
+"kakaoName": "케이카페",
+"checked": "2026-12-09",
+"dist": 19,
+"rating": 4.35,
+"ratingCount": 2657,
+"status": "ok"
+},
+"이원신짬뽕1번지": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"간양길카페": {
+"naverPlaceId": "1162442105",
+"naverName": "간양길카페",
+"naverAddr": "충청남도 예산군 예산읍 간양길 197-26 간양길카페",
+"kakaoName": "간양길카페",
+"checked": "2026-12-09",
+"dist": 0,
+"rating": 4.56,
+"ratingCount": 1340,
+"status": "ok"
+},
+"백소정 홍성내포점": {
+"naverPlaceId": "1987743296",
+"naverName": "백소정 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 713 1층",
+"kakaoName": "백소정 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 4757
+},
+"젤라부 홍성내포": {
+"naverPlaceId": "1270840322",
+"naverName": "젤라부 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 1층 123호, 젤라부",
+"kakaoName": "젤라부 홍성내포",
+"checked": "2026-12-09",
+"dist": 5,
+"rating": 4.8,
+"ratingCount": 1106,
+"status": "ok"
+},
+"고려짬뽕": {
+"naverPlaceId": "1843721229",
+"naverName": "고려짬뽕",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289 고려짬뽕",
+"kakaoName": "고려짬뽕",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 437
+},
+"겐로쿠우동 충남내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"일미옥불고기": {
+"naverPlaceId": "32581610",
+"naverName": "일미옥불고기",
+"naverAddr": "충청남도 홍성군 홍성읍 소향길 66",
+"kakaoName": "일미옥불고기",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 292
+},
+"지산흑돌": {
+"naverPlaceId": "36295501",
+"naverName": "지산흑돌",
+"naverAddr": "충청남도 홍성군 홍북읍 홍북로453번길 47-7",
+"kakaoName": "지산흑돌",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 354
+},
+"롯데리아 충남도청점": {
+"naverPlaceId": "37498898",
+"naverName": "롯데리아 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 585 세종의료빌딩",
+"kakaoName": "롯데리아 충남도청점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 1813
+},
+"예당한우국밥": {
+"naverPlaceId": "1019344687",
+"naverName": "예당한우국밥",
+"naverAddr": "충청남도 예산군 예산읍 관양산길 12-1 1동",
+"kakaoName": "예당한우국밥",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 926
+},
+"용봉산호랭이": {
+"naverPlaceId": "1993847018",
+"naverName": "용봉산호랭이",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 283 골든타워 용봉산호랭이",
+"kakaoName": "용봉산호랭이",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 523
+},
+"옛날돈까스": {
+"naverPlaceId": "17423845",
+"naverName": "옛날돈까스",
+"naverAddr": "충청남도 예산군 예산읍 예산리 701-7",
+"kakaoName": "옛날돈까스",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.36,
+"ratingCount": 1053,
+"status": "ok"
+},
+"홍주냉면갈비": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"깜씨네": {
+"naverPlaceId": "17384308",
+"naverName": "깜씨네",
+"naverAddr": "충청남도 홍성군 홍성읍 충절로1053번길 18 깜씨네포차",
+"kakaoName": "깜씨네",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 360
+},
+"내포한방삼계탕": {
+"naverPlaceId": "36357810",
+"naverName": "내포한방삼계탕",
+"naverAddr": "충청남도 예산군 삽교읍 애향11길 25 1층",
+"kakaoName": "내포한방삼계탕",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 455
+},
+"벚꽃언덕": {
+"naverPlaceId": "1807378255",
+"naverName": "벚꽃언덕",
+"naverAddr": "충청남도 예산군 예산읍 벚꽃로 504-6",
+"kakaoName": "벚꽃언덕",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 923
+},
+"솔밭식당": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 50
+},
+"옛날순대국밥 내포점": {
+"naverPlaceId": "851628442",
+"naverName": "옛날순대국밥 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 14",
+"kakaoName": "옛날순대국밥 내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 391
+},
+"사노라멘 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"포아이니 내포신도시점": {
+"naverPlaceId": "1915485101",
+"naverName": "포아이니 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 588 124호",
+"kakaoName": "포아이니 내포신도시점",
+"checked": "2026-12-09",
+"dist": 8,
+"rating": 4.6,
+"ratingCount": 858,
+"status": "ok"
+},
+"한우농장정육식당": {
+"naverPlaceId": "17388282",
+"naverName": "한우농장정육식당",
+"naverAddr": "충청남도 홍성군 홍성읍 의사로49번길 17-13",
+"kakaoName": "한우농장정육식당",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.45,
+"ratingCount": 290,
+"status": "ok"
+},
+"조윤희커피하우스 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"맨밥": {
+"naverPlaceId": "1120387268",
+"naverName": "맨밥",
+"naverAddr": "충청남도 예산군 예산읍 벚꽃로 330-1 맨밥",
+"kakaoName": "맨밥",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 710
+},
+"커피인타운": {
+"naverPlaceId": "1320987647",
+"naverName": "커피인타운",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 센트럴뉴스퀘어 107호",
+"kakaoName": "커피인타운",
+"checked": "2026-12-09",
+"dist": 11,
+"status": "norating",
+"ratingCount": 331
+},
+"교촌치킨 내포1호점": {
+"naverPlaceId": "37211093",
+"naverName": "교촌치킨 내포1호점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1185 엘가프라자 109, 110호",
+"kakaoName": "교촌치킨 내포1호점",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 533
+},
+"규카츠정 내포신도시점": {
+"naverPlaceId": "1465803731",
+"naverName": "규카츠정 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 580 에이원프라자 116호 규카츠정 내포신도시점",
+"kakaoName": "규카츠정 내포신도시점",
+"checked": "2026-12-09",
+"dist": 6,
+"rating": 4.92,
+"ratingCount": 540,
+"status": "ok"
+},
+"도톰카츠 내포신도시점": {
+"naverPlaceId": "1442881133",
+"naverName": "도톰카츠 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 146 센텀시티 1층 126호",
+"kakaoName": "도톰카츠 내포신도시점",
+"checked": "2026-12-09",
+"dist": 10,
+"status": "norating",
+"ratingCount": 198
+},
+"동흥대반점": {
+"naverPlaceId": "17421341",
+"naverName": "동흥대반점",
+"naverAddr": "충청남도 예산군 예산읍 예산로 220-1",
+"kakaoName": "동흥대반점",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.19,
+"ratingCount": 494,
+"status": "ok"
+},
+"보리수": {
+"naverPlaceId": "17441650",
+"naverName": "보리수",
+"naverAddr": "충청남도 예산군 삽교읍 수암산로 272-24",
+"kakaoName": "보리수",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 262
+},
+"영화루": {
+"naverPlaceId": "1990301652",
+"naverName": "영화루",
+"naverAddr": "충청남도 홍성군 홍성읍 의사로36번길 38-4",
+"kakaoName": "영화루",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 513
+},
+"예가석갈비": {
+"naverPlaceId": "37442213",
+"naverName": "예가석갈비",
+"naverAddr": "충청남도 예산군 예산읍 예산로 229 1층",
+"kakaoName": "예가석갈비",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 350
+},
+"포텐베트남": {
+"naverPlaceId": "1847408050",
+"naverName": "포텐베트남",
+"naverAddr": "충청남도 홍성군 홍북읍 애향3길 3",
+"kakaoName": "포텐베트남",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 446
+},
+"24시전주명가콩나물국밥 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"금오갈매기": {
+"naverPlaceId": "1911741098",
+"naverName": "금오갈매기 내포 본점",
+"naverAddr": "충청남도 예산군 삽교읍 애향9길 24 금오갈매기",
+"kakaoName": "금오갈매기",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 280
+},
+"홍성집소머리국밥": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 17
+},
+"건하은칼국수": {
+"naverPlaceId": "1363060586",
+"naverName": "건하은칼국수",
+"naverAddr": "충청남도 홍성군 홍북읍 애향2길 12",
+"kakaoName": "건하은칼국수",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 367
+},
+"내포신교동짬뽕": {
+"naverPlaceId": "1488926659",
+"naverName": "신교동짬뽕",
+"naverAddr": "충청남도 홍성군 홍북읍 애향3길 9 신교동짬뽕",
+"kakaoName": "내포신교동짬뽕",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.36,
+"ratingCount": 376,
+"status": "ok"
+},
+"별난버섯집": {
+"naverPlaceId": "31249352",
+"naverName": "별난버섯집",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산1길 1",
+"kakaoName": "별난버섯집",
+"checked": "2026-12-09",
+"dist": 12,
+"status": "norating",
+"ratingCount": 555
+},
+"산마루식당": {
+"naverPlaceId": "12792435",
+"naverName": "산마루식당",
+"naverAddr": "충청남도 예산군 삽교읍 애향14길 4",
+"kakaoName": "산마루식당",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 134
+},
+"옛날순대국밥": {
+"naverPlaceId": "21630046",
+"naverName": "옛날순대국밥",
+"naverAddr": "충청남도 홍성군 홍성읍 문화로 75",
+"kakaoName": "옛날순대국밥",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 719
+},
+"조리고 내포점": {
+"naverPlaceId": "946713353",
+"naverName": "조리고 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 549",
+"kakaoName": "조리고 내포점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 500
+},
+"피자스쿨 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"한우전문점 아토": {
+"naverPlaceId": "1612491907",
+"naverName": "한우전문점 아토",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 19-13 신협빌딩 3층",
+"kakaoName": "한우전문점 아토",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 211
+},
+"디지버솥삼겹": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"스시인": {
+"naverPlaceId": "195921042",
+"naverName": "스시인",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 20 광명헤세드 118호",
+"kakaoName": "스시인",
+"checked": "2026-12-09",
+"dist": 26,
+"status": "norating",
+"ratingCount": 322
+},
+"온정국밥": {
+"naverPlaceId": "1935340599",
+"naverName": "온정국밥",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 152 115호",
+"kakaoName": "온정국밥",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 965
+},
+"이화원": {
+"naverPlaceId": "1243863913",
+"naverName": "이화원",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 152 1층 이화원",
+"kakaoName": "이화원",
+"checked": "2026-12-09",
+"dist": 5,
+"rating": 4.33,
+"ratingCount": 468,
+"status": "ok"
+},
+"제주갈치조림": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 53
+},
+"강남동태찜탕 홍성1호점": {
+"naverPlaceId": "31996026",
+"naverName": "강남동태찜탕 홍성1호점",
+"naverAddr": "충청남도 홍성군 홍성읍 월산2길 26",
+"kakaoName": "강남동태찜탕 홍성1호점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 119
+},
+"내포우렁쌈밥": {
+"naverPlaceId": "1624006204",
+"naverName": "내포우렁쌈밥",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 625",
+"kakaoName": "내포우렁쌈밥",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 362
+},
+"돌산가든": {
+"naverPlaceId": "11606982",
+"naverName": "돌산가든",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산2길 37",
+"kakaoName": "돌산가든",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 90
+},
+"메밀꽃": {
+"naverPlaceId": "1373158931",
+"naverName": "메밀꽃",
+"naverAddr": "충청남도 예산군 예산읍 향천사로 51-9",
+"kakaoName": "메밀꽃",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.42,
+"ratingCount": 326,
+"status": "ok"
+},
+"예산냉면갈비": {
+"naverPlaceId": "17432554",
+"naverName": "예산냉면갈비",
+"naverAddr": "충청남도 예산군 예산읍 산성공원2길 19 예산냉면갈비",
+"kakaoName": "예산냉면갈비",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.54,
+"ratingCount": 843,
+"status": "ok"
+},
+"오유미당 충남내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"고봉민김밥인 충남홍성내포도청점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"라파쏘나": {
+"naverPlaceId": "1539845504",
+"naverName": "라파쏘나",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 35 101호",
+"kakaoName": "라파쏘나",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 194
+},
+"롤링파스타 내포신도시점": {
+"naverPlaceId": "2046512676",
+"naverName": "롤링파스타 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 587 2층 201호",
+"kakaoName": "롤링파스타 내포신도시점",
+"checked": "2026-12-09",
+"dist": 24,
+"status": "norating",
+"ratingCount": 3
+},
+"만인식당": {
+"naverPlaceId": "17396272",
+"naverName": "만인식당",
+"naverAddr": "충청남도 홍성군 홍성읍 조양로 235-1",
+"kakaoName": "만인식당",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 232
+},
+"맛나감자탕 내포신도시1호점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"수림반점": {
+"naverPlaceId": "1326679981",
+"naverName": "수림반점",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 198-10 1층",
+"kakaoName": "수림반점",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 75
+},
+"신내포횟집": {
+"naverPlaceId": "1688372325",
+"naverName": "신내포횟집",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31",
+"kakaoName": "신내포횟집",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 249
+},
+"자금성": {
+"naverPlaceId": "17427374",
+"naverName": "자금성",
+"naverAddr": "충청남도 예산군 예산읍 관양산길 24-31",
+"kakaoName": "자금성",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 602
+},
+"한우본": {
+"naverPlaceId": "13439043",
+"naverName": "한우본 홍성본점",
+"naverAddr": "충청남도 홍성군 홍성읍 문화로72번길 29",
+"kakaoName": "한우본",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.44,
+"ratingCount": 445,
+"status": "ok"
+},
+"홍익돈까스 홍성내포점": {
+"naverPlaceId": "1571407712",
+"naverName": "홍익돈까스 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 봉신리 166-44 1층",
+"kakaoName": "홍익돈까스 홍성내포점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 574
+},
+"지코바 내포1호점": {
+"naverPlaceId": "1067508823",
+"naverName": "지코바 내포1호점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 928",
+"kakaoName": "지코바 내포1호점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 153
+},
+"파리바게뜨 내포아이프라자점": {
+"naverPlaceId": "855470907",
+"naverName": "파리바게뜨 내포아이프라자",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 95 내포아이프라자 107, 108호",
+"kakaoName": "파리바게뜨 내포아이프라자점",
+"checked": "2026-12-09",
+"dist": 0,
+"rating": 4.48,
+"ratingCount": 2563,
+"status": "ok"
+},
+"편집샵카페 핑크정원": {
+"naverPlaceId": "1950095964",
+"naverName": "편집샵카페 핑크정원",
+"naverAddr": "충청남도 홍성군 홍성읍 내포로251번길 34",
+"kakaoName": "편집샵카페 핑크정원",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 79
+},
+"고봉민김밥인 홍성내포첫마을점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"바다향기": {
+"naverPlaceId": "1816253926",
+"naverName": "바다향기",
+"naverAddr": "충청남도 홍성군 홍북읍 애향2길 4",
+"kakaoName": "바다향기",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 95
+},
+"병천토종순대국밥": {
+"naverPlaceId": "1620756616",
+"naverName": "병천토종순대국밥",
+"naverAddr": "충청남도 예산군 삽교읍 신촌길 11-9",
+"kakaoName": "병천토종순대국밥",
+"checked": "2026-12-09",
+"dist": 19,
+"status": "norating",
+"ratingCount": 192
+},
+"세심천가마솥국밥": {
+"naverPlaceId": "1111023666",
+"naverName": "세심천 가마솥국밥",
+"naverAddr": "충청남도 예산군 삽교읍 수암산로 207 세심천 가마솥국밥",
+"kakaoName": "세심천가마솥국밥",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 132
+},
+"엠브로돈까스 내포신도시점": {
+"naverPlaceId": "1426160869",
+"naverName": "엠브로돈까스 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 553 성원타워 2층 205호",
+"kakaoName": "엠브로돈까스 내포신도시점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 1887
+},
+"왔쏘 홍성점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"전설의삽교곱창 내포점": {
+"naverPlaceId": "38549475",
+"naverName": "전설의삽교곱창내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향1길 19",
+"kakaoName": "전설의삽교곱창 내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 303
+},
+"초원곱창": {
+"naverPlaceId": "1740806870",
+"naverName": "초원곱창",
+"naverAddr": "충청남도 홍성군 홍성읍 홍장북로 404 초원곱창",
+"kakaoName": "초원곱창",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 423
+},
+"킹콩부대찌개 내포신도시점": {
+"naverPlaceId": "1262735661",
+"naverName": "킹콩부대찌개 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 964 1층",
+"kakaoName": "킹콩부대찌개 내포신도시점",
+"checked": "2026-12-09",
+"dist": 7,
+"rating": 4.54,
+"ratingCount": 235,
+"status": "ok"
+},
+"태평소국밥 내포점": {
+"naverPlaceId": "1051637916",
+"naverName": "태평소국밥",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289",
+"kakaoName": "태평소국밥 내포점",
+"checked": "2026-12-09",
+"dist": 23,
+"status": "norating",
+"ratingCount": 130
+},
+"페리카나 내포1점": {
+"naverPlaceId": "38229063",
+"naverName": "페리카나 내포1점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 673",
+"kakaoName": "페리카나 내포1점",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.21,
+"ratingCount": 145,
+"status": "ok"
+},
+"메가MGC커피 내포중앙점": {
+"naverPlaceId": "1447621783",
+"naverName": "메가MGC커피 내포중앙점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 12 강남프라자 105호",
+"kakaoName": "메가MGC커피 내포중앙점",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 1630
+},
+"빽다방 홍성로데오점": {
+"naverPlaceId": "38232374",
+"naverName": "빽다방 홍성로데오점",
+"naverAddr": "충청남도 홍성군 홍성읍 오관리 238-1",
+"kakaoName": "빽다방 홍성로데오점",
+"checked": "2026-12-09",
+"dist": 7,
+"rating": 4.48,
+"ratingCount": 881,
+"status": "ok"
+},
+"이디야커피 예산삽교점": {
+"naverPlaceId": "1170001285",
+"naverName": "이디야커피 예산삽교점",
+"naverAddr": "충청남도 예산군 삽교읍 신가리 265-53",
+"kakaoName": "이디야커피 예산삽교점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 519
+},
+"정성희커피": {
+"naverPlaceId": "967649772",
+"naverName": "정성희커피",
+"naverAddr": "충청남도 예산군 예산읍 충서로 890 가 104 정성희커피",
+"kakaoName": "정성희커피",
+"checked": "2026-12-09",
+"dist": 13,
+"rating": 4.63,
+"ratingCount": 55,
+"status": "ok"
+},
+"투썸플레이스 충남내포청사점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"꺼먹돼지": {
+"naverPlaceId": "1980590934",
+"naverName": "꺼먹돼지",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 50 1층 120호 121호. 122호",
+"kakaoName": "꺼먹돼지",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 121
+},
+"뚜레쥬르 내포신도시점": {
+"naverPlaceId": "496143265",
+"naverName": "뚜레쥬르 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 684",
+"kakaoName": "뚜레쥬르 내포신도시점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 1437
+},
+"미니족발매운맛순한맛 춘천닭갈비": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"상해 홍성점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 14
+},
+"송담추어탕 내포신도시점": {
+"naverPlaceId": "1025480763",
+"naverName": "송담추어탕 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 1189 1층",
+"kakaoName": "송담추어탕 내포신도시점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 122
+},
+"인삼추어탕": {
+"naverPlaceId": "1970858804",
+"naverName": "인삼추어탕",
+"naverAddr": "충청남도 예산군 삽교읍 애향15길 30 1층",
+"kakaoName": "인삼추어탕",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 236
+},
+"장혁민의부대찌개 내포신도시점": {
+"naverPlaceId": "1145406812",
+"naverName": "장혁민의 부대찌개 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 81 SS프라자 1층 장혁민의 부대찌개 내포신도시점",
+"kakaoName": "장혁민의부대찌개 내포신도시점",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 484
+},
+"3CATS COFFEE LAB": {
+"naverPlaceId": "11622924",
+"naverName": "3CATS COFFEE LAB",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 263 세종빌딩 1층 3CATS COFFEE LAB",
+"kakaoName": "3CATS COFFEE LAB",
+"checked": "2026-12-09",
+"dist": 5,
+"rating": 4.87,
+"ratingCount": 404,
+"status": "ok"
+},
+"공차 홍성내포신도시점": {
+"naverPlaceId": "1177081050",
+"naverName": "공차 홍성내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 555",
+"kakaoName": "공차 홍성내포신도시점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 1034
+},
+"설빙 충남내포신도시점": {
+"naverPlaceId": "386313970",
+"naverName": "설빙 충남 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 571",
+"kakaoName": "설빙 충남내포신도시점",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 776
+},
+"노이": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 50
+},
+"배스킨라빈스 충남내포점": {
+"naverPlaceId": "37687424",
+"naverName": "배스킨라빈스 충남내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 585 세종의료빌딩114호",
+"kakaoName": "배스킨라빈스 충남내포점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 1281
+},
+"싱싱횟집": {
+"naverPlaceId": "1597007567",
+"naverName": "싱싱횟집",
+"naverAddr": "충청남도 홍성군 홍북읍 애향9길 1",
+"kakaoName": "싱싱횟집",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 115
+},
+"한솥도시락 내포신도시점": {
+"naverPlaceId": "1302284784",
+"naverName": "한솥도시락 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 896 국제아르페온1차 108호",
+"kakaoName": "한솥도시락 내포신도시점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 139
+},
+"한우1번지": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 12
+},
+"햇살머믄꼬마김밥 내포1호점": {
+"naverPlaceId": "36171559",
+"naverName": "햇살머믄 꼬마김밥 내포1호점",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 24 내포제나우스오피스텔 115호",
+"kakaoName": "햇살머믄꼬마김밥 내포1호점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 576
+},
+"홍혜왕짬뽕": {
+"naverPlaceId": "1388902430",
+"naverName": "홍혜왕짬뽕",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20",
+"kakaoName": "홍혜왕짬뽕",
+"checked": "2026-12-09",
+"dist": 16,
+"status": "norating",
+"ratingCount": 4
+},
+"리틀포레스트": {
+"naverPlaceId": "395636332",
+"naverName": "리틀 포레스트",
+"naverAddr": "충청남도 홍성군 홍북읍 애향1길 23 리틀 포레스트",
+"kakaoName": "리틀포레스트",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 175
+},
+"이디야커피 내포아르페온점": {
+"naverPlaceId": "1191201808",
+"naverName": "이디야커피 내포아르페온점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 896",
+"kakaoName": "이디야커피 내포아르페온점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 252
+},
+"투썸플레이스 예산터미널점": {
+"naverPlaceId": "269630226",
+"naverName": "투썸플레이스 예산터미널점",
+"naverAddr": "충청남도 예산군 예산읍 산성리 648-4 엠타워",
+"kakaoName": "투썸플레이스 예산터미널점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 1708
+},
+"금호가든": {
+"naverPlaceId": "17398012",
+"naverName": "금호가든",
+"naverAddr": "충청남도 홍성군 홍성읍 도청대로96번길 62",
+"kakaoName": "금호가든",
+"checked": "2026-12-09",
+"dist": 26,
+"status": "norating",
+"ratingCount": 222
+},
+"김창범한우 정육점식당": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"꽃마름 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"내포김밥": {
+"naverPlaceId": "37927535",
+"naverName": "내포김밥",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1180",
+"kakaoName": "내포김밥",
+"checked": "2026-12-09",
+"dist": 23,
+"rating": 4.5,
+"ratingCount": 722,
+"status": "ok"
+},
+"돼지한근 내포점": {
+"naverPlaceId": "77909850",
+"naverName": "돼지한근내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 21",
+"kakaoName": "돼지한근 내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 251
+},
+"두끼떡볶이 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"물고기카페분식 내포신도시점": {
+"naverPlaceId": "1105091750",
+"naverName": "물고기카페분식",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 162 상가101호",
+"kakaoName": "물고기카페분식 내포신도시점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 67
+},
+"미스터구마라탕": {
+"naverPlaceId": "1720781422",
+"naverName": "미스터구마라탕",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 16-1",
+"kakaoName": "미스터구마라탕",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 115
+},
+"미쓰족발 홍성점": {
+"naverPlaceId": "36097373",
+"naverName": "미쓰족발 홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 월산리 864-3",
+"kakaoName": "미쓰족발 홍성점",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.21,
+"ratingCount": 177,
+"status": "ok"
+},
+"바다곱창": {
+"naverPlaceId": "17431376",
+"naverName": "바다곱창",
+"naverAddr": "충청남도 예산군 예산읍 산성공원1길 30-5",
+"kakaoName": "바다곱창",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.51,
+"ratingCount": 321,
+"status": "ok"
+},
+"북경반점": {
+"naverPlaceId": "1693654414",
+"naverName": "북경반점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 10-1 태경프라자 1층 북경반점",
+"kakaoName": "북경반점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 244
+},
+"손만두대장분식": {
+"naverPlaceId": "1841920238",
+"naverName": "손만두대장분식",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 146 101호",
+"kakaoName": "손만두대장분식",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 382
+},
+"신공주칼국수": {
+"naverPlaceId": "1415388909",
+"naverName": "신공주칼국수",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 217 109호",
+"kakaoName": "신공주칼국수",
+"checked": "2026-12-09",
+"dist": 22,
+"rating": 4.38,
+"ratingCount": 115,
+"status": "ok"
+},
+"우마카": {
+"naverPlaceId": "1443218991",
+"naverName": "우마카 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 549 삼성프라자 110호",
+"kakaoName": "우마카",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 531
+},
+"퀴즈노스 충남내포신도시점": {
+"naverPlaceId": "1702043584",
+"naverName": "퀴즈노스 충남내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 587 120호",
+"kakaoName": "퀴즈노스 충남내포신도시점",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 340
+},
+"큰손뼈다귀감자탕 예산본점": {
+"naverPlaceId": "37743491",
+"naverName": "큰손뼈다귀감자탕 예산본점",
+"naverAddr": "충청남도 예산군 예산읍 벚꽃로127번길 22",
+"kakaoName": "큰손뼈다귀감자탕 예산본점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 213
+},
+"홍주소반": {
+"naverPlaceId": "1059169547",
+"naverName": "홍주소반",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 19-11 서림빌딩 102호",
+"kakaoName": "홍주소반",
+"checked": "2026-12-09",
+"dist": 11,
+"rating": 4.93,
+"ratingCount": 2298,
+"status": "ok"
+},
+"니니브": {
+"naverPlaceId": "1937604500",
+"naverName": "니니브",
+"naverAddr": "충청남도 홍성군 홍북읍 이응노로 25 카페 니니브",
+"kakaoName": "니니브",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 188
+},
+"더리터 내포신도시점": {
+"naverPlaceId": "1425453094",
+"naverName": "더리터 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 895 1층 108호 더리터",
+"kakaoName": "더리터 내포신도시점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 350
+},
+"바오밥나무카페": {
+"naverPlaceId": "1140932931",
+"naverName": "바오밥나무",
+"naverAddr": "충청남도 예산군 삽교읍 상성성미길 38",
+"kakaoName": "바오밥나무카페",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 99
+},
+"이디야커피 예산산성점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"컴포즈커피 충남도청점": {
+"naverPlaceId": "1671007028",
+"naverName": "컴포즈커피 충남도청점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 942 112호",
+"kakaoName": "컴포즈커피 충남도청점",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 396
+},
+"BBQ 충남내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"갈매기횟집": {
+"naverPlaceId": "31535905",
+"naverName": "갈매기횟집",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산2길 32 갈매기횟집",
+"kakaoName": "갈매기횟집",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 201
+},
+"고쿠텐 홍성내포점": {
+"naverPlaceId": "1101148431",
+"naverName": "고쿠텐 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 560 114호",
+"kakaoName": "고쿠텐 홍성내포점",
+"checked": "2026-12-09",
+"dist": 22,
+"status": "norating",
+"ratingCount": 1375
+},
+"나능이능이버섯백숙 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"내포족발": {
+"naverPlaceId": "1864471431",
+"naverName": "내포족발",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 893 205호",
+"kakaoName": "내포족발",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 277
+},
+"내포참치": {
+"naverPlaceId": "1670226518",
+"naverName": "내포참치",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 273 106, 107,108호 내포참치",
+"kakaoName": "내포참치",
+"checked": "2026-12-09",
+"dist": 10,
+"status": "norating",
+"ratingCount": 134
+},
+"대박양꼬치": {
+"naverPlaceId": "1819045793",
+"naverName": "대박양꼬치",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20 1층 121호(에드가프라자1차 상가)",
+"kakaoName": "대박양꼬치",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 97
+},
+"대흥식당딸": {
+"naverPlaceId": "36220923",
+"naverName": "대흥식당딸",
+"naverAddr": "충청남도 예산군 예산읍 벚꽃로 330-1",
+"kakaoName": "대흥식당딸",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 307
+},
+"돼지우리": {
+"naverPlaceId": "2003893212",
+"naverName": "돼지우리",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 17 청담프라자2 3층 305호",
+"kakaoName": "돼지우리",
+"checked": "2026-12-09",
+"dist": 140,
+"status": "norating",
+"ratingCount": 9
+},
+"뚜레쥬르 홍성내포극동점": {
+"naverPlaceId": "1922536309",
+"naverName": "뚜레쥬르 홍성내포극동점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 928 상가동 104호",
+"kakaoName": "뚜레쥬르 홍성내포극동점",
+"checked": "2026-12-09",
+"dist": 7,
+"rating": 4.46,
+"ratingCount": 1173,
+"status": "ok"
+},
+"맛나감자탕 홍성1호점": {
+"naverPlaceId": "31995898",
+"naverName": "맛나감자탕 홍성1호점",
+"naverAddr": "충청남도 홍성군 홍성읍 오관리 645-11",
+"kakaoName": "맛나감자탕 홍성1호점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 1244
+},
+"미니양꼬치쇼촬땐 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"민속촌가든": {
+"naverPlaceId": "33875234",
+"naverName": "민속촌가든",
+"naverAddr": "충청남도 예산군 예산읍 수철길 199 민속촌가든",
+"kakaoName": "민속촌가든",
+"checked": "2026-12-09",
+"dist": 42,
+"status": "norating",
+"ratingCount": 788
+},
+"본가왕뼈감자탕 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"산울림": {
+"naverPlaceId": "17407003",
+"naverName": "산울림",
+"naverAddr": "충청남도 홍성군 홍북읍 이응노로 255",
+"kakaoName": "산울림",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 161
+},
+"샐러디 충남내포신도시점": {
+"naverPlaceId": "1048015451",
+"naverName": "샐러디 충남내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 146 1층 121호(센텀시티)",
+"kakaoName": "샐러디 충남내포신도시점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 94
+},
+"예담": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 100
+},
+"예당뷔페": {
+"naverPlaceId": "1249483875",
+"naverName": "예당뷔페",
+"naverAddr": "충청남도 예산군 예산읍 금오대로 99",
+"kakaoName": "예당뷔페",
+"checked": "2026-12-09",
+"dist": 34,
+"status": "norating",
+"ratingCount": 361
+},
+"잭아저씨족발&보쌈 홍성내포점": {
+"naverPlaceId": "38306063",
+"naverName": "잭아저씨족발&보쌈 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 10-1 태경프라자",
+"kakaoName": "잭아저씨족발&보쌈 홍성내포점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 382
+},
+"초원양꼬치&훠궈": {
+"naverPlaceId": "1832404606",
+"naverName": "초원양꼬치&훠궈",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 12 강남프라자 2층 201호",
+"kakaoName": "초원양꼬치&훠궈",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 237
+},
+"토바우 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"행복김밥": {
+"naverPlaceId": "1390050104",
+"naverName": "행복김밥",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 4 아이프라자 109호",
+"kakaoName": "행복김밥",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.67,
+"ratingCount": 97,
+"status": "ok"
+},
+"대동집 예산내포신도시점": {
+"naverPlaceId": "1710235563",
+"naverName": "대동집 예산내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 18",
+"kakaoName": "대동집 예산내포신도시점",
+"checked": "2026-12-09",
+"dist": 5,
+"rating": 4.56,
+"ratingCount": 265,
+"status": "ok"
+},
+"블랙데스크 홍성점": {
+"naverPlaceId": "1442453706",
+"naverName": "블랙데스크",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 24-1 유앤아이 빌딩 1층101호",
+"kakaoName": "블랙데스크 홍성점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 179
+},
+"빽다방 홍성내포중앙점": {
+"naverPlaceId": "1002911360",
+"naverName": "빽다방 홍성내포중앙점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 2 1층 빽다방",
+"kakaoName": "빽다방 홍성내포중앙점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 1422
+},
+"이모지오네카페": {
+"naverPlaceId": "1600933813",
+"naverName": "이모지오네 카페",
+"naverAddr": "충청남도 홍성군 홍성읍 충서로1301번길 9-28",
+"kakaoName": "이모지오네카페",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 186
+},
+"카페175": {
+"naverPlaceId": "1153479139",
+"naverName": "카페175",
+"naverAddr": "충청남도 홍성군 홍성읍 홍덕서로 175",
+"kakaoName": "카페175",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.87,
+"ratingCount": 360,
+"status": "ok"
+},
+"카페림": {
+"naverPlaceId": "1943248743",
+"naverName": "카페림",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산1길 6 102호",
+"kakaoName": "카페림",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 1258
+},
+"카페스테이어스": {
+"naverPlaceId": "1952096508",
+"naverName": "카페 스테이어스",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 152 에이스타워 2F 카페 스테이어스",
+"kakaoName": "카페스테이어스",
+"checked": "2026-12-09",
+"dist": 22,
+"status": "norating",
+"ratingCount": 384
+},
+"커피베이 충남홍성점": {
+"naverPlaceId": "1558033306",
+"naverName": "커피베이 충남홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 충서로1322번길 18",
+"kakaoName": "커피베이 충남홍성점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 40
+},
+"플레이트랩 브런치": {
+"naverPlaceId": "2040769883",
+"naverName": "플레이트 랩 브런치",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 273 1동 206호",
+"kakaoName": "플레이트랩 브런치",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.87,
+"ratingCount": 310,
+"status": "ok"
+},
+"153포인츠부대찌개 예산점": {
+"naverPlaceId": "1961609467",
+"naverName": "153포인츠 부대찌개 예산점",
+"naverAddr": "충청남도 예산군 예산읍 금오대로 144",
+"kakaoName": "153포인츠부대찌개 예산점",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 283
+},
+"가장맛있는족발 내포신도시점": {
+"naverPlaceId": "36132808",
+"naverName": "가장맛있는족발 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289",
+"kakaoName": "가장맛있는족발 내포신도시점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 186
+},
+"곱이곱다 내포점": {
+"naverPlaceId": "1959299456",
+"naverName": "곱이곱다 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 21 1층 103호",
+"kakaoName": "곱이곱다 내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 240
+},
+"광천식당": {
+"naverPlaceId": "17379760",
+"naverName": "광천식당",
+"naverAddr": "충청남도 홍성군 홍성읍 남장로 79-11 광천식당",
+"kakaoName": "광천식당",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 247
+},
+"국수나무 내포신도시점": {
+"naverPlaceId": "2014637048",
+"naverName": "국수나무 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 42 101호",
+"kakaoName": "국수나무 내포신도시점",
+"checked": "2026-12-09",
+"dist": 11,
+"status": "norating",
+"ratingCount": 13
+},
+"굽네치킨 내포신도시1호점": {
+"naverPlaceId": "35928054",
+"naverName": "굽네치킨 내포신도시1호점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31 아르페온상가 117호 굽네치킨",
+"kakaoName": "굽네치킨 내포신도시1호점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 218
+},
+"남원추어탕": {
+"naverPlaceId": "17378872",
+"naverName": "남원추어탕",
+"naverAddr": "충청남도 홍성군 홍성읍 문화로 96",
+"kakaoName": "남원추어탕",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 221
+},
+"노브랜드버거 충남도청점": {
+"naverPlaceId": "1232650973",
+"naverName": "노브랜드버거 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 19-11 103호, 104호",
+"kakaoName": "노브랜드버거 충남도청점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 390
+},
+"로봇초밥마켓 내포신도시점": {
+"naverPlaceId": "1362674398",
+"naverName": "로봇초밥마켓 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 20 107호",
+"kakaoName": "로봇초밥마켓 내포신도시점",
+"checked": "2026-12-09",
+"dist": 17,
+"status": "norating",
+"ratingCount": 247
+},
+"배스킨라빈스 충남내포한울마을점": {
+"naverPlaceId": "1992302410",
+"naverName": "배스킨라빈스 충남내포한울마을점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 95 109-110호",
+"kakaoName": "배스킨라빈스 충남내포한울마을점",
+"checked": "2026-12-09",
+"dist": 4,
+"rating": 4.57,
+"ratingCount": 1072,
+"status": "ok"
+},
+"본죽&비빔밥cafe 충남도청점": {
+"naverPlaceId": "1268674394",
+"naverName": "본죽&비빔밥cafe 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 2 101호(한승갤러리)",
+"kakaoName": "본죽&비빔밥cafe 충남도청점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 208
+},
+"신전떡볶이 내포신도시점": {
+"naverPlaceId": "1545883801",
+"naverName": "신전떡볶이 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 95 주1동 111",
+"kakaoName": "신전떡볶이 내포신도시점",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 529
+},
+"쑈진즈마라탕 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"애플꼬마김밥 홍성내포점": {
+"naverPlaceId": "1535320957",
+"naverName": "애플꼬마김밥 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 16-1 101호 애플꼬마김밥",
+"kakaoName": "애플꼬마김밥 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 136
+},
+"연리홍": {
+"naverPlaceId": "1289409812",
+"naverName": "연리홍",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 190 에드가오피스텔2차 투썸플레이스2층",
+"kakaoName": "연리홍",
+"checked": "2026-12-09",
+"dist": 32,
+"status": "norating",
+"ratingCount": 312
+},
+"영애뽈찜밥상": {
+"naverPlaceId": "1250518450",
+"naverName": "영애뽈찜밥상",
+"naverAddr": "충청남도 홍성군 홍북읍 애향8길 2-1",
+"kakaoName": "영애뽈찜밥상",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 212
+},
+"장터국밥": {
+"naverPlaceId": "17429088",
+"naverName": "장터국밥",
+"naverAddr": "충청남도 예산군 예산읍 아리랑로 7",
+"kakaoName": "장터국밥",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 127
+},
+"정우손두부마을": {
+"naverPlaceId": "35788087",
+"naverName": "정우손두부마을",
+"naverAddr": "충청남도 홍성군 홍북읍 용봉산1길 1 용봉산입구",
+"kakaoName": "정우손두부마을",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 214
+},
+"족발신선생 충남내포점": {
+"naverPlaceId": "1417974644",
+"naverName": "족발신선생 충남내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 11 청담프라자 101호",
+"kakaoName": "족발신선생 충남내포점",
+"checked": "2026-12-09",
+"dist": 17,
+"status": "norating",
+"ratingCount": 522
+},
+"춘천닭갈비": {
+"naverPlaceId": "17433742",
+"naverName": "춘천닭갈비",
+"naverAddr": "충청남도 예산군 예산읍 역전로140번길 9",
+"kakaoName": "춘천닭갈비",
+"checked": "2026-12-09",
+"dist": 26,
+"status": "norating",
+"ratingCount": 25
+},
+"핑거스샐러드": {
+"naverPlaceId": "1747016537",
+"naverName": "핑거스샐러드",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 104호",
+"kakaoName": "핑거스샐러드",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 262
+},
+"홍성옛날순대국밥": {
+"naverPlaceId": "1312183173",
+"naverName": "홍성옛날순대국밥",
+"naverAddr": "충청남도 홍성군 홍북읍 애향7길 3 1동",
+"kakaoName": "홍성옛날순대국밥",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 56
+},
+"초록대문": {
+"naverPlaceId": "1088263228",
+"naverName": "초록대문",
+"naverAddr": "충청남도 예산군 삽교읍 의향로 315 108,109호 (내포 에드가프라자 3차)",
+"kakaoName": "초록대문",
+"checked": "2026-12-09",
+"dist": 18,
+"status": "norating",
+"ratingCount": 121
+},
+"구윤카페": {
+"naverPlaceId": "2027625956",
+"naverName": "샐럽스프&구윤카페 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31 116호",
+"kakaoName": "구윤카페",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 16
+},
+"메가MGC커피 내포신도시점": {
+"naverPlaceId": "1203896319",
+"naverName": "메가MGC커피 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 36 승우빌딩 106호",
+"kakaoName": "메가MGC커피 내포신도시점",
+"checked": "2026-12-09",
+"dist": 10,
+"status": "norating",
+"ratingCount": 1205
+},
+"요거트아이스크림의정석 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"카페두리2길": {
+"naverPlaceId": "1715726443",
+"naverName": "카페두리2길",
+"naverAddr": "충청남도 예산군 삽교읍 두리2길 49 1층",
+"kakaoName": "카페두리2길",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 87
+},
+"카페윤슬": {
+"naverPlaceId": "1926008235",
+"naverName": "카페윤슬",
+"naverAddr": "충청남도 홍성군 홍성읍 조양로205번길 80-26 1층",
+"kakaoName": "카페윤슬",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 86
+},
+"가마치통닭 홍성내포한울마을점": {
+"naverPlaceId": "2062993251",
+"naverName": "가마치통닭 홍성내포한울마을점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 16 105호",
+"kakaoName": "가마치통닭 홍성내포한울마을점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 12
+},
+"경성한우국밥": {
+"naverPlaceId": "1169119409",
+"naverName": "경성한우국밥",
+"naverAddr": "충청남도 홍성군 홍북읍 애향6길 7",
+"kakaoName": "경성한우국밥",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 82
+},
+"그집짬뽕": {
+"naverPlaceId": "1513525684",
+"naverName": "그집짬뽕",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 센트럴 뉴스퀘어 118호",
+"kakaoName": "그집짬뽕",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 571
+},
+"남가네설악추어탕 내포점": {
+"naverPlaceId": "1827681864",
+"naverName": "남가네설악추어탕 내포점",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 225 엔젤스타워 2차 1층",
+"kakaoName": "남가네설악추어탕 내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 67
+},
+"내포냉삼집": {
+"naverPlaceId": "1371662370",
+"naverName": "냉삼집",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 센트럴뉴스퀘어 117호",
+"kakaoName": "내포냉삼집",
+"checked": "2026-12-09",
+"dist": 18,
+"status": "norating",
+"ratingCount": 156
+},
+"내포솥뚜껑삼겹살": {
+"naverPlaceId": "1474932883",
+"naverName": "내포솥뚜껑삼겹살",
+"naverAddr": "충청남도 홍성군 홍북읍 애향3길 17 주1동 1층",
+"kakaoName": "내포솥뚜껑삼겹살",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 347
+},
+"내포풍천장어": {
+"naverPlaceId": "1816593150",
+"naverName": "내포풍천장어",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 263 2층(내포풍천장어)",
+"kakaoName": "내포풍천장어",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 130
+},
+"다사랑치킨 홍성내포점": {
+"naverPlaceId": "1699456265",
+"naverName": "다사랑치킨 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 24",
+"kakaoName": "다사랑치킨 홍성내포점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 7
+},
+"동대문엽기떡볶이 홍성내포점": {
+"naverPlaceId": "1075563407",
+"naverName": "동대문엽기떡볶이 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 267 104호",
+"kakaoName": "동대문엽기떡볶이 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 90
+},
+"또또꼬마김밥 홍성내포점": {
+"naverPlaceId": "1928419626",
+"naverName": "또또꼬마김밥 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 83 101호",
+"kakaoName": "또또꼬마김밥 홍성내포점",
+"checked": "2026-12-09",
+"dist": 12,
+"status": "norating",
+"ratingCount": 164
+},
+"먼동": {
+"naverPlaceId": "1120858364",
+"naverName": "먼동",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 12-1 1동 1층 102호",
+"kakaoName": "먼동",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 276
+},
+"멕시카나치킨 내포신도시점": {
+"naverPlaceId": "1687561048",
+"naverName": "멕시카나치킨 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 18 107호",
+"kakaoName": "멕시카나치킨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 22,
+"status": "norating",
+"ratingCount": 33
+},
+"무봉리토종순대국 홍성점": {
+"naverPlaceId": "1927518941",
+"naverName": "무봉리토종순대국 홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 조양로246번길 74",
+"kakaoName": "무봉리토종순대국 홍성점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 130
+},
+"밭두렁": {
+"naverPlaceId": "37187803",
+"naverName": "밭두렁",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31",
+"kakaoName": "밭두렁",
+"checked": "2026-12-09",
+"dist": 56,
+"status": "norating",
+"ratingCount": 93
+},
+"배부른집밥": {
+"naverPlaceId": "1279646759",
+"naverName": "배부른집밥",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 22",
+"kakaoName": "배부른집밥",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 27
+},
+"백삼집": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"서울식당 내포점": {
+"naverPlaceId": "1263390044",
+"naverName": "서울식당",
+"naverAddr": "충청남도 홍성군 홍북읍 홍북로 388",
+"kakaoName": "서울식당 내포점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 48
+},
+"소라수산": {
+"naverPlaceId": "1472076571",
+"naverName": "소라수산",
+"naverAddr": "충청남도 예산군 삽교읍 신촌길 11-11",
+"kakaoName": "소라수산",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 11
+},
+"아빠곰탕 홍성내포신도시점": {
+"naverPlaceId": "1864408274",
+"naverName": "아빠곰탕 홍성 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향2길 11",
+"kakaoName": "아빠곰탕 홍성내포신도시점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 169
+},
+"양평해장국 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"여여": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 74
+},
+"영미집밥": {
+"naverPlaceId": "1014496394",
+"naverName": "영미집밥",
+"naverAddr": "충청남도 예산군 삽교읍 애향9길 20",
+"kakaoName": "영미집밥",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 109
+},
+"예서담": {
+"naverPlaceId": "2030580885",
+"naverName": "예서담",
+"naverAddr": "충청남도 예산군 삽교읍 충의로 137 예서담",
+"kakaoName": "예서담",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 1
+},
+"왕짜장 홍성점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"정통집 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"청년피자 내포신도시점": {
+"naverPlaceId": "1430934416",
+"naverName": "청년피자 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 83 104호 (영동프라자)",
+"kakaoName": "청년피자 내포신도시점",
+"checked": "2026-12-09",
+"dist": 11,
+"status": "norating",
+"ratingCount": 147
+},
+"청담": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 6
+},
+"페어링 다이닝": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 28
+},
+"푸라닭치킨 충남내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"뮌헨호프": {
+"naverPlaceId": "1888248587",
+"naverName": "뮌헨호프",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20 502호",
+"kakaoName": "뮌헨호프",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 1
+},
+"삼성": {
+"naverPlaceId": "1065070977",
+"naverName": "삼성",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 21 W타워 1층 107호, 108호",
+"kakaoName": "삼성",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 86
+},
+"파리바게뜨 내포신도시점": {
+"naverPlaceId": "1401570477",
+"naverName": "파리바게뜨 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 152",
+"kakaoName": "파리바게뜨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 22,
+"status": "norating",
+"ratingCount": 1347
+},
+"더덕몽": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"더벤티 홍성내포점": {
+"naverPlaceId": "2019782996",
+"naverName": "더벤티 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 4",
+"kakaoName": "더벤티 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 26
+},
+"디저트39 충남내포혁신도시점": {
+"naverPlaceId": "1767920847",
+"naverName": "디저트39 충남내포혁신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 95 103호 디저트39 충남내포혁신도시점",
+"kakaoName": "디저트39 충남내포혁신도시점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 527
+},
+"메가MGC커피 내포덕산고점": {
+"naverPlaceId": "2078197488",
+"naverName": "메가MGC커피 내포덕산고점",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 112 113동 110호",
+"kakaoName": "메가MGC커피 내포덕산고점",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 107
+},
+"메가MGC커피 내포모아미래도점": {
+"naverPlaceId": "1641323959",
+"naverName": "메가MGC커피 내포모아미래도점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 119 모아미래도 메가시티2차 203호",
+"kakaoName": "메가MGC커피 내포모아미래도점",
+"checked": "2026-12-09",
+"dist": 15,
+"status": "norating",
+"ratingCount": 81
+},
+"메가MGC커피 예산삽교산단점": {
+"naverPlaceId": "2021625994",
+"naverName": "메가MGC커피 예산삽교산단점",
+"naverAddr": "충청남도 예산군 삽교읍 삽교역로 6 101호",
+"kakaoName": "메가MGC커피 예산삽교산단점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 8
+},
+"빽다방 홍성내포청사점": {
+"naverPlaceId": "1196784911",
+"naverName": "빽다방 홍성내포청사점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 4",
+"kakaoName": "빽다방 홍성내포청사점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 653
+},
+"엄마집밥&카페진국": {
+"naverPlaceId": "1897872510",
+"naverName": "엄마집밥&카페진국",
+"naverAddr": "충청남도 홍성군 홍성읍 조양로247번길 8-7",
+"kakaoName": "엄마집밥&카페진국",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 94
+},
+"카페비올렛": {
+"naverPlaceId": "1408018878",
+"naverName": "카페비올렛 예산본점",
+"naverAddr": "충청남도 예산군 예산읍 산성공원3길 38 1층",
+"kakaoName": "카페비올렛",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.73,
+"ratingCount": 362,
+"status": "ok"
+},
+"컴포즈커피 홍성내포점": {
+"naverPlaceId": "1622719254",
+"naverName": "컴포즈커피 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 36 107호",
+"kakaoName": "컴포즈커피 홍성내포점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 748
+},
+"60계치킨 충남내포점": {
+"naverPlaceId": "1697480160",
+"naverName": "60계치킨 충남내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 10-1",
+"kakaoName": "60계치킨 충남내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 435
+},
+"803별미칡냉면": {
+"naverPlaceId": "1921370944",
+"naverName": "803별미칡냉면",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 9 1층 104호",
+"kakaoName": "803별미칡냉면",
+"checked": "2026-12-09",
+"dist": 16,
+"status": "norating",
+"ratingCount": 339
+},
+"BHC치킨 내포2호점": {
+"naverPlaceId": "1210288931",
+"naverName": "BHC치킨 내포2호점",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 162",
+"kakaoName": "BHC치킨 내포2호점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 22
+},
+"BHC치킨 내포신도시점": {
+"naverPlaceId": "37393057",
+"naverName": "BHC치킨 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 17",
+"kakaoName": "BHC치킨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 5,
+"rating": 4.44,
+"ratingCount": 609,
+"status": "ok"
+},
+"감동까스 홍성내포점": {
+"naverPlaceId": "1088617321",
+"naverName": "감동까스 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31 111호",
+"kakaoName": "감동까스 홍성내포점",
+"checked": "2026-12-09",
+"dist": 43,
+"status": "norating",
+"ratingCount": 21
+},
+"고가연탄구이": {
+"naverPlaceId": "38019392",
+"naverName": "고가연탄구이",
+"naverAddr": "충청남도 홍성군 홍북읍 애향1길 27",
+"kakaoName": "고가연탄구이",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 224
+},
+"국밥생각 내포신도시점": {
+"naverPlaceId": "1638076003",
+"naverName": "국밥생각 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향5길 30 101호",
+"kakaoName": "국밥생각 내포신도시점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 41
+},
+"기영이숯불두마리치킨 충남내포점": {
+"naverPlaceId": "2098195756",
+"naverName": "기영이 숯불두마리치킨 충남내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 81 108호(모아빌딩)",
+"kakaoName": "기영이숯불두마리치킨 충남내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 6
+},
+"내포하림치킨": {
+"naverPlaceId": "36524263",
+"naverName": "내포하림치킨",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 50 132호",
+"kakaoName": "내포하림치킨",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 286
+},
+"노랑통닭 예산내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"다해": {
+"naverPlaceId": "1002108727",
+"naverName": "다해",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 162 118동 123호",
+"kakaoName": "다해",
+"checked": "2026-12-09",
+"dist": 170,
+"status": "norating",
+"ratingCount": 27
+},
+"대덕생고기": {
+"naverPlaceId": "2010700364",
+"naverName": "대덕생고기",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 21 106호",
+"kakaoName": "대덕생고기",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 69
+},
+"루리케이크": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 2
+},
+"바른칼국수": {
+"naverPlaceId": "2079821411",
+"naverName": "바른칼국수",
+"naverAddr": "충청남도 홍성군 홍성읍 충서로 1290 1층",
+"kakaoName": "바른칼국수",
+"checked": "2026-12-09",
+"dist": 12,
+"rating": 5.0,
+"ratingCount": 51,
+"status": "ok"
+},
+"사계절복코다리": {
+"naverPlaceId": "1405604186",
+"naverName": "사계절 복 코다리",
+"naverAddr": "충청남도 홍성군 홍성읍 문화로72번길 28",
+"kakaoName": "사계절복코다리",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.38,
+"ratingCount": 168,
+"status": "ok"
+},
+"수미반점": {
+"naverPlaceId": "2076792429",
+"naverName": "수미반점",
+"naverAddr": "충청남도 예산군 예산읍 충서로 1141",
+"kakaoName": "수미반점",
+"checked": "2026-12-09",
+"dist": 36,
+"status": "norating",
+"ratingCount": 187
+},
+"엔젤식당": {
+"naverPlaceId": "1436389424",
+"naverName": "엔젤식당",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 273 펠리피아 2층 205호",
+"kakaoName": "엔젤식당",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 31
+},
+"여왕의부엌중식": {
+"naverPlaceId": "2090845600",
+"naverName": "여왕의부엌중식",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 25 106호",
+"kakaoName": "여왕의부엌중식",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 17
+},
+"연어이야기": {
+"naverPlaceId": "1951370653",
+"naverName": "연어이야기",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 263 세종의료빌딩115호",
+"kakaoName": "연어이야기",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 51
+},
+"예산장터국수": {
+"naverPlaceId": "1026211003",
+"naverName": "예산장터국수",
+"naverAddr": "충청남도 예산군 예산읍 천변로 157",
+"kakaoName": "예산장터국수",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 232
+},
+"오후": {
+"naverPlaceId": "2075827328",
+"naverName": "오후",
+"naverAddr": "충청남도 홍성군 홍북읍 애향9길 2 1층",
+"kakaoName": "오후",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 24
+},
+"와플대학 충남도청캠퍼스": {
+"naverPlaceId": "2080179276",
+"naverName": "와플대학 충남도청 캠퍼스",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 283",
+"kakaoName": "와플대학 충남도청캠퍼스",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 21
+},
+"족발야시장 내포신도시점": {
+"naverPlaceId": "1458508266",
+"naverName": "족발야시장 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 25 102호",
+"kakaoName": "족발야시장 내포신도시점",
+"checked": "2026-12-09",
+"dist": 4,
+"rating": 4.44,
+"ratingCount": 126,
+"status": "ok"
+},
+"천년풍천장어 홍성점": {
+"naverPlaceId": "1734424349",
+"naverName": "천년풍천장어",
+"naverAddr": "충청남도 홍성군 홍성읍 충서로 1559 주1동 1층",
+"kakaoName": "천년풍천장어 홍성점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 37
+},
+"천사김밥": {
+"naverPlaceId": "1068433983",
+"naverName": "천사김밥",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 217 엔젤스타워 104호",
+"kakaoName": "천사김밥",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 124
+},
+"청년다방 홍성내포점": {
+"naverPlaceId": "1564642909",
+"naverName": "청년다방 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 21 W타워 101호",
+"kakaoName": "청년다방 홍성내포점",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 443
+},
+"쿠키즈": {
+"naverPlaceId": "1933243246",
+"naverName": "쿠키즈",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 17 201호",
+"kakaoName": "쿠키즈",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 1
+},
+"피자마루 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"하누한우": {
+"naverPlaceId": "1508912477",
+"naverName": "하누한우",
+"naverAddr": "충청남도 예산군 예산읍 산성공원1길 7",
+"kakaoName": "하누한우",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 78
+},
+"현서네벌집삼겹살": {
+"naverPlaceId": "1160444329",
+"naverName": "현서네 벌집삼겹살",
+"naverAddr": "충청남도 홍성군 홍북읍 애향6길 3",
+"kakaoName": "현서네벌집삼겹살",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 114
+},
+"생마차 내포신도시점": {
+"naverPlaceId": "1229699231",
+"naverName": "생마차 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20 애드가1차 117, 118호",
+"kakaoName": "생마차 내포신도시점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 341
+},
+"세븐데이즈파티": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"육회바른연어 충남도청점": {
+"naverPlaceId": "2049306389",
+"naverName": "육회바른연어 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 2",
+"kakaoName": "육회바른연어 충남도청점",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 736
+},
+"자갈치브라더스 홍성내포점": {
+"naverPlaceId": "1436785444",
+"naverName": "자갈치브라더스 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로48번길 16-1 아름다운빌딩 104호",
+"kakaoName": "자갈치브라더스 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 53
+},
+"하늘호프": {
+"naverPlaceId": "1714227179",
+"naverName": "하늘호프",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 11 청담프라자 1층 111호",
+"kakaoName": "하늘호프",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 10
+},
+"곳간": {
+"naverPlaceId": "1230319453",
+"naverName": "곳간",
+"naverAddr": "충청남도 예산군 삽교읍 수암천로 11 118동 B106호",
+"kakaoName": "곳간",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 49
+},
+"오감": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 100
+},
+"우주라이크커피 예산삽교점": {
+"naverPlaceId": "1531993118",
+"naverName": "우주라이크커피 예산삽교점",
+"naverAddr": "충청남도 예산군 삽교읍 산단3길 69 1층 104호",
+"kakaoName": "우주라이크커피 예산삽교점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 102
+},
+"우지커피 충남내포신도시점": {
+"naverPlaceId": "1265880512",
+"naverName": "우지커피 충남내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 95 101호",
+"kakaoName": "우지커피 충남내포신도시점",
+"checked": "2026-12-09",
+"dist": 19,
+"status": "norating",
+"ratingCount": 279
+},
+"카페루치": {
+"naverPlaceId": "1460173929",
+"naverName": "카페 루치",
+"naverAddr": "충청남도 예산군 삽교읍 수암산로 260 1층",
+"kakaoName": "카페루치",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 61
+},
+"카페쉼표": {
+"naverPlaceId": "1060118110",
+"naverName": "카페쉼표",
+"naverAddr": "충청남도 예산군 삽교읍 수암산로 272-23",
+"kakaoName": "카페쉼표",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 35
+},
+"카페앙": {
+"naverPlaceId": "1514428896",
+"naverName": "카페앙",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로 222",
+"kakaoName": "카페앙",
+"checked": "2026-12-09",
+"dist": 0,
+"rating": 4.41,
+"ratingCount": 280,
+"status": "ok"
+},
+"텐퍼센트커피 충남도청점": {
+"naverPlaceId": "1064499764",
+"naverName": "텐퍼센트커피 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 10 106호 텐퍼센트커피",
+"kakaoName": "텐퍼센트커피 충남도청점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 111
+},
+"강다짐 내포신도시": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"내포오리마루 민속촌": {
+"naverPlaceId": "2081183966",
+"naverName": "내포오리마루 민속촌",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 11 청담프라자 1차 206호",
+"kakaoName": "내포오리마루 민속촌",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 210
+},
+"네네치킨 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"닭장수후라이드 내포점": {
+"naverPlaceId": "1469897037",
+"naverName": "닭장수후라이드 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 202동 1층 142호",
+"kakaoName": "닭장수후라이드 내포점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 216
+},
+"도성이네": {
+"naverPlaceId": "1137547847",
+"naverName": "도성이네",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 17 B동 1층 101호",
+"kakaoName": "도성이네",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 15
+},
+"돈카츠마켙 홍성내포점": {
+"naverPlaceId": "1724756232",
+"naverName": "돈카츠마켙 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 50 135호",
+"kakaoName": "돈카츠마켙 홍성내포점",
+"checked": "2026-12-09",
+"dist": 34,
+"status": "norating",
+"ratingCount": 35
+},
+"또봉이통닭 충남내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 2
+},
+"라따코타": {
+"naverPlaceId": "2017920005",
+"naverName": "라따코타",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로 86-1 1층 라따코타",
+"kakaoName": "라따코타",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 216
+},
+"맘스케익": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 30
+},
+"무모한초밥 홍성내포점": {
+"naverPlaceId": "1772603967",
+"naverName": "무모한초밥 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 홍학로 83 명동프라자 103호",
+"kakaoName": "무모한초밥 홍성내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 294
+},
+"반올림피자 충남홍성내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"베트남노상식당 내포점": {
+"naverPlaceId": "1297777126",
+"naverName": "베트남노상식당 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31 국제아르페온 1차 115호",
+"kakaoName": "베트남노상식당 내포점",
+"checked": "2026-12-09",
+"dist": 30,
+"status": "norating",
+"ratingCount": 57
+},
+"복호두 홍성내포점": {
+"naverPlaceId": "1663376809",
+"naverName": "복호두 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 12 강남프라자 104호",
+"kakaoName": "복호두 홍성내포점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 397
+},
+"본도시락 홍성내포신도시점": {
+"naverPlaceId": "35546617",
+"naverName": "본도시락 홍성내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31 국제아르페온1차 122호",
+"kakaoName": "본도시락 홍성내포신도시점",
+"checked": "2026-12-09",
+"dist": 12,
+"status": "norating",
+"ratingCount": 149
+},
+"북촌손만두 충남내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"불티나꼬막짬뽕 내포신도시점": {
+"naverPlaceId": "2086714690",
+"naverName": "불티나꼬막짬뽕 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 20 122호, 123호",
+"kakaoName": "불티나꼬막짬뽕 내포신도시점",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.88,
+"ratingCount": 231,
+"status": "ok"
+},
+"빵이당 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"살찐수네돈돈가 내포점": {
+"naverPlaceId": "1752082090",
+"naverName": "살찐수네돈돈가 내포점",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20",
+"kakaoName": "살찐수네돈돈가 내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 34
+},
+"삼군짬뽕 본점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"서창식황해수육 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"석태회수산": {
+"naverPlaceId": "2027068306",
+"naverName": "석태회 수산",
+"naverAddr": "충청남도 홍성군 홍성읍 월산로50번길 6 1층 102호",
+"kakaoName": "석태회수산",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 4
+},
+"숯불집": {
+"naverPlaceId": "1027304944",
+"naverName": "숯불집",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 17",
+"kakaoName": "숯불집",
+"checked": "2026-12-09",
+"dist": 152,
+"status": "norating",
+"ratingCount": 12
+},
+"스시윤슬": {
+"naverPlaceId": "1136182321",
+"naverName": "스시, 윤슬",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 반도유보라마크에디션 203동 178호",
+"kakaoName": "스시윤슬",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 2
+},
+"안나제빵소": {
+"naverPlaceId": "2042194244",
+"naverName": "안나 제빵소",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 202동 1층 140호",
+"kakaoName": "안나제빵소",
+"checked": "2026-12-09",
+"dist": 21,
+"status": "norating",
+"ratingCount": 10
+},
+"오븐마루치킨 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 2
+},
+"와플칸 내포신도시점": {
+"naverPlaceId": "2018998875",
+"naverName": "와플칸 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86",
+"kakaoName": "와플칸 내포신도시점",
+"checked": "2026-12-09",
+"dist": 188,
+"status": "norating",
+"ratingCount": 15
+},
+"인생극장 예산내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"직화계 내포점": {
+"naverPlaceId": "1819743878",
+"naverName": "직화계 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 18 121동 b1층 110호",
+"kakaoName": "직화계 내포점",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 67
+},
+"진식당": {
+"naverPlaceId": "17407407",
+"naverName": "진식당",
+"naverAddr": "충청남도 홍성군 홍북읍 홍북로 455",
+"kakaoName": "진식당",
+"checked": "2026-12-09",
+"dist": 12,
+"status": "norating",
+"ratingCount": 13
+},
+"태평양": {
+"naverPlaceId": "1322286965",
+"naverName": "태평양",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289 A-one 프라자105호",
+"kakaoName": "태평양",
+"checked": "2026-12-09",
+"dist": 24,
+"status": "norating",
+"ratingCount": 41
+},
+"파파존스 내포신도시점": {
+"naverPlaceId": "1651809687",
+"naverName": "파파존스 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 36 승우빌딩 109호",
+"kakaoName": "파파존스 내포신도시점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 8
+},
+"프레씨엘 홍성내포점": {
+"naverPlaceId": "2005267205",
+"naverName": "프레씨엘 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 반도유보라 파피에르상가 149호",
+"kakaoName": "프레씨엘 홍성내포점",
+"checked": "2026-12-09",
+"dist": 11,
+"status": "norating",
+"ratingCount": 7
+},
+"피자마루 충남홍성점": {
+"naverPlaceId": "17385134",
+"naverName": "피자마루 충남홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 문화로 92 1층",
+"kakaoName": "피자마루 충남홍성점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 266
+},
+"한우명품관": {
+"naverPlaceId": "37207334",
+"naverName": "예산한우명품관",
+"naverAddr": "충청남도 예산군 예산읍 군청로 88 예산축산업협동조합 2층",
+"kakaoName": "한우명품관",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 252
+},
+"햇살머믄꼬마김밥 예산점": {
+"naverPlaceId": "35993212",
+"naverName": "햇살머믄꼬마김밥 예산점",
+"naverAddr": "충청남도 예산군 예산읍 예산로 111 1층",
+"kakaoName": "햇살머믄꼬마김밥 예산점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 253
+},
+"호식이두마리치킨 예산점": {
+"naverPlaceId": "1862458694",
+"naverName": "호식이두마리치킨 예산점",
+"naverAddr": "충청남도 예산군 예산읍 역전로 133",
+"kakaoName": "호식이두마리치킨 예산점",
+"checked": "2026-12-09",
+"dist": 7,
+"rating": 4.5,
+"ratingCount": 81,
+"status": "ok"
+},
+"홍익궁중전통육개장 충남예산점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"황제가 내포점": {
+"naverPlaceId": "1731170246",
+"naverName": "황제가",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 217 엔젤스타워1차 1층 107호",
+"kakaoName": "황제가 내포점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 36
+},
+"훌랄라참숯치킨 내포신도시점": {
+"naverPlaceId": "1300094988",
+"naverName": "훌랄라참숯치킨 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 135 101호",
+"kakaoName": "훌랄라참숯치킨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 14,
+"status": "norating",
+"ratingCount": 21
+},
+"꼬치앤꼬치 내포신도시점": {
+"naverPlaceId": "1806701389",
+"naverName": "꼬치앤꼬치",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 34 상가동 108호",
+"kakaoName": "꼬치앤꼬치 내포신도시점",
+"checked": "2026-12-09",
+"dist": 12,
+"status": "norating",
+"ratingCount": 3
+},
+"리얼펍 홍성내포신도시점": {
+"naverPlaceId": "2070806298",
+"naverName": "리얼펍 홍성내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 105호, 106호",
+"kakaoName": "리얼펍 홍성내포신도시점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 343
+},
+"투다리 내포신도시점": {
+"naverPlaceId": "37309368",
+"naverName": "투다리 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289",
+"kakaoName": "투다리 내포신도시점",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 111
+},
+"포치": {
+"naverPlaceId": "2043306732",
+"naverName": "포치",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 10-23 1층 110호",
+"kakaoName": "포치",
+"checked": "2026-12-09",
+"dist": 10,
+"rating": 4.97,
+"ratingCount": 18,
+"status": "ok"
+},
+"홍정원포차": {
+"naverPlaceId": "2004079959",
+"naverName": "홍정원포차",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 86 109호",
+"kakaoName": "홍정원포차",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 15
+},
+"다방면커피": {
+"naverPlaceId": "1733022625",
+"naverName": "다방면커피",
+"naverAddr": "충청남도 예산군 예산읍 예산시장길 2 127호 다방면 커피",
+"kakaoName": "다방면커피",
+"checked": "2026-12-09",
+"dist": 6,
+"rating": 4.81,
+"ratingCount": 1048,
+"status": "ok"
+},
+"선봉국수": {
+"naverPlaceId": "1832257428",
+"naverName": "선봉국수",
+"naverAddr": "충청남도 예산군 예산읍 예산시장길 2 175호",
+"kakaoName": "선봉국수",
+"checked": "2026-12-09",
+"dist": 9,
+"rating": 4.39,
+"ratingCount": 4114,
+"status": "ok"
+},
+"황금코다리 홍성점": {
+"naverPlaceId": "1279748680",
+"naverName": "황금코다리 홍성점",
+"naverAddr": "충청남도 홍성군 홍북읍 상하리 88-7 1층 황금코다리 홍성점",
+"kakaoName": "황금코다리 홍성점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 1221
+},
+"뜰안칼국수열무보리밥": {
+"naverPlaceId": "1067315954",
+"naverName": "뜰안 칼국수 열무보리밥",
+"naverAddr": "충청남도 예산군 삽교읍 효창길 13 뜰안칼국수",
+"kakaoName": "뜰안칼국수열무보리밥",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 333
+},
+"삽다리곱창 홍성본점": {
+"naverPlaceId": "17385833",
+"naverName": "삽다리곱창 홍성본점",
+"naverAddr": "충청남도 홍성군 홍성읍 도청대로 6-1",
+"kakaoName": "삽다리곱창 홍성본점",
+"checked": "2026-12-09",
+"dist": 3,
+"rating": 4.42,
+"ratingCount": 589,
+"status": "ok"
+},
+"식껍 홍성법원점": {
+"naverPlaceId": "1062209601",
+"naverName": "식껍 홍성법원점",
+"naverAddr": "충청남도 홍성군 홍성읍 월산로50번길 23 한빛빌딩 1층 식껍 홍성법원점",
+"kakaoName": "식껍 홍성법원점",
+"checked": "2026-12-09",
+"dist": 10,
+"rating": 4.9,
+"ratingCount": 585,
+"status": "ok"
+},
+"어서와U커피": {
+"naverPlaceId": "1386806438",
+"naverName": "어서와U커피",
+"naverAddr": "충청남도 예산군 예산읍 예산시장길 2 1층 173호",
+"kakaoName": "어서와U커피",
+"checked": "2026-12-09",
+"dist": 39,
+"status": "norating",
+"ratingCount": 1382
+},
+"김재춘인생김밥 본점": {
+"naverPlaceId": "1100237786",
+"naverName": "김재춘인생김밥 본점",
+"naverAddr": "충청남도 예산군 예산읍 예산로194번길 10",
+"kakaoName": "김재춘인생김밥 본점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 373
+},
+"신광정육점": {
+"naverPlaceId": "1662289035",
+"naverName": "신광정육점",
+"naverAddr": "충청남도 예산군 예산읍 형제고개로 967",
+"kakaoName": "신광정육점",
+"checked": "2026-12-09",
+"dist": 59,
+"status": "norating",
+"ratingCount": 1098
+},
+"태양식당": {
+"naverPlaceId": "17422458",
+"naverName": "태양식당",
+"naverAddr": "충청남도 예산군 예산읍 아리랑로 230",
+"kakaoName": "태양식당",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 168
+},
+"써브웨이 홍성내포점": {
+"naverPlaceId": "1965052455",
+"naverName": "써브웨이 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 558 101호,102호",
+"kakaoName": "써브웨이 홍성내포점",
+"checked": "2026-12-09",
+"dist": 21,
+"rating": 2.88,
+"ratingCount": 292,
+"status": "ok"
+},
+"온밥": {
+"naverPlaceId": "1145108423",
+"naverName": "온밥",
+"naverAddr": "충청남도 예산군 예산읍 군청로3길 16 신동아 상가 108호",
+"kakaoName": "온밥",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 330
+},
+"고덕불고기": {
+"naverPlaceId": "1161543030",
+"naverName": "고덕불고기",
+"naverAddr": "충청남도 예산군 예산읍 예산리 333-1 바동 1, 2, 4호",
+"kakaoName": "고덕불고기",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 1688
+},
+"남양식당": {
+"naverPlaceId": "17422562",
+"naverName": "남양식당",
+"naverAddr": "충청남도 예산군 예산읍 예산로176번길 27-1",
+"kakaoName": "남양식당",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 387
+},
+"엣지230": {
+"naverPlaceId": "1689109456",
+"naverName": "엣지230",
+"naverAddr": "충청남도 예산군 삽교읍 충의로 230",
+"kakaoName": "엣지230",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 1247
+},
+"여보게웃게 홍성점": {
+"naverPlaceId": "36096961",
+"naverName": "여보게웃게 홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 조양로65번길 93",
+"kakaoName": "여보게웃게 홍성점",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.8,
+"ratingCount": 896,
+"status": "ok"
+},
+"여왕의부엌": {
+"naverPlaceId": "1502562175",
+"naverName": "여왕의 부엌 내포본점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향2길 20-1 1층",
+"kakaoName": "여왕의부엌",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.89,
+"ratingCount": 1253,
+"status": "ok"
+},
+"슬로우잇다운": {
+"naverPlaceId": "1080615151",
+"naverName": "슬로우잇다운",
+"naverAddr": "충청남도 홍성군 홍성읍 남장중로 60-8 슬로우잇다운 단층건물",
+"kakaoName": "슬로우잇다운",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 516
+},
+"토담집": {
+"naverPlaceId": "1772567965",
+"naverName": "우렁쌈밥 토담집",
+"naverAddr": "충청남도 예산군 삽교읍 수평로 271-7 토담집",
+"kakaoName": "토담집",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 280
+},
+"백송모찌 예산시장본점": {
+"naverPlaceId": "1784892424",
+"naverName": "백송 모찌 예산시장본점",
+"naverAddr": "충청남도 예산군 예산읍 예산시장길 2 107호",
+"kakaoName": "백송모찌 예산시장본점",
+"checked": "2026-12-09",
+"dist": 4,
+"rating": 4.85,
+"ratingCount": 820,
+"status": "ok"
+},
+"두꺼비식당": {
+"naverPlaceId": "17442266",
+"naverName": "두꺼비식당",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로1길 13",
+"kakaoName": "두꺼비식당",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 337
+},
+"만홍 예산본점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"투파인드피터 내포신도시점": {
+"naverPlaceId": "1729664676",
+"naverName": "투파인드피터 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 963 2층",
+"kakaoName": "투파인드피터 내포신도시점",
+"checked": "2026-12-09",
+"dist": 8,
+"status": "norating",
+"ratingCount": 959
+},
+"수빈네분식": {
+"naverPlaceId": "17381178",
+"naverName": "수빈네분식",
+"naverAddr": "충청남도 홍성군 홍성읍 아문길29번길 66-11",
+"kakaoName": "수빈네분식",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 222
+},
+"박가네": {
+"naverPlaceId": "1165882236",
+"naverName": "박가네",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로4길 14-1 박가네곱창",
+"kakaoName": "박가네",
+"checked": "2026-12-09",
+"dist": 4,
+"rating": 4.89,
+"ratingCount": 1044,
+"status": "ok"
+},
+"샤브연리지 홍성점": {
+"naverPlaceId": "2098348212",
+"naverName": "샤브연리지 홍성점",
+"naverAddr": "충청남도 홍성군 홍성읍 대교리 225-3",
+"kakaoName": "샤브연리지 홍성점",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 1132
+},
+"퐁당샤브샤브 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"강경불고기 예산점": {
+"naverPlaceId": "1177767998",
+"naverName": "강경불고기 예산점",
+"naverAddr": "충청남도 예산군 예산읍 산성리 268-13 1층 강경불고기 예산점",
+"kakaoName": "강경불고기 예산점",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.92,
+"ratingCount": 572,
+"status": "ok"
+},
+"다루갈비": {
+"naverPlaceId": "1086994847",
+"naverName": "다루갈비",
+"naverAddr": "충청남도 예산군 예산읍 벚꽃로 100",
+"kakaoName": "다루갈비",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 340
+},
+"덕성식당": {
+"naverPlaceId": "17379784",
+"naverName": "덕성식당",
+"naverAddr": "충청남도 홍성군 홍성읍 당간길 7",
+"kakaoName": "덕성식당",
+"checked": "2026-12-09",
+"dist": 16,
+"status": "norating",
+"ratingCount": 141
+},
+"어도일식": {
+"naverPlaceId": "17433014",
+"naverName": "어도일식",
+"naverAddr": "충청남도 예산군 예산읍 역전로160번길 36",
+"kakaoName": "어도일식",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 222
+},
+"등촌샤브칼국수 내포신도시점": {
+"naverPlaceId": "1641732511",
+"naverName": "등촌샤브칼국수 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 756 1층",
+"kakaoName": "등촌샤브칼국수 내포신도시점",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 641
+},
+"청담민물장어": {
+"naverPlaceId": "1339260706",
+"naverName": "청담민물장어",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 550 302호 303호",
+"kakaoName": "청담민물장어",
+"checked": "2026-12-09",
+"dist": 7,
+"rating": 4.9,
+"ratingCount": 203,
+"status": "ok"
+},
+"내포스지": {
+"naverPlaceId": "1045672335",
+"naverName": "내포스지",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289 A-ONE프라자 103호 내포스지",
+"kakaoName": "내포스지",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.95,
+"ratingCount": 51,
+"status": "ok"
+},
+"베베양조": {
+"naverPlaceId": "2041450596",
+"naverName": "베베양조 홍성법원점",
+"naverAddr": "충청남도 홍성군 홍성읍 월산1길 26 1층 101호",
+"kakaoName": "베베양조",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 19
+},
+"카페 휘슬": {
+"naverPlaceId": "1094791329",
+"naverName": "카페휘슬",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 198-48 1층 카페 휘슬",
+"kakaoName": "카페 휘슬",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 250
+},
+"매화한정식": {
+"naverPlaceId": "1172967207",
+"naverName": "매화한정식",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289 2층 207호",
+"kakaoName": "매화한정식",
+"checked": "2026-12-09",
+"dist": 15,
+"status": "norating",
+"ratingCount": 99
+},
+"오복쭈꾸미": {
+"naverPlaceId": "1015094780",
+"naverName": "오복쭈꾸미",
+"naverAddr": "충청남도 홍성군 홍북읍 애향6길 33 1층",
+"kakaoName": "오복쭈꾸미",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 600
+},
+"내포963": {
+"naverPlaceId": "1772778265",
+"naverName": "내포963",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 18 303호, 304호",
+"kakaoName": "내포963",
+"checked": "2026-12-09",
+"dist": 18,
+"status": "norating",
+"ratingCount": 68
+},
+"광시정육점식당": {
+"naverPlaceId": "1225356573",
+"naverName": "광시정육점식당",
+"naverAddr": "충청남도 홍성군 홍성읍 의사로52번길 16",
+"kakaoName": "광시정육점식당",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 162
+},
+"LOT99": {
+"naverPlaceId": "2017455384",
+"naverName": "LOT99",
+"naverAddr": "충청남도 홍성군 홍북읍 충남대로 36 1층 103호 LOT99",
+"kakaoName": "LOT99",
+"checked": "2026-12-09",
+"dist": 7,
+"status": "norating",
+"ratingCount": 49
+},
+"바나프레소 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"볼트빈 충남도청점": {
+"naverPlaceId": "2052825505",
+"naverName": "볼트빈 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로150번길 20 106호",
+"kakaoName": "볼트빈 충남도청점",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 20
+},
+"앙호두 예산내포신도시점": {
+"naverPlaceId": "2097174817",
+"naverName": "앙호두 예산내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 832 이지더원 센트럴에듀 A-111호",
+"kakaoName": "앙호두 예산내포신도시점",
+"checked": "2026-12-09",
+"dist": 15,
+"rating": 5.0,
+"ratingCount": 15,
+"status": "ok"
+},
+"에스갤러리": {
+"naverPlaceId": "1345758191",
+"naverName": "에스갤러리",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 217 엔젤스타워 101호",
+"kakaoName": "에스갤러리",
+"checked": "2026-12-09",
+"dist": 31,
+"status": "norating",
+"ratingCount": 20
+},
+"오슈": {
+"naverPlaceId": "1002857830",
+"naverName": "오슈",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로 163",
+"kakaoName": "오슈",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 17
+},
+"이디야커피 내포청사점": {
+"naverPlaceId": "2073474020",
+"naverName": "이디야커피 내포청사점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 571 101호",
+"kakaoName": "이디야커피 내포청사점",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 80
+},
+"인스트로우커피": {
+"naverPlaceId": "1366490142",
+"naverName": "인스트로우커피 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향8길 12 1동 101호",
+"kakaoName": "인스트로우커피",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 52
+},
+"자매스토리": {
+"naverPlaceId": "17439071",
+"naverName": "자매스토리",
+"naverAddr": "충청남도 예산군 삽교읍 두리2길 45",
+"kakaoName": "자매스토리",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 5
+},
+"제이라이브": {
+"naverPlaceId": "1020777185",
+"naverName": "제이라이브",
+"naverAddr": "충청남도 예산군 삽교읍 청사로192번길 20 203호",
+"kakaoName": "제이라이브",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 3
+},
+"카페삽교로278": {
+"naverPlaceId": "2037485286",
+"naverName": "카페 삽교로278",
+"naverAddr": "충청남도 예산군 삽교읍 삽교로 278 1층 1호",
+"kakaoName": "카페삽교로278",
+"checked": "2026-12-09",
+"dist": 2,
+"status": "norating",
+"ratingCount": 5
+},
+"컴포즈커피 홍성내포중앙점": {
+"naverPlaceId": "1983532574",
+"naverName": "컴포즈커피 홍성내포중앙점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 560 107호",
+"kakaoName": "컴포즈커피 홍성내포중앙점",
+"checked": "2026-12-09",
+"dist": 18,
+"status": "norating",
+"ratingCount": 87
+},
+"하프커피익스프레스 홍성내포중앙점": {
+"naverPlaceId": "2012598244",
+"naverName": "하프커피익스프레스 홍성내포중앙점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 555 1층 107호",
+"kakaoName": "하프커피익스프레스 홍성내포중앙점",
+"checked": "2026-12-09",
+"dist": 4,
+"status": "norating",
+"ratingCount": 37
+},
+"홈즈앤루팡 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"88모먼트 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"가마치통닭 예산내포점": {
+"naverPlaceId": "2032073775",
+"naverName": "가마치통닭 예산내포점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 832 1층 107호",
+"kakaoName": "가마치통닭 예산내포점",
+"checked": "2026-12-09",
+"dist": 180,
+"status": "norating",
+"ratingCount": 6
+},
+"가마치통닭 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 2
+},
+"고씨네카레 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"고촌": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 6
+},
+"김밥한입 내포신도시점": {
+"naverPlaceId": "1878988768",
+"naverName": "김밥한입",
+"naverAddr": "충청남도 홍성군 홍북읍 신대로 135 110호",
+"kakaoName": "김밥한입 내포신도시점",
+"checked": "2026-12-09",
+"dist": 31,
+"status": "norating",
+"ratingCount": 18
+},
+"내포복집": {
+"naverPlaceId": "35508322",
+"naverName": "내포복집",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 13",
+"kakaoName": "내포복집",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 56
+},
+"내포상점": {
+"naverPlaceId": "1444793111",
+"naverName": "내포상점",
+"naverAddr": "충청남도 홍성군 홍북읍 자경로 18 대방2차 상가동 109호 내포상점",
+"kakaoName": "내포상점",
+"checked": "2026-12-09",
+"dist": 15,
+"status": "norating",
+"ratingCount": 45
+},
+"냉면선생유사부 내포신도시점": {
+"naverPlaceId": "1435555898",
+"naverName": "냉면선생 유사부 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 11 청담프라자I 1층 104호",
+"kakaoName": "냉면선생유사부 내포신도시점",
+"checked": "2026-12-09",
+"dist": 15,
+"status": "norating",
+"ratingCount": 9
+},
+"냉면장인임사부 숯불구이 도청점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"노상치킨 충남내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"누구나홀딱반한닭 홍성내포점": {
+"naverPlaceId": "1777529762",
+"naverName": "누구나홀딱반한닭 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1194 장자빌딩 105호",
+"kakaoName": "누구나홀딱반한닭 홍성내포점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 362
+},
+"눅": {
+"naverPlaceId": "1695795215",
+"naverName": "눅",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 10 1층",
+"kakaoName": "눅",
+"checked": "2026-12-09",
+"dist": 1,
+"status": "norating",
+"ratingCount": 25
+},
+"대천아구 내포신도시": {
+"naverPlaceId": "2088308917",
+"naverName": "대천아구 내포신도시",
+"naverAddr": "충청남도 홍성군 홍북읍 애향4길 36 101호",
+"kakaoName": "대천아구 내포신도시",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.92,
+"ratingCount": 289,
+"status": "ok"
+},
+"대패집": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 50
+},
+"대표곱창": {
+"naverPlaceId": "1436814738",
+"naverName": "대표곱창",
+"naverAddr": "충청남도 홍성군 홍북읍 상하천로 31",
+"kakaoName": "대표곱창",
+"checked": "2026-12-09",
+"dist": 10,
+"status": "norating",
+"ratingCount": 61
+},
+"도미노피자 홍성내포점": {
+"naverPlaceId": "1474661090",
+"naverName": "도미노피자 홍성내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 942 101호",
+"kakaoName": "도미노피자 홍성내포점",
+"checked": "2026-12-09",
+"dist": 18,
+"status": "norating",
+"ratingCount": 426
+},
+"땅스떡볶이 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"뚜레쥬르 내포하나로마트점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"뚱보아저씨수제돈가스 내포점": {
+"naverPlaceId": "2028249053",
+"naverName": "뚱보아저씨수제돈가스 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 17 2층 207호",
+"kakaoName": "뚱보아저씨수제돈가스 내포점",
+"checked": "2026-12-09",
+"dist": 2,
+"rating": 4.94,
+"ratingCount": 158,
+"status": "ok"
+},
+"롯데리아 내포신도시점": {
+"naverPlaceId": "2024221841",
+"naverName": "롯데리아 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1186 103호",
+"kakaoName": "롯데리아 내포신도시점",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "norating",
+"ratingCount": 1
+},
+"만타스시 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"면천갈비 내포점": {
+"naverPlaceId": "1968590063",
+"naverName": "면천갈비 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 애향3길 21 면천갈비",
+"kakaoName": "면천갈비 내포점",
+"checked": "2026-12-09",
+"dist": 1,
+"rating": 4.47,
+"ratingCount": 734,
+"status": "ok"
+},
+"모던통닭 내포신도시점": {
+"naverPlaceId": "1956488910",
+"naverName": "피자마루&모던통닭 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 청사로 225 105호",
+"kakaoName": "모던통닭 내포신도시점",
+"checked": "2026-12-09",
+"dist": 30,
+"status": "norating",
+"ratingCount": 40
+},
+"모도리국밥": {
+"naverPlaceId": "1021092319",
+"naverName": "모도리국밥",
+"naverAddr": "충청남도 예산군 예산읍 산성리 728",
+"kakaoName": "모도리국밥",
+"checked": "2026-12-09",
+"dist": 3,
+"rating": 4.91,
+"ratingCount": 182,
+"status": "ok"
+},
+"백호냉면 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"보드람치킨 예산내포신도시점": {
+"naverPlaceId": "2030329112",
+"naverName": "보드람치킨 예산내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 832 이지3차 센트럴에듀상가 601동 1층 118, 119호",
+"kakaoName": "보드람치킨 예산내포신도시점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 23
+},
+"봉주르샤": {
+"naverPlaceId": "2040311059",
+"naverName": "봉주르샤",
+"naverAddr": "충청남도 홍성군 홍북읍 의향로 289 119호",
+"kakaoName": "봉주르샤",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 4
+},
+"빵빵한슈퍼삼겹살 홍성내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"샐럽스프 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"아빠애김밥 내포신도시점": {
+"naverPlaceId": "1867423133",
+"naverName": "아빠애김밥 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로 152 에이스타워 108호",
+"kakaoName": "아빠애김밥 내포신도시점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 48
+},
+"오얏리라멘": {
+"naverPlaceId": "2032746073",
+"naverName": "오얏리라멘 내포본점",
+"naverAddr": "충청남도 홍성군 홍북읍 청사로174번길 2 2층 202호",
+"kakaoName": "오얏리라멘",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 474
+},
+"온기분식": {
+"naverPlaceId": "2082342813",
+"naverName": "온기분식",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 81 101호",
+"kakaoName": "온기분식",
+"checked": "2026-12-09",
+"dist": 0,
+"status": "norating",
+"ratingCount": 8
+},
+"와플칸 내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"우리할매떡볶이 내포신도시점": {
+"naverPlaceId": "1993499400",
+"naverName": "우리할매떡볶이 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 897 국제아르페온2차 108호",
+"kakaoName": "우리할매떡볶이 내포신도시점",
+"checked": "2026-12-09",
+"dist": 9,
+"status": "norating",
+"ratingCount": 79
+},
+"우아한주모국밥 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"자담치킨 내포신도시점": {
+"naverPlaceId": "1097110868",
+"naverName": "자담치킨 내포신도시점",
+"naverAddr": "충청남도 예산군 삽교읍 목리 894-1",
+"kakaoName": "자담치킨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 10,
+"status": "norating",
+"ratingCount": 55
+},
+"차이난짬뽕 내포신도시점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"처갓집양념치킨 내포점": {
+"naverPlaceId": "1236771865",
+"naverName": "처갓집양념치킨 내포점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 945 1층 처갓집양념치킨",
+"kakaoName": "처갓집양념치킨 내포점",
+"checked": "2026-12-09",
+"dist": 5,
+"status": "norating",
+"ratingCount": 100
+},
+"치마저고리": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 11
+},
+"탕앤탕": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"탕화쿵푸마라탕 내포반도유보라점": {
+"naverPlaceId": "2011661261",
+"naverName": "탕화쿵푸마라탕 내포반도유보라점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1178 165-166호 1층",
+"kakaoName": "탕화쿵푸마라탕 내포반도유보라점",
+"checked": "2026-12-09",
+"dist": 48,
+"status": "norating",
+"ratingCount": 145
+},
+"통크게한판멍석갈비": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"포아이니쌀국수전문점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
+},
+"폴": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 50
+},
+"푸라닭치킨 충남내포목리점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 1
+},
+"프레드피자 충남도청점": {
+"naverPlaceId": "1569818860",
+"naverName": "프레드피자 충남도청점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 897 1층 140호",
+"kakaoName": "프레드피자 충남도청점",
+"checked": "2026-12-09",
+"dist": 6,
+"status": "none",
+"ratingCount": null
+},
+"한앤둘치킨 내포신도시점": {
+"naverPlaceId": "2088980566",
+"naverName": "한앤둘치킨 내포신도시점",
+"naverAddr": "충청남도 홍성군 홍북읍 신경리 1361 B312, B313호",
+"kakaoName": "한앤둘치킨 내포신도시점",
+"checked": "2026-12-09",
+"dist": 13,
+"status": "norating",
+"ratingCount": 65
+},
+"햇살머믄꼬마김밥 내포2호점": {
+"naverPlaceId": "1697083436",
+"naverName": "햇살머믄꼬마김밥 내포2호점",
+"naverAddr": "충청남도 예산군 삽교읍 예학로 112 112동 103호",
+"kakaoName": "햇살머믄꼬마김밥 내포2호점",
+"checked": "2026-12-09",
+"dist": 3,
+"status": "norating",
+"ratingCount": 69
+},
+"호랑이족발 충남내포점": {
+"status": "no_match",
+"checked": "2026-12-09",
+"candidates": 0
 }
 }
