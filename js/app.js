@@ -1459,9 +1459,6 @@
     } else {
       list.sort(compareByRating);
     }
-    if (state.sort === 'pick' && ['아이스크림·빙수', '아이스크림', '젤라또'].includes(q)) {
-      list.sort((a, b) => (b.id === '밀스젤라또-오송점' ? 1 : 0) - (a.id === '밀스젤라또-오송점' ? 1 : 0));
-    }
     return list;
   }
 
@@ -1494,7 +1491,7 @@
       <div class="toolbar">
         <div class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
-          <input id="q" type="search" inputmode="search" placeholder="상호명, 메뉴·업종, 동네, 태그로 검색 (예: 해장국, 성안길)" value="${esc(state.q)}" aria-label="생활정보 검색" autocomplete="off">
+          <input id="q" type="search" inputmode="search" placeholder="상호명, 메뉴·업종, 동네, 태그로 검색 (예: 해장국, 의향로)" value="${esc(state.q)}" aria-label="생활정보 검색" autocomplete="off">
           ${state.q ? '<button class="clear-btn" type="button" data-action="clear-q" aria-label="검색어 지우기">✕</button>' : ''}
         </div>
         ${isOuting
