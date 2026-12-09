@@ -562,7 +562,7 @@
         <h3>${p.cat === 'outing' ? '운영 시간' : '영업시간'}</h3>
         <table class="hours-table"><tbody>${rows}</tbody></table>
         ${p.hoursNote ? `<p class="hours-note">${esc(p.hoursNote)}</p>` : ''}
-        ${p.hours ? '<p class="hours-note">2026-12-03 확인 기준 · 방문 전 전화 확인을 권합니다.</p>' : '<p class="hours-note">영업시간이 확인되지 않았어요. 전화로 확인하시면 헛걸음이 없습니다.</p>'}
+        ${p.hours ? '<p class="hours-note">카카오맵·구글맵 확인 기준 · 방문 전 전화 확인을 권합니다.</p>' : '<p class="hours-note">영업시간이 확인되지 않았어요. 전화로 확인하시면 헛걸음이 없습니다.</p>'}
         ${ratingItems(p).length ? '<p class="hours-note">별점·후기는 카카오맵·네이버 플레이스·구글맵에서 확인한 값입니다(2026-12-09 기준). 확인 시점에 따라 달라질 수 있어요.</p>' : ''}
       </div>
       <div class="sheet-map">
@@ -1516,7 +1516,7 @@
       <div class="result-line" id="resultLine">${resultText(list)}</div>
       <div class="places-grid" id="placeList">${list.slice(0, state.listLimit).map((p) => placeCard(p)).join('')}</div>
       <div id="listFoot">${list.length ? moreButtonHtml(list) + findMoreBlock() : emptyState()}</div>
-      <p class="disclosure" style="margin-top:18px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>${isOuting ? '나들이 명소의 운영시간·요금은 2026-12-03에 확인한 값이며, 계절·행사에 따라 바뀔 수 있습니다. 방문 전 시설 홈페이지나 전화로 확인하세요.' : '영업시간은 2026-12-03 확인 기준이에요. 자정을 넘겨 여는 술집·야식집도 반영했지만, 방문 전 전화 한 번으로 확인하시면 헛걸음이 없습니다. 배달앱에 안 올라온 동네 가게도 전화번호로 바로 주문할 수 있어요.'}</p>
+      <p class="disclosure" style="margin-top:18px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>${isOuting ? '나들이 명소의 운영시간·요금은 2026-12-03에 확인한 값이며, 계절·행사에 따라 바뀔 수 있습니다. 방문 전 시설 홈페이지나 전화로 확인하세요.' : '영업시간은 카카오맵·구글맵에서 확인한 공개 정보예요. 자정을 넘겨 여는 술집·야식집도 반영했지만, 방문 전 전화 한 번으로 확인하시면 헛걸음이 없습니다. 배달앱에 안 올라온 동네 가게도 전화번호로 바로 주문할 수 있어요.'}</p>
     </section>`;
   }
 

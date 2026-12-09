@@ -228,7 +228,7 @@ def main():
     print(f"카카오: 별점 {got_r}곳 · 영업시간 {got_h}곳", flush=True)
 
     if use_google:
-        rest = [p for p in todo if p.get("cat") in ("food", "cafe", "bar") and not p.get("hours")]
+        rest = [p for p in todo if not p.get("hours")]
         print(f"구글 영업시간 시도 {len(rest)}곳", flush=True)
         g_h = 0
         with ThreadPoolExecutor(max_workers=4) as ex:
