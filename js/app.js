@@ -2238,6 +2238,7 @@
       render();
     } else if (a === 'install') {
       openModal();
+      prepareInstallModal();
     } else if (a === 'geo') {
       askGeo(true);
     } else if (a === 'tel') {
@@ -2292,19 +2293,164 @@
     }
   });
 
+  /* ── 홈 화면 설치 ── */
+  const INSTALL_URL = 'https://naepo-pick.github.io/?v=2';
+
+  function isIOSDevice() {
+    const ua = navigator.userAgent || '';
+    return /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1);
+  }
+  function isInAppBrowser() {
+    const ua = navigator.userAgent || '';
+    return /KAKAOTALK|NAVER\(inapp\)|Instagram|FBAN|FBAV|Line\/|DaumApps|everytime|Pickle\//i.test(ua);
+  }
+  function isStandalone() {
+    try {
+      if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return true;
+    } catch (e) {}
+    return navigator.standalone === true;
+  }
+  function installEnv() {
+    const ua = navigator.userAgent || '';
+    if (isInAppBrowser()) return isIOSDevice() ? 'ios' : 'inapp';
+    if (isIOSDevice()) return 'ios';
+    if (!isMobileDevice()) return 'pc';
+    if (/SamsungBrowser/i.test(ua)) return 'samsung';
+    if (/NAVER/i.test(ua)) return 'naver';
+    return 'chrome';
+  }
+
+  function copyInstallUrl() {
+    const done = () => toast('내포픽 주소를 복사했어요! 브라우저에 붙여넣어 주세요.');
+    const legacy = () => {
+      const ta = document.createElement('textarea');
+      ta.value = INSTALL_URL;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (_) {}
+      document.body.removeChild(ta);
+      done();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(INSTALL_URL).then(done).catch(legacy);
+    } else {
+      legacy();
+    }
+  }
+
+  /* 앱(카카오톡·네이버·인스타 등) 안 브라우저면 크롬/사파리로 넘겨 바로 설치하게 한다 */
+  function openInBrowserForInstall() {
+    if (isAndroidDevice()) {
+      const hostPath = INSTALL_URL.replace(/^https?:\/\//, '');
+      const fallback = encodeURIComponent(INSTALL_URL);
+      toast('크롬으로 여는 중이에요… 안 열리면 주소를 복사해 붙여넣어 주세요.');
+      location.href = `intent://${hostPath}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${fallback};end`;
+      return;
+    }
+    copyInstallUrl();
+    toast('주소를 복사했어요. 사파리 주소창에 붙여넣어 열어 주세요.');
+  }
+
+  function prepareInstallModal() {
+    const steps = $('#installSteps');
+    if (steps) {
+      const all = Array.from(steps.querySelectorAll('.install-step'));
+      all.forEach((s) => {
+        s.classList.remove('is-here');
+        const badge = s.querySelector('.step-here');
+        if (badge) badge.remove();
+        steps.appendChild(s); /* 원래 순서로 되돌린 뒤 */
+      });
+      const env = installEnv();
+      const here = all.find((s) => (s.dataset.env || '').split(' ').indexOf(env) >= 0);
+      if (here) {
+        here.classList.add('is-here'); /* 이 기기 안내를 맨 위로 */
+        here.insertAdjacentHTML('afterbegin', '<span class="step-here">지금 이 기기</span>');
+        steps.prepend(here);
+      }
+    }
+
+    const now = $('#installNow');
+    if (!now) return;
+    const label = $('#installNowLabel');
+    const sub = $('#installNowSub');
+    if (isStandalone()) { now.hidden = true; return; }
+    if (isInAppBrowser()) {
+      now.hidden = false;
+      if (label) label.textContent = isAndroidDevice() ? '크롬으로 열어서 설치하기' : '주소 복사해서 설치하기';
+      if (sub) sub.textContent = isAndroidDevice() ? '누르면 크롬으로 넘어가요' : '사파리로 열어야 설치돼요';
+      return;
+    }
+    if (window.__deferredInstall) {
+      now.hidden = false;
+      if (label) label.textContent = '앱으로 설치하기';
+      if (sub) sub.textContent = '한 번만 누르면 홈 화면에 추가돼요';
+      return;
+    }
+    now.hidden = true;
+  }
+
+  function promptInstall() {
+    const ev = window.__deferredInstall;
+    if (!ev) { openModal(); return; }
+    window.__deferredInstall = null;
+    const now = $('#installNow');
+    if (now) now.hidden = true;
+    try { ev.prompt(); } catch (err) { openModal(); return; }
+    if (ev.userChoice && ev.userChoice.then) {
+      ev.userChoice.then((choice) => {
+        if (choice && choice.outcome === 'accepted') {
+          closeModal();
+          toast('홈 화면에 추가하는 중이에요! 잠시 뒤 아이콘을 확인해 주세요.');
+        } else {
+          prepareInstallModal();
+          toast('설치를 취소했어요. ‘앱으로 설치하기’를 다시 누르면 돼요.');
+        }
+      }).catch(() => {});
+    }
+  }
+
   $('#installBtn').addEventListener('click', (e) => {
     e.preventDefault();
-    if (window.__deferredInstall) {
-      window.__deferredInstall.prompt();
-      window.__deferredInstall = null;
-    } else {
-      openModal();
+    if (isStandalone()) {
+      toast('이미 앱처럼 열려 있어요. 홈 화면 아이콘으로 열면 더 빨라요.');
+      return;
     }
+    if (!isInAppBrowser() && window.__deferredInstall) { promptInstall(); return; }
+    openModal();
+    prepareInstallModal();
   });
+  const installNowBtn = $('#installNow');
+  if (installNowBtn) {
+    installNowBtn.addEventListener('click', () => {
+      if (window.__deferredInstall) { promptInstall(); return; }
+      if (isInAppBrowser()) { openInBrowserForInstall(); return; }
+      openModal();
+    });
+  }
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     window.__deferredInstall = e;
+    prepareInstallModal();
   });
+  window.addEventListener('appinstalled', () => {
+    window.__deferredInstall = null;
+    const btn = $('#installBtn');
+    if (btn) btn.hidden = true;
+    closeModal();
+    toast('내포픽을 홈 화면에 추가했어요! 아이콘으로 바로 열 수 있어요.');
+  });
+  if (isStandalone()) {
+    const btn = $('#installBtn');
+    if (btn) btn.hidden = true;
+  }
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js', { scope: './', updateViaCache: 'none' }).catch(() => {});
+    });
+  }
 
   $('#favJump').addEventListener('click', () => {
     state.favOnly = true;

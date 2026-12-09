@@ -19,12 +19,12 @@
 <link rel="canonical" href="https://naepo-pick.github.io/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="manifest" href="manifest.json?v=20261205-ev3">
-<link rel="icon" href="assets/icon-192.png?v=20261205-exact" sizes="192x192">
-<link rel="apple-touch-icon" href="assets/icon-180.png?v=20261205-exact">
+<link rel="manifest" href="manifest.json?v=20261210-naepo">
+<link rel="icon" href="assets/icon-192.png?v=20261210-naepo" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/icon-180.png?v=20261210-naepo">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="css/style.css?v=20261209-emblem1">
+<link rel="stylesheet" href="css/style.css?v=20261210-naepo">
 </head>
 <body>
 <a class="skip-link" href="#view">본문으로 바로가기</a>
@@ -146,6 +146,13 @@
     <button class="modal-x" type="button" data-action="close-modal" aria-label="닫기">✕</button>
     <h2 id="modalTitle">홈 화면에 추가</h2>
     <p class="modal-lead">매일 아침 내포 소식과 특가를 한 번에 열어 보세요. 앱처럼 전체 화면으로 열립니다.</p>
+    <button class="install-now" id="installNow" type="button" hidden>
+      <span class="in-ico" aria-hidden="true">⚡</span>
+      <span class="in-copy">
+        <b id="installNowLabel">앱으로 설치하기</b>
+        <small id="installNowSub">한 번만 누르면 홈 화면에 추가돼요</small>
+      </span>
+    </button>
     <p class="install-inapp">
       <span class="ii-mark" aria-hidden="true">!</span>
       <span><b>카카오톡·앱 안에서 열렸다면</b> 먼저 브라우저(크롬·네이버·사파리)로 열어 주세요.</span>
@@ -154,24 +161,24 @@
       <span class="ic-url">https://naepo-pick.github.io/?v=2</span>
       <button class="ic-btn" type="button" data-action="copy-url">📋 주소 복사</button>
     </div>
-    <div class="install-steps">
-      <div class="install-step">
+    <div class="install-steps" id="installSteps">
+      <div class="install-step" data-env="naver">
         <span class="os">Android · 네이버 앱</span>
         <p>오른쪽 아래 <b>=</b> 메뉴 → <b>홈 화면에 추가</b>를 누르세요.</p>
       </div>
-      <div class="install-step">
+      <div class="install-step" data-env="samsung">
         <span class="os">Android · 삼성 인터넷</span>
         <p>오른쪽 아래 <b>≡</b> 메뉴 → <b>현재 페이지 추가</b> → <b>홈 화면</b>을 누르세요.</p>
       </div>
-      <div class="install-step">
+      <div class="install-step" data-env="chrome inapp">
         <span class="os">Android · Chrome</span>
         <p>오른쪽 위 <b>⋮</b> 메뉴 → <b>홈 화면에 추가</b> (또는 '앱 설치')를 누르세요.</p>
       </div>
-      <div class="install-step">
+      <div class="install-step" data-env="ios">
         <span class="os">iPhone · Safari</span>
         <p>아래 <b>공유</b> 버튼 → <b>홈 화면에 추가</b>를 누르세요.</p>
       </div>
-      <div class="install-step">
+      <div class="install-step" data-env="pc">
         <span class="os">PC · Chrome / Edge</span>
         <p>주소창 오른쪽의 <b>설치</b> 아이콘을 누르면 앱 창으로 열립니다.</p>
       </div>
@@ -182,6 +189,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/app.js?v=20261209-audit1"></script>
+<script src="js/app.js?v=20261210-naepo"></script>
 </body>
 </html>
