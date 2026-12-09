@@ -606,6 +606,14 @@
     lease: { label: '공공임대', emoji: '🏠' },
     upcoming: { label: '분양 예정', emoji: '🏗' }
   };
+  const DEV_CATS = [
+    { key: '교통', short: '교통', label: '교통', emoji: '🚄' },
+    { key: '의료', short: '의료', label: '의료', emoji: '🏥' },
+    { key: '교육·연구', short: '교육', label: '교육·연구', emoji: '🎓' },
+    { key: '문화·체육', short: '문화', label: '문화·체육', emoji: '🎭' },
+    { key: '산업·공공', short: '산업', label: '산업·공공', emoji: '🏭' }
+  ];
+  const DEV_CAT_MAP = DEV_CATS.reduce((m, c) => { m[c.key] = c; return m; }, {});
   function kstYear() {
     return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric' }).format(new Date()).slice(0, 4);
   }
@@ -622,6 +630,12 @@
     const [yy, mm, dd] = String(n.date).split('-');
     const chipTop = n.chip && n.chip.top ? n.chip.top : (yy === kstYear() ? `${mm}월` : `${yy}.${mm}`);
     const chipMain = n.chip && n.chip.main ? n.chip.main : dd;
+    const devCat = n.devCat ? DEV_CAT_MAP[n.devCat] : null;
+    const devFacts = n.devCat ? `<div class="cy-facts dev-facts">
+          <div><small>위치</small><b>${esc(n.region || '')}</b></div>
+          <div><small>규모</small><b>${esc(n.scale || '')}</b></div>
+          <div><small>일정</small><b class="cy-when">${esc(n.schedule || '')}</b></div>
+        </div>` : '';
     const dev = n.dev
       ? `<span class="news-dev ${esc(n.dev)}">${n.dev === 'confirmed' ? '🏗 개발 확정' : '🕒 개발 예정·추진'}</span>`
       : '';
@@ -640,7 +654,7 @@
     ].join('');
     const cls = n.dev ? ' dev' : (n.kind ? ' cy' : '');
     return `<article class="news-card${cls}">
-      <div class="date-chip${n.kind ? ' cy' : ''}"><small>${esc(chipTop)}</small><b>${esc(chipMain)}</b></div>
+      <div class="date-chip${n.kind ? ' cy' : ''}${devCat ? ' dev' : ''}">${devCat ? `<small>${esc(devCat.short)}</small><b class="dc-emoji">${devCat.emoji}</b>` : `<small>${esc(chipTop)}</small><b>${esc(chipMain)}</b>`}</div>
       <div class="news-body">
         <div class="news-meta">
           ${dev}${cyBadge}${n.dev || n.kind ? '' : `<span class="news-cat">${esc(n.cat)}</span>`}
@@ -649,7 +663,7 @@
         </div>
         <h3>${esc(n.title)}</h3>
         <p>${esc(n.summary)}</p>
-        ${cyFacts}
+        ${cyFacts}${devFacts}
         <div class="news-foot"><span class="news-src">${esc(n.meta || '')}</span>${links}</div>
       </div>
     </article>`;
@@ -657,6 +671,7 @@
 
   const NEWS_FILTERS = [
     { key: 'all', label: '전체', emoji: '✨' },
+    { key: 'urban', label: '도시개발', emoji: '🏙' },
     { key: 'cheongyak', label: '청약·분양', emoji: '🏢' },
     { key: 'confirmed', label: '개발 확정', emoji: '✅' },
     { key: 'planned', label: '개발 예정·추진', emoji: '🕒' },
@@ -664,6 +679,7 @@
   ];
   function matchNewsFilter(n, key) {
     if (!key || key === 'all') return true;
+    if (key === 'urban') return !!n.devCat;
     if (key === 'cheongyak') return !!n.kind || n.cat === '청약';
     if (key === 'dev') return !!n.dev;
     if (key === 'confirmed') return n.dev === 'confirmed';
@@ -1210,6 +1226,7 @@
     const news = newsRanked.slice(0, 3);
     const devCount = DATA.news.items.filter((n) => n.dev).length;
     const devConfirmed = DATA.news.items.filter((n) => n.dev === 'confirmed').length;
+    const urbanCount = DATA.news.items.filter((n) => n.devCat).length;
     const cyCount = DATA.news.items.filter((n) => !!n.kind).length;
     const cySoon = DATA.news.items.filter((n) => n.kind && newsDaysFromToday(n) >= 0 && newsDaysFromToday(n) <= 7).length;
     const lifeCount = DATA.news.items.filter((n) => !n.dev && !n.kind).length;
@@ -1350,6 +1367,7 @@
       <div class="home-news-filter">
         <button class="fchip" type="button" data-action="go" data-tab="news" data-filter="cheongyak">🏢 청약·분양 <b style="font-weight:850">${cyCount}</b></button>
         <button class="fchip" type="button" data-action="go" data-tab="news" data-filter="confirmed">🏗 개발 확정 <b style="font-weight:850">${devConfirmed}</b></button>
+        <button class="fchip" type="button" data-action="go" data-tab="news" data-filter="urban">🏙 도시개발 <b style="font-weight:850">${urbanCount}</b></button>
         <button class="fchip" type="button" data-action="go" data-tab="news" data-filter="life">🎉 생활·행사 <b style="font-weight:850">${lifeCount}</b></button>
       </div>
     </section>
@@ -1669,6 +1687,11 @@
   function viewNews() {
     const all = DATA.news.items;
     const cyMode = state.newsFilter === 'cheongyak';
+    const urbanMode = state.newsFilter === 'urban';
+    const urbanGroups = DEV_CATS.map((c) => ({
+      ...c,
+      items: all.filter((n) => n.devCat === c.key).sort((a, b) => (a.rank || 99) - (b.rank || 99))
+    })).filter((g) => g.items.length);
     const list = all.filter((n) => matchNewsFilter(n, state.newsFilter))
       .sort(cyMode
         ? (a, b) => String(a.date).localeCompare(String(b.date))
@@ -1677,13 +1700,18 @@
     return `
     <section class="section" style="margin-top:14px" aria-labelledby="newsPageTitle">
       <div class="section-head">
-        <div class="titles"><span class="eyebrow">NAEPO NOW</span><h2 id="newsPageTitle">내포 소식 · 혜택</h2><span class="sub">개발 ${cnt('dev')}건 · 청약·분양 ${cnt('cheongyak')}건 · 공연·행사·혜택 ${cnt('life')}건</span></div>
+        <div class="titles"><span class="eyebrow">NAEPO NOW</span><h2 id="newsPageTitle">내포 소식 · 혜택</h2><span class="sub">${urbanMode ? `도시개발 ${cnt('urban')}건 · 개발 확정 ${cnt('confirmed')}건 · 추진·검토 ${cnt('planned')}건` : `개발 ${cnt('dev')}건 · 청약·분양 ${cnt('cheongyak')}건 · 공연·행사·혜택 ${cnt('life')}건`}</span></div>
       </div>
       <div class="chips" role="group" aria-label="소식 분류" style="margin-top:0">
         ${NEWS_FILTERS.map((f) => `<button class="chip" type="button" data-action="news-filter" data-filter="${f.key}" aria-pressed="${state.newsFilter === f.key}"><span class="c-emoji">${f.emoji}</span>${f.label} <b style="font-weight:850">${cnt(f.key)}</b></button>`).join('')}
       </div>
       ${cyMode ? '<p class="cy-note">🏢 청약홈(아파트·오피스텔)과 LH 청약플러스(공공임대) 공고를 확인해 정리했어요. 발표·계약일이 가까운 순서입니다.</p>' : ''}
-      <div class="news-grid" style="margin-top:14px">${list.map(newsCard).join('')}</div>
+      ${urbanMode ? `<p class="cy-note dev-note">🏙 내포신도시 도시개발 사업 <b>${cnt('urban')}건</b>을 분야별로 정리했어요. 공사 중이거나 인허가를 마친 사업은 <b>개발 확정</b>, 계획·협의 단계는 <b>추진·검토</b>로 표시했습니다. 2026년 12월 9일 확인 기준이며, 일정은 인허가·예산 절차에 따라 바뀔 수 있습니다.</p>` : ''}
+      ${urbanMode ? urbanGroups.map((g) => `
+      <div class="dev-group">
+        <h3 class="dev-group-head"><span class="dg-emoji" aria-hidden="true">${g.emoji}</span>${esc(g.label)}<small>${g.items.length}건</small></h3>
+        <div class="news-grid">${g.items.map(newsCard).join('')}</div>
+      </div>`).join('') : `<div class="news-grid" style="margin-top:14px">${list.map(newsCard).join('')}</div>`}
       <p class="disclosure" style="margin-top:16px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>개발 소식은 내포신도시·충남도·국토교통부 보도자료와 고시, 언론 보도로 확인한 내용만 실었어요. 청약·분양 일정은 청약홈과 LH 청약플러스 공고를 기준으로 2026년 12월 3일에 확인한 값이며, 공고 정정이나 사업 진행 상황에 따라 발표·계약일과 세대수가 바뀔 수 있습니다. 신청 전에 공고문 원문을 꼭 확인해 주세요. 사업 일정은 인허가·보상 절차에 따라 바뀔 수 있습니다. 공연·행사 일정도 주최 측 사정으로 바뀔 수 있으니 예매 전 공식 공지를 확인해 주세요.</p>
     </section>`;
   }
