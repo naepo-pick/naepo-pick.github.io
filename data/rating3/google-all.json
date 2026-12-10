@@ -4761,10 +4761,17 @@
 "status": "ok"
 },
 "식껍 홍성법원점": {
-"status": "error",
-"error": "maps is not available in this runtime",
+"dist": 4,
+"rating": 4.8,
+"ratingCount": 4,
+"googleName": "식껍홍성법원점",
+"googlePlaceId": "ChIJdTQZ2CuKejURyiONqjNhuHU",
+"cid": "8482636772684932042",
+"address": "Chungcheongnam-do, Hongseong, Hongseong-eup, Wolsan-ri, 828-1 한빛빌딩 1층",
+"match": "exact",
+"checked": "2026-12-11",
 "q": "식껍 홍성법원점 홍성읍 홍성군",
-"checked": "2026-12-09"
+"status": "ok"
 },
 "김재춘인생김밥 본점": {
 "dist": 7,
@@ -4793,22 +4800,27 @@
 "status": "ok"
 },
 "태양식당": {
-"status": "error",
-"error": "maps is not available in this runtime",
+"dist": 2,
+"rating": 4.4,
+"ratingCount": 56,
+"googleName": "태양식당",
+"googlePlaceId": "ChIJg2LzfKPuejURmCRmXe09Rf0",
+"cid": "18250061154672321688",
+"address": "Yesan-gun, South Korea",
+"match": "exact",
+"checked": "2026-12-11",
 "q": "태양식당 예산읍 예산군",
-"checked": "2026-12-09"
+"status": "ok"
 },
 "써브웨이 홍성내포점": {
-"status": "error",
-"error": "maps is not available in this runtime",
+"status": "no_match",
 "q": "써브웨이 홍성내포점 홍북읍 홍성군",
-"checked": "2026-12-09"
+"checked": "2026-12-11"
 },
 "온밥": {
-"status": "error",
-"error": "maps is not available in this runtime",
+"status": "no_match",
 "q": "온밥 예산읍 예산군",
-"checked": "2026-12-09"
+"checked": "2026-12-11"
 },
 "고덕불고기": {
 "dist": 27,

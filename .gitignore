@@ -3,3 +3,5 @@ data/naepo-cache/
 data/panel-cache/
 *.tmp
 .tmpserve/
+data/rating3/naver-pool-cand.json
+data/rating3/naver-pool-done.json
