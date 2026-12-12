@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09",
- "updatedLabel": "2026년 12월 9일",
+ "updated": "2026-12-13",
+ "updatedLabel": "12월 13일 새벽",
  "range": "2026년 12월 ~ 2027년 2월",
  "source": "충남도·서울시·인천시·대전시·광주시·경상남도 등 지자체 공지와 한국관광공사 대한민국 구석구석·문화체육관광부 지역축제, 공공데이터(전국문화축제표준데이터·TourAPI), 언론 보도를 2026년 12월 9일 기준으로 다시 대조해 정리했습니다. 끝난 축제는 목록에서 빼고, 눈·얼음 축제는 결빙과 날씨에 따라 일정이 바뀔 수 있으니 출발 전 주최 측 공지를 확인하세요.",
- "count": 117,
+ "count": 114,
  "items": [
   {
    "id": "busan-seomyeon",
@@ -550,23 +550,6 @@
    "mapQuery": "더 스카이184"
   },
   {
-   "id": "incheon-bookjeok",
-   "name": "2026 Book적 Book적 in 송도컨벤시아",
-   "region": "incheon",
-   "area": "인천 연수구",
-   "place": "송도컨벤시아",
-   "addr": "인천 연수구 센트럴로 123",
-   "start": "2026-12-03",
-   "end": "2026-12-10",
-   "time": "",
-   "fee": "주최 공지 확인",
-   "kind": "문화",
-   "desc": "송도컨벤시아에서 열리는 책 문화 행사. 도서 전시와 작가 강연, 체험 프로그램이 12월 10일까지 이어진다.",
-   "link": "https://itour.incheon.go.kr/tourinfo/ntbd/detail.do?bbsNo=56357",
-   "linkLabel": "인천투어 안내",
-   "mapQuery": "송도컨벤시아"
-  },
-  {
    "id": "seoul-gangnam-eyes",
    "name": "강남아이즈 미디어 윈터페스타",
    "region": "seoul",
@@ -737,23 +720,6 @@
    "mapQuery": "양촌체육공원"
   },
   {
-   "id": "jb-buan-snowmul",
-   "name": "2026 부안 설(雪)숭어축제",
-   "region": "jeonbuk",
-   "area": "전북 부안",
-   "place": "부안상설시장 야외주차장",
-   "addr": "전북 부안군 부안읍 서외리",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "time": "10:00~17:00",
-   "fee": "무료",
-   "kind": "먹거리",
-   "desc": "겨울철 제철 설숭어를 주제로 한 지역 수산물 축제. 12월 11~12일 부안상설시장 야외주차장에서 시식과 체험, 공연이 열린다.",
-   "link": "https://www.jbct.or.kr/portal/site/menu/MENU_000000000000374",
-   "linkLabel": "전북문화포털 안내",
-   "mapQuery": "부안상설시장"
-  },
-  {
    "id": "seoul-gwanghwamun-market",
    "name": "2026 광화문 마켓",
    "region": "seoul",
@@ -837,23 +803,6 @@
    "link": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=8e3215e7-02ad-488a-997d-979b2b8b682f",
    "linkLabel": "관광공사 안내",
    "mapQuery": "청계광장"
-  },
-  {
-   "id": "busan-balcony",
-   "name": "2026 발코니 뮤직쇼 앤 스트릿 페스타",
-   "region": "busan",
-   "area": "부산 중구",
-   "place": "광복로 차 없는 거리",
-   "addr": "부산 중구 광복로",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "16:00~21:00",
-   "fee": "무료",
-   "kind": "문화",
-   "desc": "광복로 차 없는 거리에서 열리는 거리 공연 축제. 건물 발코니와 광복로 곳곳에서 K-POP·밴드·거리예술 공연이 펼쳐진다.",
-   "link": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e3602c24-c587-49b6-b966-87e0d55d7f80",
-   "linkLabel": "관광공사 안내",
-   "mapQuery": "광복로"
   },
   {
    "id": "cn-cheongyang",

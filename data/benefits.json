@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09",
- "updatedLabel": "12월 9일 밤",
+ "updated": "2026-12-13",
+ "updatedLabel": "12월 13일 새벽",
  "sourceNote": "홍성군·예산군·충남도 공식 공지와 각 배달앱·프랜차이즈·편의점·마트 공식 공지·보도자료를 2026년 12월 9일에 확인한 내용만 담았습니다.",
  "categories": [
   {
@@ -666,48 +666,6 @@
    "updatedAt": "2026-12-05"
   },
   {
-   "id": "mega-11st",
-   "category": "franchise",
-   "brand": "메가MGC커피",
-   "emoji": "☕",
-   "badge": "20%",
-   "title": "11번가 메가커피 20% 쿠폰 · 금액권 10%",
-   "summary": "11번가에서 메가커피 아이스아메리카노 등 인기 메뉴를 20% 할인한 모바일 쿠폰과 10% 할인 금액권을 판매합니다.",
-   "period": "2026년 12월 5일 ~ 12월 9일",
-   "condition": "11번가에서 사서 메가커피 매장에서 쓰는 모바일 교환권이고, 판매 수량이 소진되면 끝납니다.",
-   "url": "https://hotdealmoeum.com/deal/79730",
-   "source": "11번가 핫딜",
-   "updatedAt": "2026-12-05"
-  },
-  {
-   "id": "starbucks-candle",
-   "category": "franchise",
-   "brand": "스타벅스",
-   "emoji": "🕯️",
-   "badge": "캔들 증정",
-   "title": "크리스마스 홀케이크 예약하면 캔들 증정",
-   "summary": "사이렌 오더로 크리스마스 홀케이크를 미리 예약하면 수령할 때 캔들을 줍니다. 준비 수량이 한정입니다.",
-   "period": "~2026년 12월 11일",
-   "condition": "사이렌 오더 예약 주문만 대상이고, 캔들은 매장 준비 수량이 소진되면 끝납니다. 예약 가능한 케이크와 매장은 앱에서 확인하세요.",
-   "url": "https://www.starbucks.co.kr/",
-   "source": "스타벅스 사이렌오더",
-   "updatedAt": "2026-12-05"
-  },
-  {
-   "id": "goobne-tteok",
-   "category": "franchise",
-   "brand": "굽네치킨",
-   "emoji": "🍗",
-   "badge": "한정판",
-   "title": "서울엄마 파기름떡볶이 치킨 · 12월 9일까지",
-   "summary": "우정욱 셰프와 협업한 서울엄마 파기름떡볶이 치킨을 12월 9일까지 한정 판매합니다. 출시 두 달 만에 30만개가 팔린 메뉴입니다.",
-   "period": "~2026년 12월 9일",
-   "condition": "쿠팡이츠와 굽네 앱, 오프라인 매장에서만 살 수 있고 준비 수량이 소진되면 끝납니다.",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090564",
-   "source": "굽네 보도자료",
-   "updatedAt": "2026-12-05"
-  },
-  {
    "id": "goobne-mall",
    "category": "franchise",
    "brand": "굽네몰",
@@ -848,34 +806,6 @@
    "updatedAt": "2026-12-05"
   },
   {
-   "id": "ashley-steak",
-   "category": "franchise",
-   "brand": "애슐리퀸즈",
-   "emoji": "🥩",
-   "badge": "무제한 스테이크",
-   "title": "평일 디너 무제한 스테이크 · 겨울 메뉴",
-   "summary": "평일 디너에 무제한 스테이크 'STEAK FESTA Finale' 시즌1을 운영합니다. 12월 3일부터 겨울 메뉴 WINTER AT ASHLEY도 나왔고, 평일 런치는 성인 1만9,900원, 평일 디너 2만5,900원, 주말·공휴일 2만7,900원입니다.",
-   "period": "2026년 12월 3일 ~ 12월 11일 · 겨울 메뉴는 12월 3일부터",
-   "condition": "무제한 스테이크는 지정 매장의 평일 디너에만 있고 앱 이벤트 화면에서 운영 매장을 확인해야 합니다. 평일 런치는 17시 전에 나가야 적용됩니다.",
-   "url": "https://bro.tjinmoney.com/ashley-queens-baro/",
-   "source": "이랜드이츠 애슐리 앱",
-   "updatedAt": "2026-12-05"
-  },
-  {
-   "id": "kfc-chickenday",
-   "category": "franchise",
-   "brand": "KFC",
-   "emoji": "🍗",
-   "badge": "1+1",
-   "title": "12월 11일 치킨올데이 · 1+1 표시 치킨",
-   "summary": "치킨올데이에 1+1 표시가 붙은 치킨을 사면 하나를 더 줍니다.",
-   "period": "2026년 12월 11일",
-   "condition": "KFC 앱 쿠폰을 받아 매장에서 사용해야 하고, 1+1 표시가 있는 대상 메뉴에만 적용됩니다.",
-   "url": "https://www.kfc.co.kr/",
-   "source": "KFC 공식 이벤트",
-   "updatedAt": "2026-12-05"
-  },
-  {
    "id": "baskin-junior",
    "category": "franchise",
    "brand": "배스킨라빈스",
@@ -901,20 +831,6 @@
    "condition": "현대백화점 또는 H.POINT 앱 설치 고객이 스탬프 이벤트에 참여할 수 있고, 체험전은 7층 문화홀에서 운영합니다. 지점별 일정이 다릅니다.",
    "url": "https://www.travie.com/news/articleView.html?idxno=56227",
    "source": "현대백화점",
-   "updatedAt": "2026-12-05"
-  },
-  {
-   "id": "homeplus-berry",
-   "category": "franchise",
-   "brand": "홈플러스",
-   "emoji": "🍓",
-   "badge": "딸기 9,900원",
-   "title": "베리베리 맛잇쇼 · 딸기·한우·연어 할인",
-   "summary": "12월 9일까지 베리베리 맛잇쇼로 국산 딸기 500g을 9,900원, 한우 등심 300g과 노르웨이 생연어 400g을 각각 50% 할인합니다. 피자·치킨 8종과 치즈 13종 등은 1+1입니다.",
-   "period": "2026년 12월 4일 ~ 12월 9일 · 케이크 예약은 12월 6일까지",
-   "condition": "딸기는 KB국민·삼성·BC·롯데카드로 결제하면 2,000원 할인이고, 1만5,000원 이상 사면 2,000원을 더 깎아 줍니다. 신라명과 케이크는 1만9,900원 예약 후 24일 수령입니다.",
-   "url": "https://zdnet.co.kr/view/?no=20261204201417",
-   "source": "홈플러스 익스프레스 보도자료",
    "updatedAt": "2026-12-05"
   },
   {
